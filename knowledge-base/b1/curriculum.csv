@@ -178,3 +178,1039 @@ F17-07,pattern,core,,F17,Kun je wat langzamer praten?,Could you speak a bit more
 F17-08,pattern,core,,F17,Hoe zeg je … in het Nederlands?,How do you say … in Dutch?,daily-life
 F17-09,pattern,core,,F17,Fijn weekend! — Jij ook!,Have a nice weekend! — You too!,daily-life
 F17-10,pattern,core,,F17,Wat ga je dit weekend doen?,What are you doing this weekend?,daily-life
+IV-001,verb,extra,,irregular,bakken – bakte – gebakken (hebben),,data/irregular-verbs.csv
+IV-002,verb,extra,,irregular,bederven – bedierf – bedorven (hebben / zijn),,data/irregular-verbs.csv
+IV-003,verb,extra,,irregular,bedragen – bedroeg (het) – bedragen (hebben),,data/irregular-verbs.csv
+IV-004,verb,extra,,irregular,bedriegen – bedroog – bedrogen (hebben),,data/irregular-verbs.csv
+IV-005,verb,core,,irregular,beginnen – begon – begonnen (zijn),,data/irregular-verbs.csv
+IV-006,verb,core,,irregular,begrijpen – begreep – begrepen (hebben),,data/irregular-verbs.csv
+IV-007,verb,extra,,irregular,bevallen – beviel – bevallen (zijn),,data/irregular-verbs.csv
+IV-008,verb,core,,irregular,bewegen – bewoog – bewogen (hebben),,data/irregular-verbs.csv
+IV-009,verb,core,,irregular,bezoeken – bezocht – bezocht (hebben),,data/irregular-verbs.csv
+IV-010,verb,extra,,irregular,bidden – bad – gebeden (hebben),,data/irregular-verbs.csv
+IV-011,verb,core,,irregular,bieden – bood – geboden (hebben),,data/irregular-verbs.csv
+IV-012,verb,extra,,irregular,bijten – beet – gebeten (hebben),,data/irregular-verbs.csv
+IV-013,verb,extra,,irregular,binden – bond – gebonden (hebben),,data/irregular-verbs.csv
+IV-014,verb,extra,,irregular,blazen – blies – geblazen (hebben),,data/irregular-verbs.csv
+IV-015,verb,core,,irregular,blijken – bleek – gebleken (zijn),,data/irregular-verbs.csv
+IV-016,verb,core,,irregular,blijven – bleef – gebleven (zijn),,data/irregular-verbs.csv
+IV-017,verb,extra,,irregular,blinken – blonk – geblonken (hebben),,data/irregular-verbs.csv
+IV-018,verb,extra,,irregular,braden – braadde – gebraden (hebben),,data/irregular-verbs.csv
+IV-019,verb,core,,irregular,breken – brak – gebroken (zijn / hebben),,data/irregular-verbs.csv
+IV-020,verb,core,,irregular,brengen – bracht – gebracht (hebben),,data/irregular-verbs.csv
+IV-021,verb,extra,,irregular,buigen – boog – gebogen (hebben),,data/irregular-verbs.csv
+IV-022,verb,core,,irregular,denken – dacht – gedacht (hebben),,data/irregular-verbs.csv
+IV-023,verb,core,,irregular,doen – deed – gedaan (hebben),,data/irregular-verbs.csv
+IV-024,verb,core,,irregular,dragen – droeg – gedragen (hebben),,data/irregular-verbs.csv
+IV-025,verb,extra,,irregular,drijven – dreef – gedreven (zijn / hebben),,data/irregular-verbs.csv
+IV-026,verb,core,,irregular,drinken – dronk – gedronken (hebben),,data/irregular-verbs.csv
+IV-027,verb,extra,,irregular,duiken – dook – gedoken (zijn / hebben),,data/irregular-verbs.csv
+IV-028,verb,extra,,irregular,durven – durfde – gedurfd (hebben),,data/irregular-verbs.csv
+IV-029,verb,extra,,irregular,dwingen – dwong – gedwongen (hebben),,data/irregular-verbs.csv
+IV-030,verb,extra,,irregular,ervaren – ervoer – ervaren (hebben),,data/irregular-verbs.csv
+IV-031,verb,core,,irregular,eten – at – gegeten (hebben),,data/irregular-verbs.csv
+IV-032,verb,extra,,irregular,fluiten – floot – gefloten (hebben),,data/irregular-verbs.csv
+IV-033,verb,core,,irregular,gaan – ging – gegaan (zijn),,data/irregular-verbs.csv
+IV-034,verb,extra,,irregular,gelden – gold – gegolden (hebben),,data/irregular-verbs.csv
+IV-035,verb,extra,,irregular,genezen – genas – genezen (zijn / hebben),,data/irregular-verbs.csv
+IV-036,verb,core,,irregular,genieten – genoot – genoten (hebben),,data/irregular-verbs.csv
+IV-037,verb,core,,irregular,geven – gaf – gegeven (hebben),,data/irregular-verbs.csv
+IV-038,verb,extra,,irregular,gieten – goot – gegoten (hebben),,data/irregular-verbs.csv
+IV-039,verb,extra,,irregular,glijden – gleed – gegleden (zijn / hebben),,data/irregular-verbs.csv
+IV-040,verb,extra,,irregular,glimmen – glom – geglommen (hebben),,data/irregular-verbs.csv
+IV-041,verb,extra,,irregular,graven – groef – gegraven (hebben),,data/irregular-verbs.csv
+IV-042,verb,core,,irregular,hangen – hing – gehangen (hebben),,data/irregular-verbs.csv
+IV-043,verb,core,,irregular,hebben – had – gehad (hebben),,data/irregular-verbs.csv
+IV-044,verb,core,,irregular,helpen – hielp – geholpen (hebben),,data/irregular-verbs.csv
+IV-045,verb,core,,irregular,heten – heette – geheten (hebben),,data/irregular-verbs.csv
+IV-046,verb,core,,irregular,houden – hield – gehouden (hebben),,data/irregular-verbs.csv
+IV-047,verb,core,,irregular,kiezen – koos – gekozen (hebben),,data/irregular-verbs.csv
+IV-048,verb,core,,irregular,kijken – keek – gekeken (hebben),,data/irregular-verbs.csv
+IV-049,verb,extra,,irregular,klimmen – klom – geklommen (hebben),,data/irregular-verbs.csv
+IV-050,verb,extra,,irregular,klinken – klonk – geklonken (hebben),,data/irregular-verbs.csv
+IV-051,verb,extra,,irregular,knijpen – kneep – geknepen (hebben),,data/irregular-verbs.csv
+IV-052,verb,core,,irregular,komen – kwam – gekomen (zijn),,data/irregular-verbs.csv
+IV-053,verb,core,,irregular,kopen – kocht – gekocht (hebben),,data/irregular-verbs.csv
+IV-054,verb,core,,irregular,krijgen – kreeg – gekregen (hebben),,data/irregular-verbs.csv
+IV-055,verb,extra,,irregular,krimpen – kromp – gekrompen (zijn / hebben),,data/irregular-verbs.csv
+IV-056,verb,extra,,irregular,kruipen – kroop – gekropen (zijn / hebben),,data/irregular-verbs.csv
+IV-057,verb,core,,irregular,kunnen – kon – gekund (hebben),,data/irregular-verbs.csv
+IV-058,verb,core,,irregular,lachen – lachte – gelachen (hebben),,data/irregular-verbs.csv
+IV-059,verb,extra,,irregular,laden – laadde – geladen (hebben),,data/irregular-verbs.csv
+IV-060,verb,core,,irregular,laten – liet – gelaten (hebben),,data/irregular-verbs.csv
+IV-061,verb,core,,irregular,lezen – las – gelezen (hebben),,data/irregular-verbs.csv
+IV-062,verb,extra,,irregular,liegen – loog – gelogen (hebben),,data/irregular-verbs.csv
+IV-063,verb,core,,irregular,liggen – lag – gelegen (hebben),,data/irregular-verbs.csv
+IV-064,verb,extra,,irregular,lijden – leed – geleden (hebben),,data/irregular-verbs.csv
+IV-065,verb,core,,irregular,lijken – leek – geleken (hebben),,data/irregular-verbs.csv
+IV-066,verb,core,,irregular,lopen – liep – gelopen (hebben),,data/irregular-verbs.csv
+IV-067,verb,core,,irregular,meten – mat – gemeten (hebben),,data/irregular-verbs.csv
+IV-068,verb,extra,,irregular,mijden – meed – gemeden (hebben),,data/irregular-verbs.csv
+IV-069,verb,core,,irregular,moeten – moest – gemoeten (hebben),,data/irregular-verbs.csv
+IV-070,verb,core,,irregular,mogen – mocht – gemogen (hebben),,data/irregular-verbs.csv
+IV-071,verb,core,,irregular,nemen – nam – genomen (hebben),,data/irregular-verbs.csv
+IV-072,verb,extra,,irregular,ontwerpen – ontwierp – ontworpen (hebben),,data/irregular-verbs.csv
+IV-073,verb,core,,irregular,opschieten – schoot op – opgeschoten (zijn / hebben),,data/irregular-verbs.csv
+IV-074,verb,extra,,irregular,opwinden – wond op – opgewonden (hebben),,data/irregular-verbs.csv
+IV-075,verb,extra,,irregular,overlijden – overleed – overleden (zijn),,data/irregular-verbs.csv
+IV-076,verb,extra,,irregular,prijzen – prees – geprezen (hebben),,data/irregular-verbs.csv
+IV-077,verb,extra,,irregular,raden – raadde – geraden (hebben),,data/irregular-verbs.csv
+IV-078,verb,core,,irregular,rijden – reed – gereden (zijn / hebben),,data/irregular-verbs.csv
+IV-079,verb,core,,irregular,roepen – riep – geroepen (hebben),,data/irregular-verbs.csv
+IV-080,verb,core,,irregular,ruiken – rook – geroken (hebben),,data/irregular-verbs.csv
+IV-081,verb,extra,,irregular,scheiden – scheidde – gescheiden (zijn / hebben),,data/irregular-verbs.csv
+IV-082,verb,extra,,irregular,schelden – schold – gescholden (hebben),,data/irregular-verbs.csv
+IV-083,verb,extra,,irregular,schenden – schond – geschonden (hebben),,data/irregular-verbs.csv
+IV-084,verb,extra,,irregular,schenken – schonk – geschonken (hebben),,data/irregular-verbs.csv
+IV-085,verb,extra,,irregular,scheppen – schiep – geschapen (hebben),,data/irregular-verbs.csv
+IV-086,verb,extra,,irregular,scheren – schoor – geschoren (hebben),,data/irregular-verbs.csv
+IV-087,verb,extra,,irregular,schieten – schoot – geschoten (zijn / hebben),,data/irregular-verbs.csv
+IV-088,verb,extra,,irregular,schijnen – scheen – geschenen (hebben),,data/irregular-verbs.csv
+IV-089,verb,core,,irregular,schrijven – schreef – geschreven (hebben),,data/irregular-verbs.csv
+IV-090,verb,core,,irregular,schrikken – schrok – geschrokken (zijn),,data/irregular-verbs.csv
+IV-091,verb,extra,,irregular,schuiven – schoof – geschoven (hebben / zijn),,data/irregular-verbs.csv
+IV-092,verb,extra,,irregular,slaan – sloeg – geslagen (hebben),,data/irregular-verbs.csv
+IV-093,verb,core,,irregular,slapen – sliep – geslapen (hebben),,data/irregular-verbs.csv
+IV-094,verb,extra,,irregular,slijpen – sleep – geslepen (hebben),,data/irregular-verbs.csv
+IV-095,verb,extra,,irregular,sluipen – sloop – geslopen (zijn / hebben),,data/irregular-verbs.csv
+IV-096,verb,core,,irregular,sluiten – sloot – gesloten (hebben),,data/irregular-verbs.csv
+IV-097,verb,extra,,irregular,smelten – smolt – gesmolten (hebben),,data/irregular-verbs.csv
+IV-098,verb,core,,irregular,snijden – sneed – gesneden (hebben),,data/irregular-verbs.csv
+IV-099,verb,extra,,irregular,snuiten – snoot – gesnoten (hebben),,data/irregular-verbs.csv
+IV-100,verb,extra,,irregular,snuiven – snoof – gesnoven (hebben),,data/irregular-verbs.csv
+IV-101,verb,extra,,irregular,spannen – spande – gespannen (hebben),,data/irregular-verbs.csv
+IV-102,verb,extra,,irregular,spijten – speet (het) – gespeten (hebben),,data/irregular-verbs.csv
+IV-103,verb,core,,irregular,spreken – sprak – gesproken (hebben),,data/irregular-verbs.csv
+IV-104,verb,core,,irregular,springen – sprong – gesprongen (zijn / hebben),,data/irregular-verbs.csv
+IV-105,verb,extra,,irregular,spuiten – spoot – gespoten (hebben / zijn),,data/irregular-verbs.csv
+IV-106,verb,core,,irregular,staan – stond – gestaan (hebben),,data/irregular-verbs.csv
+IV-107,verb,extra,,irregular,steken – stak – gestoken (hebben),,data/irregular-verbs.csv
+IV-108,verb,extra,,irregular,stelen – stal – gestolen (hebben),,data/irregular-verbs.csv
+IV-109,verb,core,,irregular,sterven – stierf – gestorven (zijn),,data/irregular-verbs.csv
+IV-110,verb,core,,irregular,stijgen – steeg – gestegen (zijn),,data/irregular-verbs.csv
+IV-111,verb,extra,,irregular,stinken – stonk – gestonken (hebben),,data/irregular-verbs.csv
+IV-112,verb,extra,,irregular,strijden – streed – gestreden (hebben),,data/irregular-verbs.csv
+IV-113,verb,extra,,irregular,strijken – streek – gestreken (hebben),,data/irregular-verbs.csv
+IV-114,verb,extra,,irregular,treden – trad – getreden (zijn / hebben),,data/irregular-verbs.csv
+IV-115,verb,extra,,irregular,treffen – trof – getroffen (hebben),,data/irregular-verbs.csv
+IV-116,verb,core,,irregular,trekken – trok – getrokken (hebben / zijn),,data/irregular-verbs.csv
+IV-117,verb,core,,irregular,vallen – viel – gevallen (zijn),,data/irregular-verbs.csv
+IV-118,verb,extra,,irregular,vangen – ving – gevangen (hebben),,data/irregular-verbs.csv
+IV-119,verb,extra,,irregular,varen – voer – gevaren (zijn / hebben),,data/irregular-verbs.csv
+IV-120,verb,extra,,irregular,vechten – vocht – gevochten (hebben),,data/irregular-verbs.csv
+IV-121,verb,extra,,irregular,verbannen – verbande – verbannen (hebben),,data/irregular-verbs.csv
+IV-122,verb,core,,irregular,verbieden – verbood – verboden (hebben),,data/irregular-verbs.csv
+IV-123,verb,core,,irregular,verdwijnen – verdween – verdwenen (zijn),,data/irregular-verbs.csv
+IV-124,verb,core,,irregular,vergelijken – vergeleek – vergeleken (hebben),,data/irregular-verbs.csv
+IV-125,verb,core,,irregular,vergeten – vergat – vergeten (zijn / hebben),,data/irregular-verbs.csv
+IV-126,verb,core,,irregular,verliezen – verloor – verloren (hebben / zijn),,data/irregular-verbs.csv
+IV-127,verb,extra,,irregular,vermijden – vermeed – vermeden (hebben),,data/irregular-verbs.csv
+IV-128,verb,extra,,irregular,verraden – verraadde – verraden (hebben),,data/irregular-verbs.csv
+IV-129,verb,extra,,irregular,verschuilen – verschool – verscholen (zijn / hebben),,data/irregular-verbs.csv
+IV-130,verb,core,,irregular,vertrekken – vertrok – vertrokken (zijn),,data/irregular-verbs.csv
+IV-131,verb,extra,,irregular,verwijten – verweet – verweten (hebben),,data/irregular-verbs.csv
+IV-132,verb,extra,,irregular,verzinnen – verzon – verzonnen (hebben),,data/irregular-verbs.csv
+IV-133,verb,extra,,irregular,verzoeken – verzocht – verzocht (hebben),,data/irregular-verbs.csv
+IV-134,verb,core,,irregular,vinden – vond – gevonden (hebben),,data/irregular-verbs.csv
+IV-135,verb,extra,,irregular,vlechten – vlocht – gevlochten (hebben),,data/irregular-verbs.csv
+IV-136,verb,core,,irregular,vliegen – vloog – gevlogen (zijn / hebben),,data/irregular-verbs.csv
+IV-137,verb,extra,,irregular,vouwen – vouwde – gevouwen (hebben),,data/irregular-verbs.csv
+IV-138,verb,core,,irregular,vragen – vroeg – gevraagd (hebben),,data/irregular-verbs.csv
+IV-139,verb,core,,irregular,vriezen – vroor (het) – gevroren (hebben),,data/irregular-verbs.csv
+IV-140,verb,core,,irregular,waaien – waaide/woei – gewaaid (hebben),,data/irregular-verbs.csv
+IV-141,verb,core,,irregular,wassen – waste – gewassen (hebben),,data/irregular-verbs.csv
+IV-142,verb,core,,irregular,wegen – woog – gewogen (hebben),,data/irregular-verbs.csv
+IV-143,verb,extra,,irregular,werpen – wierp – geworpen (hebben),,data/irregular-verbs.csv
+IV-144,verb,core,,irregular,weten – wist – geweten (hebben),,data/irregular-verbs.csv
+IV-145,verb,extra,,irregular,wijzen – wees – gewezen (hebben),,data/irregular-verbs.csv
+IV-146,verb,core,,irregular,willen – wilde / wou – gewild (hebben),,data/irregular-verbs.csv
+IV-147,verb,core,,irregular,winnen – won – gewonnen (hebben),,data/irregular-verbs.csv
+IV-148,verb,core,,irregular,worden – werd – geworden (zijn),,data/irregular-verbs.csv
+IV-149,verb,extra,,irregular,wrijven – wreef – gewreven (hebben),,data/irregular-verbs.csv
+IV-150,verb,extra,,irregular,wringen – wrong – gewrongen (hebben),,data/irregular-verbs.csv
+IV-151,verb,core,,irregular,zeggen – zei – gezegd (hebben),,data/irregular-verbs.csv
+IV-152,verb,extra,,irregular,zenden – zond – gezonden (hebben),,data/irregular-verbs.csv
+IV-153,verb,core,,irregular,zien – zag – gezien (hebben),,data/irregular-verbs.csv
+IV-154,verb,core,,irregular,zijn – was – geweest (zijn),,data/irregular-verbs.csv
+IV-155,verb,core,,irregular,zingen – zong – gezongen (hebben),,data/irregular-verbs.csv
+IV-156,verb,extra,,irregular,zinken – zonk – gezonken (zijn),,data/irregular-verbs.csv
+IV-157,verb,core,,irregular,zitten – zat – gezeten (hebben),,data/irregular-verbs.csv
+IV-158,verb,core,,irregular,zoeken – zocht – gezocht (hebben),,data/irregular-verbs.csv
+IV-159,verb,extra,,irregular,zuigen – zoog – gezogen (hebben),,data/irregular-verbs.csv
+IV-160,verb,core,,irregular,zullen – zou – - (-),,data/irregular-verbs.csv
+IV-161,verb,core,,irregular,zwemmen – zwom – gezwommen (zijn / hebben),,data/irregular-verbs.csv
+IV-162,verb,extra,,irregular,zweren – zweerde / zwoer – gezworen (hebben),,data/irregular-verbs.csv
+IV-163,verb,extra,,irregular,zwerven – zwierf – gezworven (hebben),,data/irregular-verbs.csv
+IV-164,verb,extra,,irregular,zwijgen – zweeg – gezwegen (hebben),,data/irregular-verbs.csv
+PV-001,verb,extra,,preposition,aandacht besteden aan,,data/verbs-with-fixed-preposition.csv
+PV-002,verb,core,,preposition,zich aanpassen aan,,data/verbs-with-fixed-preposition.csv
+PV-003,verb,core,,preposition,afhangen van,,data/verbs-with-fixed-preposition.csv
+PV-004,verb,extra,,preposition,afhankelijk zijn van,,data/verbs-with-fixed-preposition.csv
+PV-005,verb,core,,preposition,akkoord gaan met,,data/verbs-with-fixed-preposition.csv
+PV-006,verb,core,,preposition,bang zijn voor,,data/verbs-with-fixed-preposition.csv
+PV-007,verb,core,,preposition,beginnen aan / met,,data/verbs-with-fixed-preposition.csv
+PV-008,verb,core,,preposition,behoefte hebben aan,,data/verbs-with-fixed-preposition.csv
+PV-009,verb,extra,,preposition,behoren tot,,data/verbs-with-fixed-preposition.csv
+PV-010,verb,extra,,preposition,belangstelling hebben voor,,data/verbs-with-fixed-preposition.csv
+PV-011,verb,extra,,preposition,zich bemoeien met,,data/verbs-with-fixed-preposition.csv
+PV-012,verb,extra,,preposition,bestaan uit,,data/verbs-with-fixed-preposition.csv
+PV-013,verb,extra,,preposition,zich bewust zijn van,,data/verbs-with-fixed-preposition.csv
+PV-014,verb,core,,preposition,bezig zijn met,,data/verbs-with-fixed-preposition.csv
+PV-015,verb,extra,,preposition,bezorgd zijn over,,data/verbs-with-fixed-preposition.csv
+PV-016,verb,core,,preposition,blij zijn met,,data/verbs-with-fixed-preposition.csv
+PV-017,verb,core,,preposition,boos zijn op,,data/verbs-with-fixed-preposition.csv
+PV-018,verb,core,,preposition,deelnemen aan,,data/verbs-with-fixed-preposition.csv
+PV-019,verb,core,,preposition,denken aan / over,,data/verbs-with-fixed-preposition.csv
+PV-020,verb,core,,preposition,dol zijn op,,data/verbs-with-fixed-preposition.csv
+PV-021,verb,core,,preposition,het eens zijn met,,data/verbs-with-fixed-preposition.csv
+PV-022,verb,core,,preposition,zich ergeren aan,,data/verbs-with-fixed-preposition.csv
+PV-023,verb,extra,,preposition,ervaring hebben met,,data/verbs-with-fixed-preposition.csv
+PV-024,verb,extra,,preposition,feliciteren met,,data/verbs-with-fixed-preposition.csv
+PV-025,verb,extra,,preposition,gebrek hebben aan,,data/verbs-with-fixed-preposition.csv
+PV-026,verb,core,,preposition,gebruik maken van,,data/verbs-with-fixed-preposition.csv
+PV-027,verb,core,,preposition,geïnteresseerd zijn in,,data/verbs-with-fixed-preposition.csv
+PV-028,verb,core,,preposition,gek zijn op,,data/verbs-with-fixed-preposition.csv
+PV-029,verb,extra,,preposition,geloven in,,data/verbs-with-fixed-preposition.csv
+PV-030,verb,extra,,preposition,gelukkig zijn met,,data/verbs-with-fixed-preposition.csv
+PV-031,verb,core,,preposition,genieten van,,data/verbs-with-fixed-preposition.csv
+PV-032,verb,extra,,preposition,gepaard gaan met,,data/verbs-with-fixed-preposition.csv
+PV-033,verb,extra,,preposition,geschikt zijn voor,,data/verbs-with-fixed-preposition.csv
+PV-034,verb,core,,preposition,gewend zijn aan,,data/verbs-with-fixed-preposition.csv
+PV-035,verb,core,,preposition,goed zijn in,,data/verbs-with-fixed-preposition.csv
+PV-036,verb,core,,preposition,een hekel hebben aan,,data/verbs-with-fixed-preposition.csv
+PV-037,verb,core,,preposition,op de hoogte zijn van,,data/verbs-with-fixed-preposition.csv
+PV-038,verb,extra,,preposition,hopen op,,data/verbs-with-fixed-preposition.csv
+PV-039,verb,core,,preposition,houden van,,data/verbs-with-fixed-preposition.csv
+PV-040,verb,core,,preposition,zich houden aan,,data/verbs-with-fixed-preposition.csv
+PV-041,verb,core,,preposition,informeren naar,,data/verbs-with-fixed-preposition.csv
+PV-042,verb,extra,,preposition,interesse hebben in,,data/verbs-with-fixed-preposition.csv
+PV-043,verb,extra,,preposition,invloed hebben op,,data/verbs-with-fixed-preposition.csv
+PV-044,verb,core,,preposition,kijken naar,,data/verbs-with-fixed-preposition.csv
+PV-045,verb,extra,,preposition,kritiek hebben op,,data/verbs-with-fixed-preposition.csv
+PV-046,verb,extra,,preposition,kwaad zijn op,,data/verbs-with-fixed-preposition.csv
+PV-047,verb,extra,,preposition,lachen om,,data/verbs-with-fixed-preposition.csv
+PV-048,verb,core,,preposition,lijken op,,data/verbs-with-fixed-preposition.csv
+PV-049,verb,core,,preposition,luisteren naar,,data/verbs-with-fixed-preposition.csv
+PV-050,verb,core,,preposition,meedoen met,,data/verbs-with-fixed-preposition.csv
+PV-051,verb,extra,,preposition,ongerust zijn over,,data/verbs-with-fixed-preposition.csv
+PV-052,verb,core,,preposition,ophouden met,,data/verbs-with-fixed-preposition.csv
+PV-053,verb,extra,,preposition,opkomen voor,,data/verbs-with-fixed-preposition.csv
+PV-054,verb,extra,,preposition,opzien tegen,,data/verbs-with-fixed-preposition.csv
+PV-055,verb,extra,,preposition,overtuigen van,,data/verbs-with-fixed-preposition.csv
+PV-056,verb,core,,preposition,passen op / bij,,data/verbs-with-fixed-preposition.csv
+PV-057,verb,extra,,preposition,plezier hebben in / van,,data/verbs-with-fixed-preposition.csv
+PV-058,verb,extra,,preposition,profiteren van,,data/verbs-with-fixed-preposition.csv
+PV-059,verb,core,,preposition,reageren op,,data/verbs-with-fixed-preposition.csv
+PV-060,verb,extra,,preposition,recht hebben op,,data/verbs-with-fixed-preposition.csv
+PV-061,verb,extra,,preposition,rekenen op,,data/verbs-with-fixed-preposition.csv
+PV-062,verb,core,,preposition,rekening houden met,,data/verbs-with-fixed-preposition.csv
+PV-063,verb,extra,,preposition,zich schamen voor,,data/verbs-with-fixed-preposition.csv
+PV-064,verb,core,,preposition,schrikken van,,data/verbs-with-fixed-preposition.csv
+PV-065,verb,core,,preposition,slagen voor,,data/verbs-with-fixed-preposition.csv
+PV-066,verb,extra,,preposition,slecht zijn in,,data/verbs-with-fixed-preposition.csv
+PV-067,verb,core,,preposition,solliciteren naar,,data/verbs-with-fixed-preposition.csv
+PV-068,verb,core,,preposition,spijt hebben van,,data/verbs-with-fixed-preposition.csv
+PV-069,verb,extra,,preposition,stemmen op,,data/verbs-with-fixed-preposition.csv
+PV-070,verb,core,,preposition,stoppen met,,data/verbs-with-fixed-preposition.csv
+PV-071,verb,extra,,preposition,teleurgesteld zijn in,,data/verbs-with-fixed-preposition.csv
+PV-072,verb,core,,preposition,tevreden zijn met / over,,data/verbs-with-fixed-preposition.csv
+PV-073,verb,extra,,preposition,toevoegen aan,,data/verbs-with-fixed-preposition.csv
+PV-074,verb,core,,preposition,trek hebben in,,data/verbs-with-fixed-preposition.csv
+PV-075,verb,core,,preposition,trots zijn op,,data/verbs-with-fixed-preposition.csv
+PV-076,verb,extra,,preposition,trouwen met,,data/verbs-with-fixed-preposition.csv
+PV-077,verb,extra,,preposition,verantwoordelijk zijn voor,,data/verbs-with-fixed-preposition.csv
+PV-078,verb,extra,,preposition,zich verdiepen in,,data/verbs-with-fixed-preposition.csv
+PV-079,verb,extra,,preposition,verdriet hebben om,,data/verbs-with-fixed-preposition.csv
+PV-080,verb,extra,,preposition,vergelijken met,,data/verbs-with-fixed-preposition.csv
+PV-081,verb,extra,,preposition,zich vergissen in,,data/verbs-with-fixed-preposition.csv
+PV-082,verb,core,,preposition,zich verheugen op,,data/verbs-with-fixed-preposition.csv
+PV-083,verb,extra,,preposition,verlangen naar,,data/verbs-with-fixed-preposition.csv
+PV-084,verb,extra,,preposition,verliefd zijn op,,data/verbs-with-fixed-preposition.csv
+PV-085,verb,extra,,preposition,verliezen van,,data/verbs-with-fixed-preposition.csv
+PV-086,verb,extra,,preposition,verslaafd zijn aan,,data/verbs-with-fixed-preposition.csv
+PV-087,verb,extra,,preposition,verstand hebben van,,data/verbs-with-fixed-preposition.csv
+PV-088,verb,extra,,preposition,vertrouwen op,,data/verbs-with-fixed-preposition.csv
+PV-089,verb,extra,,preposition,vluchten voor,,data/verbs-with-fixed-preposition.csv
+PV-090,verb,extra,,preposition,voldoen aan,,data/verbs-with-fixed-preposition.csv
+PV-091,verb,core,,preposition,zich voorbereiden op,,data/verbs-with-fixed-preposition.csv
+PV-092,verb,core,,preposition,vragen naar / om / over,,data/verbs-with-fixed-preposition.csv
+PV-093,verb,extra,,preposition,waarschuwen voor,,data/verbs-with-fixed-preposition.csv
+PV-094,verb,core,,preposition,wachten op,,data/verbs-with-fixed-preposition.csv
+PV-095,verb,core,,preposition,wennen aan,,data/verbs-with-fixed-preposition.csv
+PV-096,verb,extra,,preposition,winnen van,,data/verbs-with-fixed-preposition.csv
+PV-097,verb,extra,,preposition,zeker zijn van,,data/verbs-with-fixed-preposition.csv
+PV-098,verb,core,,preposition,zich aanmelden voor,,data/verbs-with-fixed-preposition.csv
+PV-099,verb,extra,,preposition,zich abonneren op,,data/verbs-with-fixed-preposition.csv
+PV-100,verb,extra,,preposition,zich afmelden voor,,data/verbs-with-fixed-preposition.csv
+PV-101,verb,core,,preposition,zich inschrijven voor,,data/verbs-with-fixed-preposition.csv
+PV-102,verb,extra,,preposition,zich interesseren voor,,data/verbs-with-fixed-preposition.csv
+PV-103,verb,extra,,preposition,zich melden bij,,data/verbs-with-fixed-preposition.csv
+PV-104,verb,extra,,preposition,zich verbazen over,,data/verbs-with-fixed-preposition.csv
+PV-105,verb,extra,,preposition,zich voorstellen aan,,data/verbs-with-fixed-preposition.csv
+PV-106,verb,core,,preposition,zich zorgen maken over,,data/verbs-with-fixed-preposition.csv
+PV-107,verb,core,,preposition,zin hebben in,,data/verbs-with-fixed-preposition.csv
+PV-108,verb,core,,preposition,zoeken naar,,data/verbs-with-fixed-preposition.csv
+PV-109,verb,core,,preposition,zorgen voor,,data/verbs-with-fixed-preposition.csv
+RV-001,verb,skip,,reflexive,zich aanpassen aan,Konden jullie je makkelijk aanpassen aan het Nederlandse weer?,data/reflexive-verbs.csv
+RV-002,verb,skip,,reflexive,zich abonneren op,,data/reflexive-verbs.csv
+RV-003,verb,core,,reflexive,zich afvragen,Vragen jullie je weleens af wanneer jullie perfect Nederlands spreken?,data/reflexive-verbs.csv
+RV-004,verb,extra,,reflexive,zich amuseren,,data/reflexive-verbs.csv
+RV-005,verb,skip,,reflexive,zich aanmelden voor,,data/reflexive-verbs.csv
+RV-006,verb,skip,,reflexive,zich afmelden voor,,data/reflexive-verbs.csv
+RV-007,verb,core,,reflexive,zich douchen,,data/reflexive-verbs.csv
+RV-008,verb,skip,,reflexive,zich ergeren aan,Ergerden je ouders zich weleens aan jouw gedrag als kind?,data/reflexive-verbs.csv
+RV-009,verb,core,,reflexive,zich haasten,Is je dag rustig begonnen of moest je je vanochtend haasten?,data/reflexive-verbs.csv
+RV-010,verb,core,,reflexive,zich herinneren,Wat herinner je je nog van je eerste cursus Nederlands?,data/reflexive-verbs.csv
+RV-011,verb,skip,,reflexive,zich houden aan,Houden jullie je altijd aan de verkeersregels in Nederland?,data/reflexive-verbs.csv
+RV-012,verb,skip,,reflexive,zich inschrijven voor,,data/reflexive-verbs.csv
+RV-013,verb,skip,,reflexive,zich interesseren voor,Wij interesseren ons niet voor lokale politiek.,data/reflexive-verbs.csv
+RV-014,verb,skip,,reflexive,zich melden bij,,data/reflexive-verbs.csv
+RV-015,verb,extra,,reflexive,zich opmaken,,data/reflexive-verbs.csv
+RV-016,verb,skip,,reflexive,zich schamen voor,Ik schaamde me vroeger voor mijn slechte cijfers op school.,data/reflexive-verbs.csv
+RV-017,verb,core,,reflexive,zich scheren,,data/reflexive-verbs.csv
+RV-018,verb,skip,,reflexive,zich verbazen over,Jij verbaasde je over de uitkomst van de verkiezingen.,data/reflexive-verbs.csv
+RV-019,verb,skip,,reflexive,zich vergissen in,Ik vergis me wel eens in de datum van een afspraak.,data/reflexive-verbs.csv
+RV-020,verb,skip,,reflexive,zich verheugen op,Verheugen jullie je op een leuke activiteit binnenkort?,data/reflexive-verbs.csv
+RV-021,verb,core,,reflexive,zich vermaken,Kon je je altijd goed vermaken?,data/reflexive-verbs.csv
+RV-022,verb,core,,reflexive,zich verslapen,Verslaap je je weleens?,data/reflexive-verbs.csv
+RV-023,verb,core,,reflexive,zich vervelen,Verveelde je je als kind vaak?,data/reflexive-verbs.csv
+RV-024,verb,core,,reflexive,zich voelen,Hoe voel je je vandaag?,data/reflexive-verbs.csv
+RV-025,verb,skip,,reflexive,zich voorbereiden op,Ik weet niet hoe ik me daarop moet voorbereiden.,data/reflexive-verbs.csv
+RV-026,verb,skip,,reflexive,zich voorstellen aan,Wanneer heb je je aan je medecursisten voorgesteld?,data/reflexive-verbs.csv
+RV-027,verb,core,,reflexive,zich voorstellen,Ik kan me voorstellen dat het Nederlandse weer mensen depressief maakt.,data/reflexive-verbs.csv
+RV-028,verb,core,,reflexive,zich wassen,,data/reflexive-verbs.csv
+RV-029,verb,skip,,reflexive,zich zorgen maken over,Maak je je zorgen over bepaalde personen?,data/reflexive-verbs.csv
+RV-030,verb,extra,,reflexive,zich realiseren,U realiseert zich niet hoeveel problemen er in de horeca waren door corona.,data/reflexive-verbs.csv
+RV-031,verb,extra,,reflexive,zich inzetten voor,Mijn buurman zet zich als vrijwilliger voor vluchtelingen in.,data/reflexive-verbs.csv
+RV-032,verb,extra,,reflexive,zich focussen op,Jullie focussen je meer op de landelijke politiek.,data/reflexive-verbs.csv
+RV-033,verb,extra,,reflexive,zich oriënteren op,Ze oriënteren zich op een politieke carrière in Den Haag.,data/reflexive-verbs.csv
+RV-034,verb,skip,,reflexive,zich verdiepen in,Hij zou zich meer in politiek moeten verdiepen.,data/reflexive-verbs.csv
+RV-035,verb,skip,,reflexive,zich bemoeien met,,data/reflexive-verbs.csv
+RV-036,verb,skip,,reflexive,zich bewust zijn van,,data/reflexive-verbs.csv
+RV-037,verb,core,,reflexive,zich storen aan,Stoor jij je weleens aan iets in je stad of dorp?,data/reflexive-verbs.csv
+P0-01,question,core,,G1.1,Wat doe je elke ochtend?,,05-conversation-prompts.md#P0
+P0-02,question,core,,G1.1,Wat doe je elke middag?,,05-conversation-prompts.md#P0
+P0-03,question,core,,G1.1,Wat doe je elke avond?,,05-conversation-prompts.md#P0
+P0-04,question,extra,,G1.1,Wat doen jullie vandaag in de les?,,05-conversation-prompts.md#P0
+P0-05,question,core,,G1.1,Wat doe je meestal in het weekend?,,05-conversation-prompts.md#P0
+P0-06,question,core,,G1.1,Wat doe je morgen?,,05-conversation-prompts.md#P0
+P0-07,question,core,,G1.1,Wat doe je aanstaande vrijdag?,,05-conversation-prompts.md#P0
+P0-08,question,core,,G1.1,Wat doe je komende zondag?,,05-conversation-prompts.md#P0
+P0-09,question,core,,G1.1,Wat doen Nederlanders op Koningsdag?,,05-conversation-prompts.md#P0
+P0-10,question,core,,G1.1,Wat doe je in je vrije tijd?,,05-conversation-prompts.md#P0
+P0-11,question,core,,G1.1,Wie zijn je buren?,,05-conversation-prompts.md#P0
+P0-12,question,core,,G1.1,Welke talen spreek je?,,05-conversation-prompts.md#P0
+P0-13,question,core,,G1.1,Vertel iets over je familie. Heb je broer en zussen? Hoe heten ze? Waar wonen ze? Wat doen ze? enz.,,05-conversation-prompts.md#P0
+P0-14,question,core,,G1.1,Vertel iets over je woonsituatie. Waar woon je? Wat vind je van je buurt? Welke voorzieningen heeft je buurt? Hoe zijn je buren? enz.,,05-conversation-prompts.md#P0
+P0-15,question,core,,G1.1,Vertel iets over je studie of werk. Wat doe? Wat vind je leuk? Wat vind je niet leuk? enz.,,05-conversation-prompts.md#P0
+P1-01,question,extra,,G1.2,Hoe laat is deze les begonnen?,,05-conversation-prompts.md#P1
+P1-02,question,core,,G1.2,Waar ben je afgelopen weekend geweest?,,05-conversation-prompts.md#P1
+P1-03,question,core,,G1.2,Wat heb je gisteren gedaan?,,05-conversation-prompts.md#P1
+P1-04,question,core,,G1.2,"Heb je gisteren gekookt? Zo ja, wat heb je gekookt?",,05-conversation-prompts.md#P1
+P1-05,question,core,,G1.2,Wat heb je vanochtend bij het ontbijt gegeten en gedronken?,,05-conversation-prompts.md#P1
+P1-06,question,core,,G1.2,Wanneer ben je naar Nederland gekomen?,,05-conversation-prompts.md#P1
+P1-07,question,core,,G1.2,Wanneer ben je begonnen met Nederlands leren?,,05-conversation-prompts.md#P1
+P1-08,question,core,,G1.2,"Is je niveau Nederlands de afgelopen maanden beter geworden, denk je?",,05-conversation-prompts.md#P1
+P1-09,question,extra,,G1.2,"Hoe ben je naar de les gekomen, te voet, met de auto of met het openbaar vervoer?",,05-conversation-prompts.md#P1
+P1-10,question,core,,G1.2,Heb je in je eigen land gestudeerd of (ook) in Nederland?,,05-conversation-prompts.md#P1
+P1-11,question,core,,G1.2,"Heb je afgelopen week gewerkt? Zo ja, hoeveel uur?",,05-conversation-prompts.md#P1
+P1-12,question,core,,G1.2,Heb je weleens e-mails of appjes in het Nederlands geschreven?,,05-conversation-prompts.md#P1
+P1-13,question,core,,G1.2,"Heb je de afgelopen tijd regelmatig Nederlands gesproken? Zo ja, met wie?",,05-conversation-prompts.md#P1
+P1-14,question,core,,G1.2,"Heb je gisteren televisie gekeken? Zo ja, wat heb je gezien?",,05-conversation-prompts.md#P1
+P1-15,question,core,,G1.2,Welke film heb je als laatste gezien?,,05-conversation-prompts.md#P1
+P1-16,question,core,,G1.2,Welk boek heb je als laatste gelezen?,,05-conversation-prompts.md#P1
+P1-17,question,core,,G1.2,Is jouw energierekening de afgelopen maanden gestegen of gedaald?,,05-conversation-prompts.md#P1
+P1-18,question,core,,G1.2,"Heb je recent iets nieuws gekocht wat je graag wilde hebben? Zo ja, wat?",,05-conversation-prompts.md#P1
+P1-19,question,core,,G1.2,"Heb je een partner? Zo ja, wanneer en waar heb je je partner ontmoet?",,05-conversation-prompts.md#P1
+P1-20,question,core,,G1.2,"Ben je getrouwd? Zo ja, hoe lang ben je getrouwd?",,05-conversation-prompts.md#P1
+P1b-01,question,extra,,G1.3,Kende je al cursisten uit deze groep voordat de cursus begon?,,05-conversation-prompts.md#P1b
+P1b-02,question,extra,,G1.3,Hoe vond je de eerste les van de cursus? Moeilijk of makkelijk?,,05-conversation-prompts.md#P1b
+P1b-03,question,extra,,G1.3,Hoe laat begon de les vandaag?,,05-conversation-prompts.md#P1b
+P1b-04,question,extra,,G1.3,Wat deed je voordat je naar de les kwam?,,05-conversation-prompts.md#P1b
+P1b-05,question,core,,G1.3,Hoe laat vertrok je vandaag van huis?,,05-conversation-prompts.md#P1b
+P1b-06,question,core,,G1.3,Fietste je vroeger weleens? En nu?,,05-conversation-prompts.md#P1b
+P1b-07,question,core,,G1.3,Werkten je ouders vroeger allebei? Wat voor werk deden ze?,,05-conversation-prompts.md#P1b
+P1b-08,question,core,,G1.3,Had je vroeger veel contact met je grootouders? Ging je naar ze toe of kwamen ze bij jou thuis?,,05-conversation-prompts.md#P1b
+P1b-09,question,core,,G1.3,Hoe ging je vroeger naar school? Ging je dan zelf of werd je naar school gebracht?,,05-conversation-prompts.md#P1b
+P1b-10,question,core,,G1.3,Van hoe laat tot hoe laat moest je elke dag op school zijn?,,05-conversation-prompts.md#P1b
+P1b-11,question,core,,G1.3,Hoe oud was je toen je met je studie begon? En in welk jaar studeerde je af?,,05-conversation-prompts.md#P1b
+P1b-12,question,core,,G1.3,Ging je vroeger vaak uit met vrienden? En nu?,,05-conversation-prompts.md#P1b
+P1b-13,question,core,,G1.3,Las je vroeger veel? Wat las je dan? En nu?,,05-conversation-prompts.md#P1b
+P1b-14,question,core,,G1.3,Was je vroeger sportief? Welke sport beoefende je? En nu?,,05-conversation-prompts.md#P1b
+P1b-15,question,core,,G1.3,Wat wist je van Nederland voordat je naar Nederland kwam?,,05-conversation-prompts.md#P1b
+P1c-01,question,core,,G1.4,Wat deed je nadat je vanochtend had ontbeten?,,05-conversation-prompts.md#P1c
+P1c-02,question,core,,G1.4,Wat deed je nadat je gisteren was thuisgekomen?,,05-conversation-prompts.md#P1c
+P1c-03,question,extra,,G1.4,Wat deden jullie toen de vorige les was afgelopen?,,05-conversation-prompts.md#P1c
+P1c-04,question,extra,,G1.4,Wat deed je nadat je je huiswerk had gemaakt?,,05-conversation-prompts.md#P1c
+P1c-05,question,core,,G1.4,Wat deden jullie nadat jullie in een restaurant hadden gegeten?,,05-conversation-prompts.md#P1c
+P1c-06,question,core,,G1.4,Wat deed je toen je je diploma van de middelbare school had gehaald?,,05-conversation-prompts.md#P1c
+P1c-07,question,core,,G1.4,Wat deed je nadat je je studie (aan universiteit of HBO) had afgemaakt?,,05-conversation-prompts.md#P1c
+P1c-08,question,core,,G1.4,Wat deed je nadat je van vakantie was teruggekomen?,,05-conversation-prompts.md#P1c
+P1c-09,question,extra,,G1.4,Wat deden jullie toen de corona-pandemie was begonnen?,,05-conversation-prompts.md#P1c
+P1c-10,question,extra,,G1.4,Wat deden jullie nadat de corona-pandemie was afgelopen?,,05-conversation-prompts.md#P1c
+P1c-11,question,core,,G1.4,"Nadat John voor zijn eindexamen was geslaagd, … Voor die studie moest hij naar Amsterdam verhuizen.",,05-conversation-prompts.md#P1c
+P1c-12,question,core,,G1.4,"Nadat …, schepten we nog een tweede portie op ons bord. We hadden namelijk flinke honger.",,05-conversation-prompts.md#P1c
+P1c-13,question,core,,G1.4,"Nadat hij de hele week hard had gewerkt, … Hij wilde in het weekend even lekker ontspannen.",,05-conversation-prompts.md#P1c
+P1c-14,question,core,,G1.4,"Gisteren zijn we een dagje naar Amsterdam geweest. Toen we 's ochtends een paar uur door de stad hadden gelopen, …",,05-conversation-prompts.md#P1c
+P1c-15,question,core,,G1.4,Ik was erg blij toen … Het resultaat was beter dan ik had verwacht.,,05-conversation-prompts.md#P1c
+P1c-16,question,core,,G1.4,"Nadat Patrick naar een andere buurt was verhuisd, … Zo kreeg hij snel goed contact met zijn nieuwe buren.",,05-conversation-prompts.md#P1c
+P1c-17,question,core,,G1.4,"Toen …, was ik erg verbaasd. Ik kon het bijna niet geloven.",,05-conversation-prompts.md#P1c
+P1c-18,question,core,,G1.4,"Nadat …, zette ik de televisie aan om naar het nieuws te kijken.",,05-conversation-prompts.md#P1c
+P1c-19,question,core,,G1.4,"Nadat Ahmed om 23 uur naar bed was gegaan, … Daarom nam hij een slaappil in.",,05-conversation-prompts.md#P1c
+P1c-20,question,core,,G1.4,"Nadat ik mijn mailbox had gecontroleerd, … Mijn collega was blij dat ik haar zo snel terugmailde.",,05-conversation-prompts.md#P1c
+P2-01,question,core,,G1.5,Hoe laat ga je vandaag naar huis terug?,,05-conversation-prompts.md#P2
+P2-02,question,extra,,G1.5,Wanneer maak je je huiswerk meestal af?,,05-conversation-prompts.md#P2
+P2-03,question,extra,,G1.5,Met wie heb je het huiswerk van de vorige les besproken?,,05-conversation-prompts.md#P2
+P2-04,question,core,,G1.5,Is je Nederlandse woordenschat de laatste tijd toegenomen?,,05-conversation-prompts.md#P2
+P2-05,question,core,,G1.5,Op welke manier probeer je je woordenschat uit te breiden?,,05-conversation-prompts.md#P2
+P2-06,question,core,,G1.5,Is je Nederlandse spreekvaardigheid verbeterd of gelijk gebleven?,,05-conversation-prompts.md#P2
+P2-07,question,extra,,G1.5,Wanneer is deze cursus begonnen? En wanneer loopt de cursus af?,,05-conversation-prompts.md#P2
+P2-08,question,core,,G1.5,"Heb je Nederlandse vrienden? Zo ja, waar en wanneer heb je ze voor het eerst ontmoet?",,05-conversation-prompts.md#P2
+P2-09,question,core,,G1.5,"Heb je dit weekend iemand bezocht, of is er iemand bij jou langsgekomen?",,05-conversation-prompts.md#P2
+P2-10,question,core,,G1.5,Ben je afgelopen weekend uitgegaan of ben je thuisgebleven?,,05-conversation-prompts.md#P2
+P2-11,question,core,,G1.5,Vind je het fijn om in het weekend uit te slapen of sta je altijd vroeg op?,,05-conversation-prompts.md#P2
+P2-12,question,core,,G1.5,Gooi je etensresten meestal weg of bewaar je ze voor de volgende dag?,,05-conversation-prompts.md#P2
+P2-13,question,core,,G1.5,"Ben je de laatste maanden afgevallen, aangekomen of is je gewicht gelijk gebleven?",,05-conversation-prompts.md#P2
+P2-14,question,core,,G1.5,Is je huis rommelig of ruim je regelmatig op?,,05-conversation-prompts.md#P2
+P2-15,question,core,,G1.5,"Heb je de inrichting van je woonkamer kort geleden veranderd? Zo ja, wat heb je verplaatst?",,05-conversation-prompts.md#P2
+P2-16,question,core,,G1.5,"Als het regent, blijf je dan binnen of vind je het geen probleem om naar buiten te gaan?",,05-conversation-prompts.md#P2
+P2-17,question,core,,G1.5,Heeft buienradar het weer van vandaag goed voorspeld?,,05-conversation-prompts.md#P2
+P2-18,question,core,,G1.5,Was het weer goed of slecht toen je voor het eerst in Nederland aankwam?,,05-conversation-prompts.md#P2
+P2-19,question,core,,G1.5,"Wat viel je in Nederland op, toen je hier net een paar dagen was?",,05-conversation-prompts.md#P2
+P2-20,question,core,,G1.5,Na hoeveel tijd begreep je een beetje Nederlands?,,05-conversation-prompts.md#P2
+P3-01,question,extra,,G1.6,Wanneer heb je je aan je medecursisten voorgesteld?,,05-conversation-prompts.md#P3
+P3-02,question,core,,G1.6,"Verslaap je je weleens? Zo ja, hoe vaak gebeurt dat?",,05-conversation-prompts.md#P3
+P3-03,question,core,,G1.6,Ik vergis me wel eens in de datum van een afspraak. En jij?,,05-conversation-prompts.md#P3
+P3-04,question,core,,G1.6,Is je dag rustig begonnen of moest je je vanochtend haasten?,,05-conversation-prompts.md#P3
+P3-05,question,core,,G1.6,Ergerden je ouders zich weleens aan jouw gedrag als kind?,,05-conversation-prompts.md#P3
+P3-06,question,core,,G1.6,"Verheugen jullie je op een leuke activiteit binnenkort? Zo ja, waarop?",,05-conversation-prompts.md#P3
+P3-07,question,core,,G1.6,"Hoe voel je je vandaag? Beter of slechter dan gisteren, of hetzelfde?",,05-conversation-prompts.md#P3
+P3-08,question,core,,G1.6,Houden jullie je altijd aan de verkeersregels in Nederland?,,05-conversation-prompts.md#P3
+P3-09,question,core,,G1.6,Maak je je zorgen over bepaalde personen? Over wie?,,05-conversation-prompts.md#P3
+P3-10,question,core,,G1.6,Maak je je zorgen over bepaalde dingen of situaties? Waarover?,,05-conversation-prompts.md#P3
+P3-11,question,core,,G1.6,Verveelde je je als kind vaak of kon je je altijd goed vermaken?,,05-conversation-prompts.md#P3
+P3-12,question,extra,,G1.6,Wat herinner je je nog van je eerste cursus Nederlands?,,05-conversation-prompts.md#P3
+P3-13,question,core,,G1.6,Vragen jullie je weleens af wanneer jullie perfect Nederlands spreken?,,05-conversation-prompts.md#P3
+P3-14,question,core,,G1.6,Waar verbaasde je je over toen je net in Nederland was?,,05-conversation-prompts.md#P3
+P3-15,question,core,,G1.6,Konden jullie je makkelijk aanpassen aan het Nederlandse weer?,,05-conversation-prompts.md#P3
+P4-01,question,core,,G1.9,Hoe lang blijf je in Nederland wonen?,,05-conversation-prompts.md#P4
+P4-02,question,core,,G1.9,Staan jullie weleens buiten met de buren te praten?,,05-conversation-prompts.md#P4
+P4-03,question,core,,G1.9,Wanneer wil je op vakantie gaan? Waar wil je dan naartoe gaan?,,05-conversation-prompts.md#P4
+P4-04,question,core,,G1.9,Wat hoop je over vijf jaar te doen? En over twintig jaar?,,05-conversation-prompts.md#P4
+P4-05,question,core,,G1.9,Als je nu werkt: werk je alleen of moet je veel met collega's samenwerken?,,05-conversation-prompts.md#P4
+P4-06,question,core,,G1.9,Reis je weleens met de trein? Wat zit je dan meestal in de trein te doen?,,05-conversation-prompts.md#P4
+P4-07,question,core,,G1.9,Hoe lang geleden begon je Nederlands te leren?,,05-conversation-prompts.md#P4
+P4-08,question,core,,G1.9,"Vergeet je weleens iets te doen? Wat, en gebeurt dat vaak?",,05-conversation-prompts.md#P4
+P4-09,question,core,,G1.9,Wat beloofde je je ouders te doen toen je nog een klein kind was?,,05-conversation-prompts.md#P4
+P4-10,question,core,,G1.9,Wat mocht je vroeger van je ouders niet doen?,,05-conversation-prompts.md#P4
+P4-11,question,core,,G1.9,Wat staan collega's op het werk vaak bij een koffieautomaat te doen?,,05-conversation-prompts.md#P4
+P4-12,question,core,,G1.9,Probeer je regelmatig Nederlands te praten? Met wie?,,05-conversation-prompts.md#P4
+P4-13,question,core,,G1.9,Wat durfde je vroeger wel maar nu niet meer te doen?,,05-conversation-prompts.md#P4
+P4-14,question,core,,G1.9,Wat heb je altijd al een keer willen proberen?,,05-conversation-prompts.md#P4
+P4-15,question,core,,G1.9,"Doe je alle klussen in huis zelf, of laat je ook dingen door anderen doen?",,05-conversation-prompts.md#P4
+P4-16,question,core,,G1.9,"Heb je altijd hard moeten studeren, of kostte dat geen moeite?",,05-conversation-prompts.md#P4
+P5-01,question,core,,G1.11,Wat vind je moeilijk?,,05-conversation-prompts.md#P5
+P5-02,question,core,,G1.11,Waarvoor heb je niet genoeg geld?,,05-conversation-prompts.md#P5
+P5-03,question,core,,G1.11,Waarom stoppen jullie bij een benzinestation?,,05-conversation-prompts.md#P5
+P5-04,question,core,,G1.11,Waarvoor is het in Nederland vaak te koud?,,05-conversation-prompts.md#P5
+P5-05,question,core,,G1.11,Waarom gaan jullie naar Den Haag?,,05-conversation-prompts.md#P5
+P5-06,question,core,,G1.11,Wat vind je in het weekend leuk?,,05-conversation-prompts.md#P5
+P5-07,question,core,,G1.11,Waarom ga je naar het centrum van de stad?,,05-conversation-prompts.md#P5
+P5-08,question,core,,G1.11,Waarvoor gebruik je whatsapp?,,05-conversation-prompts.md#P5
+P5-09,question,core,,G1.11,Waarom gaan jullie naar Italië?,,05-conversation-prompts.md#P5
+P5-10,question,core,,G1.11,Wat vind je vervelend?,,05-conversation-prompts.md#P5
+P5-11,question,core,,G1.11,Waarvoor is je huis te klein?,,05-conversation-prompts.md#P5
+P5-12,question,core,,G1.11,Wat vind je interessant?,,05-conversation-prompts.md#P5
+P5-13,question,core,,G1.11,Waarom ga je naar de sportschool?,,05-conversation-prompts.md#P5
+P5-14,question,core,,G1.11,Waarom gaan jullie naar Duitsland?,,05-conversation-prompts.md#P5
+P5-15,question,core,,G1.11,Waar hebben jullie zin in?,,05-conversation-prompts.md#P5
+P6A-01,question,core,,G1.12,"Je hebt brood, kaas en appels nodig. Je huisgenoot gaat naar de supermarkt. Je wilt dat hij je boodschappen voor je meeneemt.",,05-conversation-prompts.md#P6A
+P6A-02,question,extra,,G1.12,Het is warm in het leslokaal. Het raam is dicht. Je wilt dat de docent het raam opendoet.,,05-conversation-prompts.md#P6A
+P6A-03,question,extra,,G1.12,Je bent je portemonnee vergeten. In de pauze heb je zin in een kopje koffie. Wat vraag je een medecursist?,,05-conversation-prompts.md#P6A
+P6A-04,question,core,,G1.12,Je zit met collega's in een restaurant. Je hebt de menukaart bekeken en wilt bestellen. Je roept de ober.,,05-conversation-prompts.md#P6A
+P6A-05,question,core,,G1.12,Je telefoon gaat. Je staat te koken terwijl je partner de krant leest. Je wilt dat je partner de telefoon opneemt.,,05-conversation-prompts.md#P6A
+P6A-06,question,core,,G1.12,Je reserveert een taxi. Je moet morgenochtend om 7.00 uur op Schiphol zijn. Je belt de taxicentrale.,,05-conversation-prompts.md#P6A
+P6A-07,question,extra,,G1.12,Je maakt een oefening. Je wil een woord opzoeken. Je medecursist heeft een woordenboek.,,05-conversation-prompts.md#P6A
+P6A-08,question,core,,G1.12,Je hebt een cadeautje gekocht. Je wilt dat de winkelmedewerkster het voor je inpakt.,,05-conversation-prompts.md#P6A
+P6B-01,question,core,,G1.12,"Als ik alleen was en een partner zocht, …",,05-conversation-prompts.md#P6B
+P6B-02,question,core,,G1.12,"Als Mirjam goed kon skiën, …",,05-conversation-prompts.md#P6B
+P6B-03,question,core,,G1.12,"Als Marcel …, zou hij een betere conditie hebben.",,05-conversation-prompts.md#P6B
+P6B-04,question,core,,G1.12,"Als we problemen met onze buren hadden, …",,05-conversation-prompts.md#P6B
+P6B-05,question,core,,G1.12,"Als …, zou ik veel geld verdienen.",,05-conversation-prompts.md#P6B
+P6B-06,question,core,,G1.12,"Als we in Zwitserland woonden, …",,05-conversation-prompts.md#P6B
+P6B-07,question,core,,G1.12,"Als …, zouden we heel blij zijn.",,05-conversation-prompts.md#P6B
+P6B-08,question,core,,G1.12,"Als …, zou ik meteen verhuizen.",,05-conversation-prompts.md#P6B
+P6C-01,question,core,,G1.12,In één jaar tijd zijn er twee fietsen van mij gestolen.,,05-conversation-prompts.md#P6C
+P6C-02,question,core,,G1.12,In mei wil ik Staatsexamen NT2 doen maar ik weet niet hoe ik me daarop moet voorbereiden.,,05-conversation-prompts.md#P6C
+P6C-03,question,core,,G1.12,Ik wil graag mijn (Nederlandse) leesvaardigheid verbeteren.,,05-conversation-prompts.md#P6C
+P6C-04,question,core,,G1.12,Binnenkort zijn er nationale verkiezingen. Ik weet niet op welke partij ik zal stemmen.,,05-conversation-prompts.md#P6C
+P6C-05,question,core,,G1.12,Ik heb een Nederlandse partner maar hij / zij wil geen Nederlands met me spreken.,,05-conversation-prompts.md#P6C
+P6C-06,question,core,,G1.12,Ik woon pas kort in mijn nieuwe buurt. Ik heb nog niet zo veel mensen ontmoet.,,05-conversation-prompts.md#P6C
+P6C-07,question,core,,G1.12,Volgende maand gaat mijn broer trouwen. Ik moet nog feestelijke kleding kopen.,,05-conversation-prompts.md#P6C
+P6C-08,question,core,,G1.12,In augustus heb ik drie weken vrij. Ik weet nog niet wat ik dan wil doen.,,05-conversation-prompts.md#P6C
+P7-01,question,core,,G1.13,In welk seizoen worden er veel ijsjes gegeten?,,05-conversation-prompts.md#P7
+P7-02,question,core,,G1.13,Waaraan wordt er volgens jou te veel geld uitgegeven?,,05-conversation-prompts.md#P7
+P7-03,question,core,,G1.13,Worden er tegenwoordig nog veel boeken gelezen?,,05-conversation-prompts.md#P7
+P7-04,question,core,,G1.13,Hoe worden tegenwoordig de meeste foto's gemaakt?,,05-conversation-prompts.md#P7
+P7-05,question,core,,G1.13,Welke social media platforms worden het meest gebruikt?,,05-conversation-prompts.md#P7
+P7-06,question,core,,G1.13,In welke situaties mag 112 gebeld worden?,,05-conversation-prompts.md#P7
+P7-07,question,core,,G1.13,Wordt er vanavond voor je gekookt?,,05-conversation-prompts.md#P7
+P7-08,question,extra,,G1.13,Wordt er in de les genoeg tijd geboden om vragen te stellen?,,05-conversation-prompts.md#P7
+P7-09,question,core,,G1.13,Worden de vragen op een duidelijke manier beantwoord?,,05-conversation-prompts.md#P7
+P7-10,question,core,,G1.13,Welke talen worden er in jouw land gesproken?,,05-conversation-prompts.md#P7
+P7-11,question,core,,G1.13,Door wie word je regelmatig met Nederlands geholpen?,,05-conversation-prompts.md#P7
+P7-12,question,extra,,G1.13,Worden de lokalen in dit gebouw goed schoongemaakt?,,05-conversation-prompts.md#P7
+P7-13,question,extra,,G1.13,Door wie wordt je huiswerk nagekeken?,,05-conversation-prompts.md#P7
+P7-14,question,extra,,G1.13,Worden de nieuwe woorden en uitdrukkingen goed uitgelegd?,,05-conversation-prompts.md#P7
+P7-15,question,core,,G1.13,Op welke dag wordt het vuilnis in je straat opgehaald?,,05-conversation-prompts.md#P7
+P7-16,question,extra,,G1.13,Door wie werd je verwelkomd aan het begin van deze cursus?,,05-conversation-prompts.md#P7
+P7-17,question,core,,G1.13,Wordt er op feesten in jouw land alcohol gedronken?,,05-conversation-prompts.md#P7
+P7-18,question,core,,G1.13,Wat wordt er in Nederland traditioneel met Oudjaar gegeten?,,05-conversation-prompts.md#P7
+P7-19,question,core,,G1.13,Wat wordt er op oudejaarsavond gezegd als de klok 24.00 uur heeft geslagen?,,05-conversation-prompts.md#P7
+P7-20,question,core,,G1.13,Waarover wordt er in Europa de laatste tijd veel gediscussieerd?,,05-conversation-prompts.md#P7
+P7-21,question,core,,G1.13,Is er weleens iets van jou gestolen? Wat?,,05-conversation-prompts.md#P7
+P7-22,question,core,,G1.13,"Heb je een auto? Zo ja, bij welke garage wordt je auto onderhouden?",,05-conversation-prompts.md#P7
+P7-23,question,core,,G1.13,Zijn er bij jou in de buurt de laatste jaren veel huizen gebouwd?,,05-conversation-prompts.md#P7
+P7-24,question,core,,G1.13,"Is je huis goed geïsoleerd? Zo ja, wat is er gedaan?",,05-conversation-prompts.md#P7
+P7-25,question,extra,,G1.13,Welke grammaticaregels zijn er de afgelopen lessen behandeld?,,05-conversation-prompts.md#P7
+P7-26,question,core,,G1.13,Worden er door jouw familie veel boodschappen online gedaan?,,05-conversation-prompts.md#P7
+P7-27,question,core,,G1.13,Worden de pakketjes die je online bestelt meestal op tijd bezorgd?,,05-conversation-prompts.md#P7
+P7-28,question,core,,G1.13,Door wie wordt er vanavond bij jou thuis gekookt?,,05-conversation-prompts.md#P7
+P7-29,question,core,,G1.13,Is de premie van jouw zorgverzekering dit jaar verhoogd?,,05-conversation-prompts.md#P7
+P7-30,question,core,,G1.13,Werd je vroeger op school weleens gestraft? Waarvoor?,,05-conversation-prompts.md#P7
+P8-01,question,core,,G4,Heb je gisteravond naar het nieuws gekeken?,,05-conversation-prompts.md#P8
+P8-02,question,core,,G4,Heb je de laatste telefoonrekening betaald?,,05-conversation-prompts.md#P8
+P8-03,question,extra,,G4,Maak je je huiswerk op de computer?,,05-conversation-prompts.md#P8
+P8-04,question,core,,G4,Heb je misschien mijn sleutels gevonden?,,05-conversation-prompts.md#P8
+P8-05,question,core,,G4,Ben je tevreden over je woonplaats?,,05-conversation-prompts.md#P8
+P8-06,question,core,,G4,Reis je weleens met de trein binnen Nederland?,,05-conversation-prompts.md#P8
+P8-07,question,core,,G4,Reserveer je altijd kaartjes als je naar de film gaat?,,05-conversation-prompts.md#P8
+P8-08,question,core,,G4,Heb je kritiek op de lokale politiek?,,05-conversation-prompts.md#P8
+P8-09,question,core,,G4,Hoeveel uur per dag gebruik je je telefoon?,,05-conversation-prompts.md#P8
+P8-10,question,core,,G4,Maak je vaak gebruik van een woordenboek als je een tekst leest?,,05-conversation-prompts.md#P8
+P8-11,question,core,,G4,Heb je vandaag een paraplu meegenomen of was dat niet nodig?,,05-conversation-prompts.md#P8
+P8-12,question,core,,G4,Lees je regelmatig online nieuwsberichten?,,05-conversation-prompts.md#P8
+P8-13,question,core,,G4,"Doe je weleens mee aan protestacties? Zo ja, welke?",,05-conversation-prompts.md#P8
+P8-14,question,core,,G4,Is je fiets nieuw of tweedehands? Hoeveel heb je voor je fiets betaald?,,05-conversation-prompts.md#P8
+P8-15,question,core,,G4,Houd je van typisch Nederlandse gerechten?,,05-conversation-prompts.md#P8
+P8-16,question,core,,G4,Zie je de zon in jouw land vaker dan in Nederland?,,05-conversation-prompts.md#P8
+P8-17,question,core,,G4,Houd je van sneeuw? En van schaatsen?,,05-conversation-prompts.md#P8
+P8-18,question,core,,G4,Via welk medium heb je het laatste nieuws gehoord?,,05-conversation-prompts.md#P8
+P8-19,question,core,,G4,Verheug je je op de komende vakantie?,,05-conversation-prompts.md#P8
+P8-20,question,core,,G4,Ga je elke dag met de auto naar je werk of studie?,,05-conversation-prompts.md#P8
+P9-01,question,core,,G5,Waar ben je vaak bang voor? En hoe is dat op dit moment?,,05-conversation-prompts.md#P9
+P9-02,question,core,,G5,Op wie ben je weleens kwaad? Wat doe je dan?,,05-conversation-prompts.md#P9
+P9-03,question,core,,G5,Waar ben je in je dagelijks leven mee bezig?,,05-conversation-prompts.md#P9
+P9-04,question,core,,G5,Over wie maak je je weleens zorgen?,,05-conversation-prompts.md#P9
+P9-05,question,core,,G5,Waar maak je je weleens zorgen over?,,05-conversation-prompts.md#P9
+P9-06,question,core,,G5,Waar kan iemand jou heel blij mee maken?,,05-conversation-prompts.md#P9
+P9-07,question,extra,,G5,Waar heeft de docent jullie mee geholpen?,,05-conversation-prompts.md#P9
+P9-08,question,core,,G5,Aan wie erger je je weleens?,,05-conversation-prompts.md#P9
+P9-09,question,core,,G5,Waar erger je je weleens aan?,,05-conversation-prompts.md#P9
+P9-10,question,core,,G5,"Waar ben je heel goed in, volgens jezelf? Vindt je omgeving dat ook?",,05-conversation-prompts.md#P9
+P9-11,question,core,,G5,Waar heb je een grote hekel aan?,,05-conversation-prompts.md#P9
+P9-12,question,core,,G5,"Om wie moet je vaak lachen? Een bekende acteur/actrice, of een vriend of familielid?",,05-conversation-prompts.md#P9
+P9-13,question,core,,G5,"Op wie lijk je meer, op je vader of je moeder?",,05-conversation-prompts.md#P9
+P9-14,question,core,,G5,Waar schaam je je soms voor?,,05-conversation-prompts.md#P9
+P9-15,question,core,,G5,Waar ben je trots op als je kijkt naar je eigen activiteiten of bereikte doelen?,,05-conversation-prompts.md#P9
+P9-16,question,core,,G5,Op wie ben je heel trots?,,05-conversation-prompts.md#P9
+P9-17,question,core,,G5,Wat is je beroep? Waar heb je in jouw vakgebied veel verstand van?,,05-conversation-prompts.md#P9
+P9-18,question,core,,G5,Moet je vaak op een persoon of op iets wachten? Op wie of waarop?,,05-conversation-prompts.md#P9
+P9-19,question,core,,G5,Waar heb je meer zin in op vakantie? Actief zijn en veel zien of uitrusten en op het strand liggen?,,05-conversation-prompts.md#P9
+P9-20,question,core,,G5,Waar verbaas je je het meest over in Nederland?,,05-conversation-prompts.md#P9
+P10-01,question,extra,,G6,Waar woont jullie docent?,,05-conversation-prompts.md#P10
+P10-02,question,core,,G6,Weet je waar de autosleutels liggen?,,05-conversation-prompts.md#P10
+P10-03,question,core,,G6,Ken jij je buren goed?,,05-conversation-prompts.md#P10
+P10-04,question,core,,G6,Heb jij je huis gisteren schoongemaakt?,,05-conversation-prompts.md#P10
+P10-05,question,core,,G6,Wat zijn die dingen daar op de hoek van de straat?,,05-conversation-prompts.md#P10
+P10-06,question,core,,G6,Wie zit daar op die bank?,,05-conversation-prompts.md#P10
+P10-07,question,core,,G6,Kan jij zelf een lekke band repareren?,,05-conversation-prompts.md#P10
+P10-08,question,core,,G6,Waar ligt jouw telefoon?,,05-conversation-prompts.md#P10
+P10-09,question,core,,G6,Waar heb je deze schilderijen gekocht?,,05-conversation-prompts.md#P10
+P10-10,question,core,,G6,Gebruik jij Facebook dagelijks?,,05-conversation-prompts.md#P10
+P10-11,question,core,,G6,Sinds wanneer is de wasmachine kapot?,,05-conversation-prompts.md#P10
+P10-12,question,core,,G6,Wanneer gaan Mia en Alicia trouwen?,,05-conversation-prompts.md#P10
+P10-13,question,core,,G6,Mag ik je woordenboek even lenen?,,05-conversation-prompts.md#P10
+P10-14,question,core,,G6,Wat doen de kinderen in de speeltuin?,,05-conversation-prompts.md#P10
+P10-15,question,core,,G6,Hebben jullie een elektrische auto?,,05-conversation-prompts.md#P10
+P11-01,question,core,,G2.2,Wanneer ben je heel blij?,,05-conversation-prompts.md#P11
+P11-02,question,core,,G2.2,Waar woonde je toen je 10 jaar was?,,05-conversation-prompts.md#P11
+P11-03,question,core,,G2.2,Wanneer stop je met Nederlands leren?,,05-conversation-prompts.md#P11
+P11-04,question,core,,G2.2,Wat doe je als het mooi weer is?,,05-conversation-prompts.md#P11
+P11-05,question,extra,,G2.2,Wat doe je zodra de les afgelopen is?,,05-conversation-prompts.md#P11
+P11-06,question,core,,G2.2,Waarom was je vandaag te laat?,,05-conversation-prompts.md#P11
+P11-07,question,core,,G2.2,Wat doe je voordat je naar je werk of studie gaat?,,05-conversation-prompts.md#P11
+P11-08,question,core,,G2.2,Wat doe je nadat je hebt ontbeten?,,05-conversation-prompts.md#P11
+P11-09,question,core,,G2.2,Wanneer ben je boos?,,05-conversation-prompts.md#P11
+P11-10,question,core,,G2.2,Wat doe je als je jarig bent?,,05-conversation-prompts.md#P11
+P11-11,question,core,,G2.2,Wat doe je terwijl je op de bus of trein moet wachten?,,05-conversation-prompts.md#P11
+P11-12,question,extra,,G2.2,Waarom kom je morgen niet naar de les?,,05-conversation-prompts.md#P11
+P11-13,question,core,,G2.2,Wat doe je nadat je hebt gesport?,,05-conversation-prompts.md#P11
+P11-14,question,core,,G2.2,Wat doe je vandaag zodra je weer thuiskomt?,,05-conversation-prompts.md#P11
+P11-15,question,core,,G2.2,Wanneer denk je terug te gaan naar je eigen land?,,05-conversation-prompts.md#P11
+P11-16,question,core,,G2.2,Wat ga je doen als je 100.000 euro wint?,,05-conversation-prompts.md#P11
+P11-17,question,core,,G2.2,Wat doe je voordat je een examen moet doen?,,05-conversation-prompts.md#P11
+P11-18,question,core,,G2.2,Waarom ben je naar Nederland gekomen?,,05-conversation-prompts.md#P11
+P11-19,question,core,,G2.2,Wat deed je toen je op de basisschool zat?,,05-conversation-prompts.md#P11
+P11-20,question,core,,G2.2,Wat deed je toen je student was?,,05-conversation-prompts.md#P11
+P11-21,question,core,,G2.2,Wat doe je nadat je met je werk klaar bent?,,05-conversation-prompts.md#P11
+P11-22,question,extra,,G2.2,Wat deed je toen de coronacrisis begon?,,05-conversation-prompts.md#P11
+P12-01,question,core,,F3,Is er weleens overlast in je buurt? Kun je een voorbeeld noemen?,,05-conversation-prompts.md#P12
+P12-02,question,core,,F3,Vind je Nederlanders mondiger dan mensen uit je eigen land?,,05-conversation-prompts.md#P12
+P12-03,question,core,,F3,Stoor jij je weleens aan iets in je stad of dorp? Kun je een voorbeeld noemen?,,05-conversation-prompts.md#P12
+P12-04,question,core,,F3,"Ga je in het weekend weleens op pad? Zo ja, waar ga je dan naartoe?",,05-conversation-prompts.md#P12
+P12-05,question,core,,F3,Heb je weleens een ruzie gesust? Kun je daar iets over vertellen?,,05-conversation-prompts.md#P12
+P12-06,question,extra,,F3,Waar kun je terecht als je vragen over de Basisregistratie Personen hebt?,,05-conversation-prompts.md#P12
+P12-07,question,extra,,F3,Liep het aantal coronabesmettingen in 2020 terug of op? En in 2022?,,05-conversation-prompts.md#P12
+P12-08,question,extra,,F3,Welk land in de wereld laat op dit moment een forse economische groei zien?,,05-conversation-prompts.md#P12
+P12-09,question,core,,F5,De straten in mijn buurt zijn veilig. (eens of oneens?),,05-conversation-prompts.md#P12
+P12-10,question,core,,F5,Huizen zijn veel te duur in Nederland. (eens of oneens?),,05-conversation-prompts.md#P12
+P12-11,question,core,,F5,"Er wonen veel verschillende mensen in mijn buurt (leeftijd, man / vrouw, nationaliteit). (eens of oneens?)",,05-conversation-prompts.md#P12
+P12-12,question,core,,F5,Nederlandse huizen zijn klein. (eens of oneens?),,05-conversation-prompts.md#P12
+P12-13,question,core,,F5,"Nederlanders zijn niet zo sociaal, ze zijn erg op zichzelf. (eens of oneens?)",,05-conversation-prompts.md#P12
+P12-14,question,core,,F5,Mijn woonplaats heeft genoeg voorzieningen. (eens of oneens?),,05-conversation-prompts.md#P12
+P12-15,question,core,,F17,In welke provincie woon je? Ben je weleens in de hoofdstad van je provincie geweest? Wat weet je over de hoofdstad van je provincie?,,05-conversation-prompts.md#P12
+P12-16,question,core,,F17,In welke Nederlandse provincies ben je geweest? Wat heb je daar gezien en gedaan?,,05-conversation-prompts.md#P12
+P12-17,question,core,,F17,Welke provinciehoofdsteden heb je bezocht? Wat heb je daar gezien en gedaan? Wat vind je van deze steden?,,05-conversation-prompts.md#P12
+P12-18,question,core,,F17,Welke provincie of welke stad wil je nog graag bezoeken? Waarom?,,05-conversation-prompts.md#P12
+P12-19,question,core,,F9,Wat is je favoriete seizoen? Waarom?,,05-conversation-prompts.md#P12
+P12-20,question,core,,F9,Van welk seizoen houd je absoluut niet? Waarom niet?,,05-conversation-prompts.md#P12
+P12-21,question,core,,F9,Hoeveel seizoenen heeft je land van herkomst? Beschrijf deze seizoenen. Wat voor weer is het in de verschillende seizoenen? Vergelijk de seizoenen met elkaar.,,05-conversation-prompts.md#P12
+P12-22,question,core,,F9,In Nederland praten mensen veel over het weer. Het is een dagelijks onderwerp van gesprek. Hoe is dat in je eigen land?,,05-conversation-prompts.md#P12
+P12-23,question,extra,,F9,Hoe lang is de Nederlandse kustlijn?,,05-conversation-prompts.md#P12
+P12-24,question,extra,,F9,Hoeveel steden hebben meer dan 100.000 inwoners?,,05-conversation-prompts.md#P12
+P12-25,question,extra,,F9,… meer dan 1 miljoen inwoners?,,05-conversation-prompts.md#P12
+P12-26,question,extra,,F9,In welke stad zit de Nederlandse regering?,,05-conversation-prompts.md#P12
+P12-27,question,extra,,F9,Hoe lang is de Nederlandse landsgrens?,,05-conversation-prompts.md#P12
+P12-28,question,extra,,F9,Hoe groot is Nederland?,,05-conversation-prompts.md#P12
+P12-29,question,extra,,F9,Wat zijn polders?,,05-conversation-prompts.md#P12
+P12-30,question,extra,,F9,Welk gebied heeft anderhalf miljoen inwoners?,,05-conversation-prompts.md#P12
+P12-31,question,extra,,F9,Wat zijn de vier grote steden van de Randstad?,,05-conversation-prompts.md#P12
+P12-32,question,extra,,F9,In welk gebied vindt men één vijfde van de Nederlandse industrie?,,05-conversation-prompts.md#P12
+P12-33,question,extra,,F9,Wat is de functie van het systeem van dijken en waterwerken?,,05-conversation-prompts.md#P12
+P12-34,question,extra,,F9,Hoeveel procent van het Nederlandse oppervlak bestaat uit water?,,05-conversation-prompts.md#P12
+P12-35,question,extra,,F9,Wanneer was de Afsluitdijk klaar?,,05-conversation-prompts.md#P12
+P12-36,question,extra,,F9,Hoeveel mensen wonen er gemiddeld per vierkante kilometer?,,05-conversation-prompts.md#P12
+P12-37,question,extra,,F9,Wat vormt de natuurlijke grens tussen het noorden en het zuiden?,,05-conversation-prompts.md#P12
+P12-38,question,extra,,F6,Bespreek samen wat de slogans betekenen. Welke slogan spreekt je aan? Waarom?,,05-conversation-prompts.md#P12
+P12-39,question,extra,,F6,Bedenk de naam voor een lokale politieke partij + een slogan (maximaal zes woorden). Presenteer de slogan aan de groep.,,05-conversation-prompts.md#P12
+P12-40,question,core,,F5,"Ben je een kunstliefhebber? Zo ja, van welk soort kunst houd je?",,05-conversation-prompts.md#P12
+P12-41,question,core,,F5,Van welk soort kunst houd je absoluut niet?,,05-conversation-prompts.md#P12
+P12-42,question,core,,F5,"Ga je graag naar een museum? Zo ja, welk soort museum?",,05-conversation-prompts.md#P12
+P12-43,question,core,,F5,"Ga je graag naar een concert of optreden? Zo ja, welke soort muziek?",,05-conversation-prompts.md#P12
+P12-44,question,core,,F5,Doe je zelf iets in de kunst (professioneel of in je vrije tijd)?,,05-conversation-prompts.md#P12
+P12-45,question,core,,F5,"Lees je graag? Zo ja, wat lees je?",,05-conversation-prompts.md#P12
+P12-46,question,core,,F5,"Lees je graag literatuur of poëzie? Zo ja, wie is je favoriete schrijver of dichter?",,05-conversation-prompts.md#P12
+P12-47,question,core,,F5,Kun je een beroemde Nederlandse schrijver of schrijfster noemen?,,05-conversation-prompts.md#P12
+P12-48,question,core,,F5,Kun je een beroemde Nederlandse (film)acteur of (film)actrice noemen?,,05-conversation-prompts.md#P12
+P12-49,question,core,,F5,Kun je een beroemde Nederlandse kunstschilder noemen?,,05-conversation-prompts.md#P12
+P12-50,question,core,,F5,Kun je een bekende Nederlandse zanger(es) of band noemen?,,05-conversation-prompts.md#P12
+P12-51,question,core,,F5,Vertel iets over een beroemde kunstenaar uit je eigen land.,,05-conversation-prompts.md#P12
+P12-52,question,core,,F2,"Wanneer heb je de meeste energie: 's ochtends, 's middags of 's avonds?",,05-conversation-prompts.md#P12
+P12-53,question,core,,F2,In welk seizoen heb je de meeste energie? Waarom?,,05-conversation-prompts.md#P12
+P12-54,question,core,,F2,In welk seizoen heb je de minste energie? Waarom?,,05-conversation-prompts.md#P12
+P12-55,question,core,,F2,Welke activiteiten kosten je veel energie?,,05-conversation-prompts.md#P12
+P12-56,question,core,,F2,Van welke activiteiten krijg je energie?,,05-conversation-prompts.md#P12
+P12-57,question,core,,F2,Wat doe je om fit te blijven?,,05-conversation-prompts.md#P12
+P12-58,question,core,,F13,Welke energiebronnen zijn belangrijk in je eigen land?,,05-conversation-prompts.md#P12
+P12-59,question,extra,,F13,Weet je hoeveel kWh stroom je ongeveer verbruikt per jaar?,,05-conversation-prompts.md#P12
+P12-60,question,extra,,F13,"Heb je thuis nog een gasaansluiting? Zo ja, weet je hoeveel m³ gas je per jaar verbruikt? Zo nee, welke energiebron gebruik je thuis als alternatief voor gas?",,05-conversation-prompts.md#P12
+P12-61,question,core,,F13,Heb je een hoge energierekening? Doe je iets om op je energieverbruik te besparen?,,05-conversation-prompts.md#P12
+P12-62,question,core,,F15,Om fit te blijven kun je het beste een half uur per dag bewegen. Probeer jij dat ook te doen?,,05-conversation-prompts.md#P12
+P12-63,question,core,,F15,"Wat doe jij als het slecht weer is? Blijf je dan binnen, of ga je toch regelmatig naar buiten?",,05-conversation-prompts.md#P12
+P12-64,question,core,,F15,"Doe je aan sport? Zo ja, welke sport, en hoe regelmatig?",,05-conversation-prompts.md#P12
+P12-65,question,extra,,F15,Zijn de adviezen en tips van de fysiotherapeut nuttig voor jou?,,05-conversation-prompts.md#P12
+V1-01,word,core,,V1,de stad,,06-vocabulary-themes.md#V1
+V1-02,word,core,,V1,het dorp,,06-vocabulary-themes.md#V1
+V1-03,word,core,,V1,de buurt,,06-vocabulary-themes.md#V1
+V1-04,word,core,,V1,de wijk,,06-vocabulary-themes.md#V1
+V1-05,word,core,,V1,het rijtjeshuis,,06-vocabulary-themes.md#V1
+V1-06,word,core,,V1,de flat,,06-vocabulary-themes.md#V1
+V1-07,word,core,,V1,het appartement,,06-vocabulary-themes.md#V1
+V1-08,word,core,,V1,de villa,,06-vocabulary-themes.md#V1
+V1-09,word,core,,V1,"de voorzieningen (winkels, scholen, een park, een speeltuin, sportverenigingen, openbaar vervoer)",,06-vocabulary-themes.md#V1
+V1-10,word,core,,V1,de bewoner,,06-vocabulary-themes.md#V1
+V1-11,word,core,,V1,de buurman,,06-vocabulary-themes.md#V1
+V1-12,word,core,,V1,de buurvrouw,,06-vocabulary-themes.md#V1
+V1-13,word,core,,V1,de buren,,06-vocabulary-themes.md#V1
+V1-14,word,core,,V1,oudere mensen,,06-vocabulary-themes.md#V1
+V1-15,word,core,,V1,gezinnen,,06-vocabulary-themes.md#V1
+V1-16,word,core,,V1,alleenstaanden,,06-vocabulary-themes.md#V1
+V1-17,word,core,,V1,studenten,,06-vocabulary-themes.md#V1
+V1-18,word,core,,V1,gezellig,,06-vocabulary-themes.md#V1
+V1-19,word,core,,V1,saai,,06-vocabulary-themes.md#V1
+V1-20,word,core,,V1,mooi,,06-vocabulary-themes.md#V1
+V1-21,word,core,,V1,oud,,06-vocabulary-themes.md#V1
+V1-22,word,core,,V1,historisch,,06-vocabulary-themes.md#V1
+V1-23,word,core,,V1,modern,,06-vocabulary-themes.md#V1
+V1-24,word,core,,V1,druk,,06-vocabulary-themes.md#V1
+V1-25,word,core,,V1,rustig,,06-vocabulary-themes.md#V1
+V1-26,word,core,,V1,sociaal,,06-vocabulary-themes.md#V1
+V1-27,word,core,,V1,op zichzelf (zijn),,06-vocabulary-themes.md#V1
+V1-28,word,core,,V1,leuk,,06-vocabulary-themes.md#V1
+V1-29,word,core,,V1,aardig,,06-vocabulary-themes.md#V1
+V1-30,word,core,,V1,Het leven speelt zich buiten/binnen af.,,06-vocabulary-themes.md#V1
+V1-31,word,core,,V1,goed met elkaar omgaan,,06-vocabulary-themes.md#V1
+V1-32,word,core,,V1,elkaar helpen,,06-vocabulary-themes.md#V1
+V1-33,word,core,,V1,contact hebben met,,06-vocabulary-themes.md#V1
+V1-34,word,extra,,V1,leiden tot,= veroorzaken,06-vocabulary-themes.md#V1
+V1-35,word,extra,,V1,terechtkunnen (bij),= naartoe kunnen gaan,06-vocabulary-themes.md#V1
+V1-36,word,extra,,V1,op pad (gaan),= naar buiten en naar locaties gaan,06-vocabulary-themes.md#V1
+V1-37,word,extra,,V1,sussen,= rustiger maken,06-vocabulary-themes.md#V1
+V1-38,word,extra,,V1,het incident,= iets vervelends wat gebeurt,06-vocabulary-themes.md#V1
+V1-39,word,extra,,V1,de overlast,= problemen waar andere mensen last van hebben,06-vocabulary-themes.md#V1
+V1-40,word,extra,,V1,de melding,= officiële bekendmaking,06-vocabulary-themes.md#V1
+V1-41,word,extra,,V1,tot de orde roepen,= iemand stoppen en wijzen op zijn verantwoordelijkheid,06-vocabulary-themes.md#V1
+V1-42,word,extra,,V1,een forse groei,= een grote toename,06-vocabulary-themes.md#V1
+V1-43,word,extra,,V1,de verdubbeling,= toename tot 200%,06-vocabulary-themes.md#V1
+V1-44,word,extra,,V1,oplopen tot,= stijgen tot,06-vocabulary-themes.md#V1
+V1-45,word,extra,,V1,teruglopen tot,= afnemen tot,06-vocabulary-themes.md#V1
+V1-46,word,extra,,V1,in vergelijking met,= ten opzichte van,06-vocabulary-themes.md#V1
+V1-47,word,extra,,V1,de weken daarvoor,= de periode voor die tijd,06-vocabulary-themes.md#V1
+V1-48,word,extra,,V1,zich storen aan,= zich ergeren aan,06-vocabulary-themes.md#V1
+V1-49,word,extra,,V1,mondig zijn,= assertief zijn,06-vocabulary-themes.md#V1
+V1-50,word,extra,,V1,de burenruzie,,06-vocabulary-themes.md#V1
+V1-51,word,extra,,V1,het Juridisch Loket (free legal advice desk),,06-vocabulary-themes.md#V1
+V1-52,word,extra,,V1,barbecueën,,06-vocabulary-themes.md#V1
+V1-53,word,extra,,V1,het hek,,06-vocabulary-themes.md#V1
+V1-54,word,extra,,V1,de takken van de boom,,06-vocabulary-themes.md#V1
+V1-55,word,extra,,V1,het lawaai,,06-vocabulary-themes.md#V1
+V1-56,word,extra,,V1,de overlast,,06-vocabulary-themes.md#V1
+V2-01,word,extra,,V2,De hoofdstad van Friesland is Leeuwarden.,,06-vocabulary-themes.md#V2
+V2-02,word,extra,,V2,De hoofdstad van Groningen is Groningen.,,06-vocabulary-themes.md#V2
+V2-03,word,extra,,V2,De hoofdstad van Drenthe is Assen.,,06-vocabulary-themes.md#V2
+V2-04,word,extra,,V2,De hoofdstad van Overijssel is Zwolle.,,06-vocabulary-themes.md#V2
+V2-05,word,extra,,V2,De hoofdstad van Flevoland is Lelystad.,,06-vocabulary-themes.md#V2
+V2-06,word,extra,,V2,De hoofdstad van Noord-Holland is Haarlem.,,06-vocabulary-themes.md#V2
+V2-07,word,extra,,V2,De hoofdstad van Zuid-Holland is Den Haag.,,06-vocabulary-themes.md#V2
+V2-08,word,extra,,V2,De hoofdstad van Utrecht is Utrecht.,,06-vocabulary-themes.md#V2
+V2-09,word,extra,,V2,De hoofdstad van Gelderland is Arnhem.,,06-vocabulary-themes.md#V2
+V2-10,word,extra,,V2,De hoofdstad van Noord-Brabant is Den Bosch.,,06-vocabulary-themes.md#V2
+V2-11,word,extra,,V2,De hoofdstad van Zeeland is Middelburg.,,06-vocabulary-themes.md#V2
+V2-12,word,extra,,V2,De hoofdstad van Limburg is Maastricht.,,06-vocabulary-themes.md#V2
+V2-13,word,extra,,V2,de kustlijn,,06-vocabulary-themes.md#V2
+V2-14,word,extra,,V2,de inwoners,,06-vocabulary-themes.md#V2
+V2-15,word,extra,,V2,de regering,,06-vocabulary-themes.md#V2
+V2-16,word,extra,,V2,de landsgrens,,06-vocabulary-themes.md#V2
+V2-17,word,extra,,V2,de polder,,06-vocabulary-themes.md#V2
+V2-18,word,extra,,V2,de Randstad,,06-vocabulary-themes.md#V2
+V2-19,word,extra,,V2,de industrie,,06-vocabulary-themes.md#V2
+V2-20,word,extra,,V2,de dijken en waterwerken,,06-vocabulary-themes.md#V2
+V2-21,word,extra,,V2,het oppervlak,,06-vocabulary-themes.md#V2
+V2-22,word,extra,,V2,de Afsluitdijk,,06-vocabulary-themes.md#V2
+V2-23,word,extra,,V2,per vierkante kilometer,,06-vocabulary-themes.md#V2
+V2-24,word,extra,,V2,de natuurlijke grens,,06-vocabulary-themes.md#V2
+V3-01,word,extra,,V3,het noorden,,06-vocabulary-themes.md#V3
+V3-02,word,extra,,V3,het noordoosten,,06-vocabulary-themes.md#V3
+V3-03,word,extra,,V3,het oosten,,06-vocabulary-themes.md#V3
+V3-04,word,extra,,V3,het zuidoosten,,06-vocabulary-themes.md#V3
+V3-05,word,extra,,V3,het zuiden,,06-vocabulary-themes.md#V3
+V3-06,word,extra,,V3,het zuidwesten,,06-vocabulary-themes.md#V3
+V3-07,word,extra,,V3,het westen,,06-vocabulary-themes.md#V3
+V3-08,word,extra,,V3,het noordwesten,,06-vocabulary-themes.md#V3
+V3-09,word,extra,,V3,(het midden),,06-vocabulary-themes.md#V3
+V3-10,word,extra,,V3,Zwolle ligt in Overijssel.,,06-vocabulary-themes.md#V3
+V3-11,word,extra,,V3,Arnhem ligt in het oosten van Nederland.,,06-vocabulary-themes.md#V3
+V3-12,word,extra,,V3,Maastricht ligt in het zuiden van Nederland.,,06-vocabulary-themes.md#V3
+V3-13,word,extra,,V3,Friesland ligt in het noorden van Nederland.,,06-vocabulary-themes.md#V3
+V3-14,word,extra,,V3,Zuid-Holland ligt in het westen van Nederland.,,06-vocabulary-themes.md#V3
+V3-15,word,extra,,V3,Middelburg ligt in het zuidwesten van Nederland.,,06-vocabulary-themes.md#V3
+V3-16,word,extra,,V3,Groningen ligt in het noordoosten van Nederland.,,06-vocabulary-themes.md#V3
+V3-17,word,extra,,V3,Utrecht ligt in het midden van Nederland.,,06-vocabulary-themes.md#V3
+V3-18,word,extra,,V3,Nederland ligt ten westen van Duitsland.,,06-vocabulary-themes.md#V3
+V3-19,word,extra,,V3,België ligt ten zuiden van Nederland.,,06-vocabulary-themes.md#V3
+V3-20,word,extra,,V3,Groningen ligt ten noorden van Assen.,,06-vocabulary-themes.md#V3
+V3-21,word,extra,,V3,Amsterdam ligt ten oosten van Haarlem.,,06-vocabulary-themes.md#V3
+V3-22,word,extra,,V3,Utrecht ligt ten zuidoosten van Amsterdam.,,06-vocabulary-themes.md#V3
+V3-23,word,extra,,V3,Den Bosch ligt ten noordwesten van Maastricht.,,06-vocabulary-themes.md#V3
+V4-01,word,core,,V4,Het is koud.,,06-vocabulary-themes.md#V4
+V4-02,word,core,,V4,Het sneeuwt.,,06-vocabulary-themes.md#V4
+V4-03,word,core,,V4,Het hagelt.,,06-vocabulary-themes.md#V4
+V4-04,word,core,,V4,Het is glad.,,06-vocabulary-themes.md#V4
+V4-05,word,core,,V4,Het vriest.,,06-vocabulary-themes.md#V4
+V4-06,word,core,,V4,Het is donker.,,06-vocabulary-themes.md#V4
+V4-07,word,core,,V4,De dagen zijn kort.,,06-vocabulary-themes.md#V4
+V4-08,word,core,,V4,Het wordt warmer.,,06-vocabulary-themes.md#V4
+V4-09,word,core,,V4,De dagen worden langer.,,06-vocabulary-themes.md#V4
+V4-10,word,core,,V4,De zon schijnt regelmatig.,,06-vocabulary-themes.md#V4
+V4-11,word,core,,V4,Er komen weer bladeren aan de bomen.,,06-vocabulary-themes.md#V4
+V4-12,word,core,,V4,De bloemen staan in bloei.,,06-vocabulary-themes.md#V4
+V4-13,word,core,,V4,Het is warm.,,06-vocabulary-themes.md#V4
+V4-14,word,core,,V4,De dagen zijn lang.,,06-vocabulary-themes.md#V4
+V4-15,word,core,,V4,De zon schijnt volop.,,06-vocabulary-themes.md#V4
+V4-16,word,core,,V4,Het onweert soms.,,06-vocabulary-themes.md#V4
+V4-17,word,core,,V4,Het wordt kouder.,,06-vocabulary-themes.md#V4
+V4-18,word,core,,V4,De dagen worden korter.,,06-vocabulary-themes.md#V4
+V4-19,word,core,,V4,Het regent veel.,,06-vocabulary-themes.md#V4
+V4-20,word,core,,V4,Het stormt vaak.,,06-vocabulary-themes.md#V4
+V4-21,word,core,,V4,De bladeren verkleuren en vallen van de bomen.,,06-vocabulary-themes.md#V4
+V5-01,word,core,,V5,Het regent.,,06-vocabulary-themes.md#V5
+V5-02,word,core,,V5,Het hagelt.,,06-vocabulary-themes.md#V5
+V5-03,word,core,,V5,Het sneeuwt.,,06-vocabulary-themes.md#V5
+V5-04,word,core,,V5,Het ijzelt.,,06-vocabulary-themes.md#V5
+V5-05,word,core,,V5,Het vriest.,,06-vocabulary-themes.md#V5
+V5-06,word,core,,V5,Het is mistig.,,06-vocabulary-themes.md#V5
+V5-07,word,core,,V5,Het onweert.,,06-vocabulary-themes.md#V5
+V5-08,word,core,,V5,Het stormt.,,06-vocabulary-themes.md#V5
+V5-09,word,core,,V5,Het is wisselvallig.,,06-vocabulary-themes.md#V5
+V5-10,word,core,,V5,De zon schijnt.,,06-vocabulary-themes.md#V5
+V5-11,word,core,,V5,Het is onbewolkt.,,06-vocabulary-themes.md#V5
+V5-12,word,core,,V5,Het is lichtbewolkt.,,06-vocabulary-themes.md#V5
+V5-13,word,core,,V5,Het is halfbewolkt.,,06-vocabulary-themes.md#V5
+V5-14,word,core,,V5,Het is bewolkt.,,06-vocabulary-themes.md#V5
+V5-15,word,core,,V5,Het is zwaarbewolkt.,,06-vocabulary-themes.md#V5
+V5-16,word,core,,V5,'s Middags volgen er een paar opklaringen,,06-vocabulary-themes.md#V5
+V5-17,word,core,,V5,Het is 12 graden.,,06-vocabulary-themes.md#V5
+V5-18,word,core,,V5,Het is min 3 graden.,,06-vocabulary-themes.md#V5
+V5-19,word,core,,V5,De temperatuur ligt onder het vriespunt.,,06-vocabulary-themes.md#V5
+V5-20,word,core,,V5,De temperatuur ligt rond het vriespunt.,,06-vocabulary-themes.md#V5
+V5-21,word,core,,V5,De temperatuur ligt boven het vriespunt.,,06-vocabulary-themes.md#V5
+V5-22,word,core,,V5,De wind waait uit noordelijke richting.,,06-vocabulary-themes.md#V5
+V5-23,word,core,,V5,De wind waait uit oostelijke richting.,,06-vocabulary-themes.md#V5
+V5-24,word,core,,V5,De wind waait uit zuidelijke richting.,,06-vocabulary-themes.md#V5
+V5-25,word,core,,V5,De wind waait uit westelijke richting.,,06-vocabulary-themes.md#V5
+V5-26,word,core,,V5,Het is windkracht 4.,,06-vocabulary-themes.md#V5
+V5-27,word,extra,,V5,enorm,= heel groot,06-vocabulary-themes.md#V5
+V5-28,word,extra,,V5,hevig,= erg,06-vocabulary-themes.md#V5
+V5-29,word,extra,,V5,leiden tot,= veroorzaken,06-vocabulary-themes.md#V5
+V5-30,word,extra,,V5,de neerslag,"= alles wat uit de lucht valt: regen, sneeuw, enz.",06-vocabulary-themes.md#V5
+V5-31,word,extra,,V5,gemiddeld,"= een gemiddeld getal heeft de waarde van alle getallen, gedeeld door het aantal getallen",06-vocabulary-themes.md#V5
+V5-32,word,extra,,V5,naar beneden komen,= vallen,06-vocabulary-themes.md#V5
+V5-33,word,extra,,V5,te maken krijgen met,"= tegenkomen, geconfronteerd worden met",06-vocabulary-themes.md#V5
+V5-34,word,extra,,V5,de overstroming,= de situatie dat er te veel water uit zeeën en rivieren op het land is gekomen,06-vocabulary-themes.md#V5
+V5-35,word,extra,,V5,een zware bui,"= een korte periode met veel regen, sneeuw of hagel",06-vocabulary-themes.md#V5
+V5-36,word,extra,,V5,bestrijden,= vechten tegen iets of iemand,06-vocabulary-themes.md#V5
+V5-37,word,extra,,V5,instorten,= kapotgaan en omlaag vallen,06-vocabulary-themes.md#V5
+V6-01,word,core,,V6,Ik lees elke dag de krant.,,06-vocabulary-themes.md#V6
+V6-02,word,core,,V6,Ik lees het AD / de Volkskrant / Trouw / De Telegraaf / het NRC.,,06-vocabulary-themes.md#V6
+V6-03,word,core,,V6,Ik check regelmatig de NOS-app.,,06-vocabulary-themes.md#V6
+V6-04,word,core,,V6,Ik luister onderweg naar het nieuws op de radio.,,06-vocabulary-themes.md#V6
+V6-05,word,core,,V6,Ik kijk 's avonds om 20 uur naar het NOS-journaal.,,06-vocabulary-themes.md#V6
+V6-06,word,core,,V6,Ik lees nieuwsberichten op Facebook.,,06-vocabulary-themes.md#V6
+V6-07,word,core,,V6,Ik volg het nieuws via Instagram.,,06-vocabulary-themes.md#V6
+V6-08,word,core,,V6,Ik volg het nieuws op Twitter.,,06-vocabulary-themes.md#V6
+V6-09,word,core,,V6,Op Facebook heb ik meer dan honderd vrienden.,,06-vocabulary-themes.md#V6
+V6-10,word,core,,V6,Ik post regelmatig een bericht.,,06-vocabulary-themes.md#V6
+V6-11,word,core,,V6,Ik post wekelijks foto's.,,06-vocabulary-themes.md#V6
+V6-12,word,core,,V6,Op Instagram volg ik ongeveer tweehonderdvijftig mensen en bedrijven.,,06-vocabulary-themes.md#V6
+V6-13,word,core,,V6,Ik heb tweehonderd volgers op Instagram.,,06-vocabulary-themes.md#V6
+V6-14,word,core,,V6,Ik kijk regelmatig filmpjes op TikTok.,,06-vocabulary-themes.md#V6
+V6-15,word,core,,V6,Ik maak filmpjes voor TikTok.,,06-vocabulary-themes.md#V6
+V6-16,word,core,,V6,Ik gebruik Snapchat.,,06-vocabulary-themes.md#V6
+V6-17,word,core,,V6,Ik heb een account op LinkedIn.,,06-vocabulary-themes.md#V6
+V6-18,word,core,,V6,Ik heb 238 connecties.,,06-vocabulary-themes.md#V6
+V6-19,word,core,,V6,Ik luister meestal naar muziek via Spotify.,,06-vocabulary-themes.md#V6
+V6-20,word,core,,V6,In het weekend Netflix ik graag.,,06-vocabulary-themes.md#V6
+V6-21,word,core,,V6,Ik kijk vaak naar video's op YouTube.,,06-vocabulary-themes.md#V6
+V6-22,word,core,,V6,Met vrienden en familie heb ik vooral contact via WhatsApp.,,06-vocabulary-themes.md#V6
+V6-23,word,core,,V6,Met ons voetbalteam hebben we een WhatsAppgroep.,,06-vocabulary-themes.md#V6
+V6-24,word,core,,V6,Ik app dagelijks met mijn broer.,,06-vocabulary-themes.md#V6
+V6-25,word,core,,V6,Ik facetime elke vrijdagavond met mijn ouders.,,06-vocabulary-themes.md#V6
+V6-26,word,core,,V6,Ik ben … uur per dag online.,,06-vocabulary-themes.md#V6
+V6-27,word,core,,V6,Ik werk online.,,06-vocabulary-themes.md#V6
+V6-28,word,core,,V6,Ik heb online vergaderingen (via Zoom / MS Teams / Google Meet / …).,,06-vocabulary-themes.md#V6
+V6-29,word,core,,V6,Ik heb online les.,,06-vocabulary-themes.md#V6
+V6-30,word,core,,V6,Ik game online.,,06-vocabulary-themes.md#V6
+V6-31,word,core,,V6,Ik luister online muziek.,,06-vocabulary-themes.md#V6
+V6-32,word,core,,V6,Ik gebruik mijn telefoon ongeveer … uur per dag.,,06-vocabulary-themes.md#V6
+V7-01,word,extra,,V7,de democratie – democratisch,,06-vocabulary-themes.md#V7
+V7-02,word,extra,,V7,de president,,06-vocabulary-themes.md#V7
+V7-03,word,extra,,V7,de minister-president = de premier,,06-vocabulary-themes.md#V7
+V7-04,word,extra,,V7,de parlementaire democratie,,06-vocabulary-themes.md#V7
+V7-05,word,extra,,V7,de koning,,06-vocabulary-themes.md#V7
+V7-06,word,extra,,V7,de minister,,06-vocabulary-themes.md#V7
+V7-07,word,extra,,V7,de monarchie = het koninkrijk,,06-vocabulary-themes.md#V7
+V7-08,word,extra,,V7,de koningin,,06-vocabulary-themes.md#V7
+V7-09,word,extra,,V7,de staatssecretaris,,06-vocabulary-themes.md#V7
+V7-10,word,extra,,V7,de republiek,,06-vocabulary-themes.md#V7
+V7-11,word,extra,,V7,de keizer,,06-vocabulary-themes.md#V7
+V7-12,word,extra,,V7,het ministerie,,06-vocabulary-themes.md#V7
+V7-13,word,extra,,V7,de dictatuur,,06-vocabulary-themes.md#V7
+V7-14,word,extra,,V7,de dictator,,06-vocabulary-themes.md#V7
+V7-15,word,extra,,V7,de verkiezingen,,06-vocabulary-themes.md#V7
+V7-16,word,extra,,V7,links = socialistisch,,06-vocabulary-themes.md#V7
+V7-17,word,extra,,V7,stemmen,,06-vocabulary-themes.md#V7
+V7-18,word,extra,,V7,rechts = liberaal,,06-vocabulary-themes.md#V7
+V7-19,word,extra,,V7,het stembureau,,06-vocabulary-themes.md#V7
+V7-20,word,extra,,V7,communistisch,,06-vocabulary-themes.md#V7
+V7-21,word,extra,,V7,de kieslijst,,06-vocabulary-themes.md#V7
+V7-22,word,extra,,V7,religieus,,06-vocabulary-themes.md#V7
+V7-23,word,extra,,V7,de uitslag,,06-vocabulary-themes.md#V7
+V7-24,word,extra,,V7,centrumlinks ↔ centrumrechts,,06-vocabulary-themes.md#V7
+V7-25,word,extra,,V7,de meerderheid,,06-vocabulary-themes.md#V7
+V7-26,word,extra,,V7,extreemlinks ↔ extreemrechts,,06-vocabulary-themes.md#V7
+V7-27,word,extra,,V7,de minderheid,,06-vocabulary-themes.md#V7
+V7-28,word,extra,,V7,gematigd,,06-vocabulary-themes.md#V7
+V7-29,word,extra,,V7,conservatief ↔ progressief,,06-vocabulary-themes.md#V7
+V7-30,word,extra,,V7,de gemeenteraadsverkiezingen,,06-vocabulary-themes.md#V7
+V7-31,word,extra,,V7,het gemeenteraadslid,,06-vocabulary-themes.md#V7
+V7-32,word,extra,,V7,het partijprogramma,,06-vocabulary-themes.md#V7
+V7-33,word,extra,,V7,de stemwijzer,,06-vocabulary-themes.md#V7
+V7-34,word,extra,,V7,het stemrecht,,06-vocabulary-themes.md#V7
+V7-35,word,extra,,V7,de landelijke / lokale politiek,,06-vocabulary-themes.md#V7
+V7-36,word,extra,,V7,de Tweede Kamerverkiezing,,06-vocabulary-themes.md#V7
+V7-37,word,extra,,V7,Den Haag (seat of government),,06-vocabulary-themes.md#V7
+V7-38,word,extra,,V7,de minister van Wonen,,06-vocabulary-themes.md#V7
+V8-01,word,extra,,V8,de (kunst)schilder,,06-vocabulary-themes.md#V8
+V8-02,word,extra,,V8,de beeldhouwer,,06-vocabulary-themes.md#V8
+V8-03,word,extra,,V8,de zanger / de zangeres,,06-vocabulary-themes.md#V8
+V8-04,word,extra,,V8,de verf,,06-vocabulary-themes.md#V8
+V8-05,word,extra,,V8,het beeld,,06-vocabulary-themes.md#V8
+V8-06,word,extra,,V8,de muzikant,,06-vocabulary-themes.md#V8
+V8-07,word,extra,,V8,de kwast / het penseel,,06-vocabulary-themes.md#V8
+V8-08,word,extra,,V8,het beeldhouwwerk,,06-vocabulary-themes.md#V8
+V8-09,word,extra,,V8,de musicus,,06-vocabulary-themes.md#V8
+V8-10,word,extra,,V8,de schildersezel,,06-vocabulary-themes.md#V8
+V8-11,word,extra,,V8,de sculptuur,,06-vocabulary-themes.md#V8
+V8-12,word,extra,,V8,een instrument spelen,,06-vocabulary-themes.md#V8
+V8-13,word,extra,,V8,het schilderij,,06-vocabulary-themes.md#V8
+V8-14,word,extra,,V8,hout,,06-vocabulary-themes.md#V8
+V8-15,word,extra,,V8,zingen,,06-vocabulary-themes.md#V8
+V8-16,word,extra,,V8,het doek,,06-vocabulary-themes.md#V8
+V8-17,word,extra,,V8,brons,,06-vocabulary-themes.md#V8
+V8-18,word,extra,,V8,het koor,,06-vocabulary-themes.md#V8
+V8-19,word,extra,,V8,het atelier,,06-vocabulary-themes.md#V8
+V8-20,word,extra,,V8,klei,,06-vocabulary-themes.md#V8
+V8-21,word,extra,,V8,het orkest,,06-vocabulary-themes.md#V8
+V8-22,word,extra,,V8,de tekening,,06-vocabulary-themes.md#V8
+V8-23,word,extra,,V8,steen,,06-vocabulary-themes.md#V8
+V8-24,word,extra,,V8,de band,,06-vocabulary-themes.md#V8
+V8-25,word,extra,,V8,de dirigent,,06-vocabulary-themes.md#V8
+V8-26,word,extra,,V8,het optreden,,06-vocabulary-themes.md#V8
+V8-27,word,extra,,V8,het toneelstuk,,06-vocabulary-themes.md#V8
+V8-28,word,extra,,V8,de acteur / de actrice,,06-vocabulary-themes.md#V8
+V8-29,word,extra,,V8,fotograferen,,06-vocabulary-themes.md#V8
+V8-30,word,extra,,V8,het proza,,06-vocabulary-themes.md#V8
+V8-31,word,extra,,V8,het ballet,,06-vocabulary-themes.md#V8
+V8-32,word,extra,,V8,acteren,,06-vocabulary-themes.md#V8
+V8-33,word,extra,,V8,foto's maken,,06-vocabulary-themes.md#V8
+V8-34,word,extra,,V8,de schrijver / de schrijfster,,06-vocabulary-themes.md#V8
+V8-35,word,extra,,V8,de musical,,06-vocabulary-themes.md#V8
+V8-36,word,extra,,V8,de regisseur,,06-vocabulary-themes.md#V8
+V8-37,word,extra,,V8,de fotograaf,,06-vocabulary-themes.md#V8
+V8-38,word,extra,,V8,de auteur,,06-vocabulary-themes.md#V8
+V8-39,word,extra,,V8,de opera,,06-vocabulary-themes.md#V8
+V8-40,word,extra,,V8,regisseren,,06-vocabulary-themes.md#V8
+V8-41,word,extra,,V8,het boek,,06-vocabulary-themes.md#V8
+V8-42,word,extra,,V8,de operette,,06-vocabulary-themes.md#V8
+V8-43,word,extra,,V8,filmen,,06-vocabulary-themes.md#V8
+V8-44,word,extra,,V8,de roman,,06-vocabulary-themes.md#V8
+V8-45,word,extra,,V8,het cabaretprogramma,,06-vocabulary-themes.md#V8
+V8-46,word,extra,,V8,de filmset,,06-vocabulary-themes.md#V8
+V8-47,word,extra,,V8,de verhalenbundel,,06-vocabulary-themes.md#V8
+V8-48,word,extra,,V8,de toneelspeler / de acteur,,06-vocabulary-themes.md#V8
+V8-49,word,extra,,V8,de dichter / de dichteres,,06-vocabulary-themes.md#V8
+V8-50,word,extra,,V8,de toneelspeelster / de actrice,,06-vocabulary-themes.md#V8
+V8-51,word,extra,,V8,het gedicht,,06-vocabulary-themes.md#V8
+V8-52,word,extra,,V8,de danser / de danseres,,06-vocabulary-themes.md#V8
+V8-53,word,extra,,V8,de dichtbundel,,06-vocabulary-themes.md#V8
+V8-54,word,extra,,V8,de cabaretier,,06-vocabulary-themes.md#V8
+V8-55,word,extra,,V8,de kunstenaar,,06-vocabulary-themes.md#V8
+V8-56,word,extra,,V8,de kunstliefhebber,,06-vocabulary-themes.md#V8
+V8-57,word,extra,,V8,het museum,,06-vocabulary-themes.md#V8
+V8-58,word,extra,,V8,het concert,,06-vocabulary-themes.md#V8
+V8-59,word,extra,,V8,de poëzie,,06-vocabulary-themes.md#V8
+V8-60,word,extra,,V8,de Ziggo Dome (concert hall in Amsterdam),,06-vocabulary-themes.md#V8
+V9-01,word,core,,V9,Ik voel me fit.,,06-vocabulary-themes.md#V9
+V9-02,word,core,,V9,Hij is in goede conditie.,,06-vocabulary-themes.md#V9
+V9-03,word,core,,V9,We sporten regelmatig en eten gezond. Zo blijven we fit.,,06-vocabulary-themes.md#V9
+V9-04,word,core,,V9,Ik ben een ochtendmens. Ik sta vroeg op en 's ochtends heb ik de meeste energie.,,06-vocabulary-themes.md#V9
+V9-05,word,core,,V9,"Ik ben meer een avondmens. 's Avonds heb ik de meeste energie, dus ik ga laat naar bed.",,06-vocabulary-themes.md#V9
+V9-06,word,core,,V9,Ze is moe. Haar werk is vermoeiend.,,06-vocabulary-themes.md#V9
+V9-07,word,core,,V9,De onzekere situatie op haar werk kost haar veel energie.,,06-vocabulary-themes.md#V9
+V9-08,word,core,,V9,Ik krijg energie van een leuke avond met vrienden.,,06-vocabulary-themes.md#V9
+V9-09,word,extra,,V9,In de Noordzee zijn gasvelden aanwezig.,,06-vocabulary-themes.md#V9
+V9-10,word,extra,,V9,In het Midden-Oosten wordt gas gewonnen.,,06-vocabulary-themes.md#V9
+V9-11,word,extra,,V9,In Noorwegen boren ze naar olie.,,06-vocabulary-themes.md#V9
+V9-12,word,extra,,V9,Saoedi-Arabië is een van de grote olieproducerende landen.,,06-vocabulary-themes.md#V9
+V9-13,word,extra,,V9,De provincie Limburg had vroeger verschillende steenkoolmijnen.,,06-vocabulary-themes.md#V9
+V9-14,word,extra,,V9,Met kolen kan je energie opwekken.,,06-vocabulary-themes.md#V9
+V9-15,word,extra,,V9,"Aardgas, aardolie en steenkool zijn fossiele brandstoffen.",,06-vocabulary-themes.md#V9
+V9-16,word,extra,,V9,We moeten het gebruik van fossiele brandstoffen afbouwen / reduceren.,,06-vocabulary-themes.md#V9
+V9-17,word,extra,,V9,"Nederland heeft een kerncentrale, voor opwekking van energie.",,06-vocabulary-themes.md#V9
+V9-18,word,extra,,V9,Nederland heeft ook twee kernreactoren.,,06-vocabulary-themes.md#V9
+V9-19,word,extra,,V9,In verband met de risico's van het radioactieve afval zoekt men een alternatief voor kernenergie.,,06-vocabulary-themes.md#V9
+V9-20,word,extra,,V9,groene energie = duurzame energie = schone energie = hernieuwbare energie,,06-vocabulary-themes.md#V9
+V9-21,word,extra,,V9,"Windenergie, waterkracht en zonne-energie zijn voorbeelden van duurzame energie.",,06-vocabulary-themes.md#V9
+V9-22,word,extra,,V9,In de Noordzee staan windmolenparken.,,06-vocabulary-themes.md#V9
+V9-23,word,extra,,V9,De windmolens staan in rijen en wekken energie op.,,06-vocabulary-themes.md#V9
+V9-24,word,extra,,V9,Op het dak liggen zonnepanelen. Deze leveren energie.,,06-vocabulary-themes.md#V9
+V9-25,word,core,,V9,Een gemiddeld gezin verbruikt ongeveer 3.000 kWh (kilowattuur) stroom per jaar.,,06-vocabulary-themes.md#V9
+V9-26,word,core,,V9,Daarnaast verbruiken ze ongeveer 1.200 m³ (kubieke meter) gas.,,06-vocabulary-themes.md#V9
+V9-27,word,core,,V9,Hun energierekening bedraagt zo'n 150 euro per maand.,,06-vocabulary-themes.md#V9
+V9-28,word,core,,V9,De energieprijzen zijn gestegen.,,06-vocabulary-themes.md#V9
+V9-29,word,core,,V9,De benzineprijs is gedaald.,,06-vocabulary-themes.md#V9
+V9-30,word,core,,V9,de folie,,06-vocabulary-themes.md#V9
+V9-31,word,core,,V9,de radiator,,06-vocabulary-themes.md#V9
+V9-32,word,core,,V9,de gordijnen dichtdoen,,06-vocabulary-themes.md#V9
+V9-33,word,core,,V9,het dak isoleren,,06-vocabulary-themes.md#V9
+V9-34,word,core,,V9,de stadsverwarming,,06-vocabulary-themes.md#V9
+V9-35,word,core,,V9,de magnetron,,06-vocabulary-themes.md#V9
+V9-36,word,core,,V9,opwarmen,,06-vocabulary-themes.md#V9
+V9-37,word,core,,V9,de windmolen,,06-vocabulary-themes.md#V9
+V9-38,word,core,,V9,de zonnepanelen,,06-vocabulary-themes.md#V9
+V9-39,word,core,,V9,de benzineauto,,06-vocabulary-themes.md#V9
+V9-40,word,core,,V9,hybride en elektrische auto's,,06-vocabulary-themes.md#V9
+V9-41,word,core,,V9,de isolatiematerialen,,06-vocabulary-themes.md#V9
+V9-42,word,core,,V9,investeren in,,06-vocabulary-themes.md#V9
+V9-43,word,core,,V9,de energierekening,,06-vocabulary-themes.md#V9
+V9-44,word,core,,V9,de wasmachine leveren,,06-vocabulary-themes.md#V9
+V9-45,word,core,,V9,groene energie opwekken,,06-vocabulary-themes.md#V9
+V9-46,word,core,,V9,de energieprijzen verlagen,,06-vocabulary-themes.md#V9
+V9-47,word,core,,V9,het scheerapparaat,,06-vocabulary-themes.md#V9
+V9-48,word,core,,V9,het koffiezetapparaat,,06-vocabulary-themes.md#V9
+V9-49,word,core,,V9,de oven aanzetten,,06-vocabulary-themes.md#V9
+V9-50,word,core,,V9,de tandenborstel,,06-vocabulary-themes.md#V9
+V9-51,word,core,,V9,het badkamerkastje,,06-vocabulary-themes.md#V9
+V9-52,word,core,,V9,de la,,06-vocabulary-themes.md#V9
+V9-53,word,core,,V9,de wastafel,,06-vocabulary-themes.md#V9
+V9-54,word,core,,V9,de e-reader,,06-vocabulary-themes.md#V9
+V9-55,word,core,,V9,de audio-speakers,,06-vocabulary-themes.md#V9
+V10-01,word,core,,V10,afgelopen weekend,,06-vocabulary-themes.md#V10
+V10-02,word,core,,V10,vorige zomer,,06-vocabulary-themes.md#V10
+V10-03,word,core,,V10,vorig jaar,,06-vocabulary-themes.md#V10
+V10-04,word,core,,V10,de laatste jaren,,06-vocabulary-themes.md#V10
+V10-05,word,core,,V10,de afgelopen maanden,,06-vocabulary-themes.md#V10
+V10-06,word,core,,V10,doordeweeks,,06-vocabulary-themes.md#V10
+V10-07,word,core,,V10,komend weekend,,06-vocabulary-themes.md#V10
+V10-08,word,core,,V10,over een maand,,06-vocabulary-themes.md#V10
+V10-09,word,core,,V10,binnenkort,,06-vocabulary-themes.md#V10
+V10-10,word,core,,V10,kort geleden,,06-vocabulary-themes.md#V10
+V10-11,word,core,,V10,tegenwoordig,,06-vocabulary-themes.md#V10
+V10-12,word,core,,V10,vroeger,,06-vocabulary-themes.md#V10
+V10-13,word,core,,V10,'s ochtends / 's middags / 's avonds,,06-vocabulary-themes.md#V10
+V10-14,word,core,,V10,op tijd,,06-vocabulary-themes.md#V10
+V10-15,word,core,,V10,tot laat in de avond,,06-vocabulary-themes.md#V10
+V10-16,word,core,,V10,het vuilnis buiten zetten,,06-vocabulary-themes.md#V10
+V10-17,word,core,,V10,het afval,,06-vocabulary-themes.md#V10
+V10-18,word,core,,V10,boodschappen doen,,06-vocabulary-themes.md#V10
+V10-19,word,core,,V10,naar de kapper gaan,,06-vocabulary-themes.md#V10
+V10-20,word,core,,V10,de huur betalen,,06-vocabulary-themes.md#V10
+V10-21,word,core,,V10,verhuizen,,06-vocabulary-themes.md#V10
+V10-22,word,core,,V10,de klok verzetten (zomertijd / wintertijd),,06-vocabulary-themes.md#V10
+V10-23,word,core,,V10,uitchecken (OV-chipkaart),,06-vocabulary-themes.md#V10
+V10-24,word,core,,V10,afzeggen,,06-vocabulary-themes.md#V10
+V10-25,word,core,,V10,de verwarming laag zetten,,06-vocabulary-themes.md#V10
+V10-26,word,core,,V10,de deur afsluiten,,06-vocabulary-themes.md#V10
+V10-27,word,core,,V10,rekening houden met de buren,,06-vocabulary-themes.md#V10
+V10-28,word,core,,V10,een boete betalen voor foutparkeren,,06-vocabulary-themes.md#V10
+V10-29,word,core,,V10,een abonnement opzeggen,,06-vocabulary-themes.md#V10
+V10-30,word,core,,V10,terugbellen,,06-vocabulary-themes.md#V10
+V10-31,word,core,,V10,een lekke band repareren,,06-vocabulary-themes.md#V10
+V10-32,word,core,,V10,klussen in huis,,06-vocabulary-themes.md#V10
+V10-33,word,core,,V10,de wijkbeheerder,,06-vocabulary-themes.md#V10
+V10-34,word,core,,V10,de gemeente,,06-vocabulary-themes.md#V10
+V10-35,word,core,,V10,de zorgverzekering,,06-vocabulary-themes.md#V10
+V10-36,word,core,,V10,de premie,,06-vocabulary-themes.md#V10
+V10-37,word,core,,V10,de huisartsenpraktijk,,06-vocabulary-themes.md#V10
+V10-38,word,core,,V10,het pakketje bezorgen,,06-vocabulary-themes.md#V10
+V10-39,word,core,,V10,online bestellen,,06-vocabulary-themes.md#V10
+V10-40,word,extra,,V10,het Staatsexamen NT2 (programma 2),,06-vocabulary-themes.md#V10
+V10-41,word,extra,,V10,de schrijftest,,06-vocabulary-themes.md#V10
+V10-42,word,extra,,V10,de toets,,06-vocabulary-themes.md#V10
+V10-43,word,extra,,V10,slagen / zakken voor het examen,,06-vocabulary-themes.md#V10
+V10-44,word,extra,,V10,de medecursist,,06-vocabulary-themes.md#V10
+V10-45,word,extra,,V10,de spreekvaardigheid,,06-vocabulary-themes.md#V10
+V10-46,word,extra,,V10,de leesvaardigheid,,06-vocabulary-themes.md#V10
+V10-47,word,extra,,V10,de woordenschat uitbreiden,,06-vocabulary-themes.md#V10
+V10-48,word,extra,,V10,de spelfouten opzoeken,,06-vocabulary-themes.md#V10

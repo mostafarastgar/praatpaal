@@ -23,7 +23,7 @@ Reference data for an AI that helps a learner (around B1) build **fluent daily c
 | `data/irregular-verbs.csv` | 164 irregular verbs: infinitive, past sg/pl, participle, auxiliary (hebben/zijn) | look-ups and drills |
 | `data/verbs-with-fixed-preposition.csv` | 109 fixed verb/adjective/noun + preposition combinations, with core, preposition(s), reflexive flag, pattern type | look-ups and drills |
 | `data/reflexive-verbs.csv` | 37 reflexive verbs with preposition and an example sentence where one exists | look-ups and drills |
-| `curriculum.csv` | **What the flashcards must cover**: 17 functions (F1–F12 from the phrasebook + F13–F17 daily life: home, shop, GP, transport, small talk), 23 grammar points with teaching `order`, 139 everyday patterns with stable IDs (108 core). Priority `core` / `extra` / `skip`. | creating flashcards (read by `tools/check_flashcards.py`) |
+| `curriculum.csv` | **Index of everything the flashcards must cover**, one row per item with a stable ID and priority `core` / `extra` / `skip`: 17 functions (F1–F12 from the phrasebook + F13–F17 daily life), 23 grammar points with teaching `order`, 139 patterns (`F4-03`), 310 verbs from `data/` (`IV-`, `PV-`, `RV-`), 332 conversation questions from `05` (`P0-01`; `parent` = grammar point or function), 394 words and chunks from `06` (`V1-01`; `parent` = theme). | creating flashcards (read by `tools/check_flashcards.py`) |
 
 ## Conventions (for the AI)
 - Dutch example text is plain; added English glosses and explanations are marked **EN:**, **AI note**, or "AI-derived".
@@ -35,3 +35,6 @@ Reference data for an AI that helps a learner (around B1) build **fluent daily c
 2. **Grammar in context:** each prompt block in `05` names its target structure. Ask one question at a time and expect a full sentence. If the target form is wrong, recast it correctly (*"Ah, je bent gisteren naar de markt gegaan!"*), then point to the rule in `01`–`03`.
 3. **High-frequency error areas** at this level: verb at the end of a bijzin · inversion after a fronted element · *zijn* vs. *hebben* in the perfectum · separable verbs splitting · reflexive pronoun position · *er/daar + prep.* · *die* vs *dat* · *om … te* · *hij/hem* for *de*-word things · *toen / als / wanneer*.
 4. **Politeness ladder** (F12): teach the learner to move up a level when talking to strangers or officials (*Zou u … willen …? / Kunt u me vertellen …?*).
+
+## Adding material
+New content goes into the matching file here **and** gets a row in `curriculum.csv`. Only items with a curriculum row reach the flashcards.
