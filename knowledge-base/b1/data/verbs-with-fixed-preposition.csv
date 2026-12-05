@@ -1,0 +1,110 @@
+expression,core_word,prepositions,reflexive,pattern_type
+aandacht besteden aan,aandacht besteden,aan,no,verbum
+zich aanpassen aan,zich aanpassen,aan,yes,verbum
+afhangen van,afhangen,van,no,verbum
+afhankelijk zijn van,afhankelijk zijn,van,no,zijn + adjectief
+akkoord gaan met,akkoord gaan,met,no,verbum
+bang zijn voor,bang zijn,voor,no,zijn + adjectief
+beginnen aan / met,beginnen,aan/met,no,verbum
+behoefte hebben aan,behoefte hebben,aan,no,hebben + substantief
+behoren tot,behoren,tot,no,verbum
+belangstelling hebben voor,belangstelling hebben,voor,no,hebben + substantief
+zich bemoeien met,zich bemoeien,met,yes,verbum
+bestaan uit,bestaan,uit,no,verbum
+zich bewust zijn van,zich bewust zijn,van,yes,zijn + adjectief
+bezig zijn met,bezig zijn,met,no,zijn + adjectief
+bezorgd zijn over,bezorgd zijn,over,no,zijn + adjectief
+blij zijn met,blij zijn,met,no,zijn + adjectief
+boos zijn op,boos zijn,op,no,zijn + adjectief
+deelnemen aan,deelnemen,aan,no,verbum
+denken aan / over,denken,aan/over,no,verbum
+dol zijn op,dol zijn,op,no,zijn + adjectief
+het eens zijn met,het eens zijn,met,no,zijn + adjectief
+zich ergeren aan,zich ergeren,aan,yes,verbum
+ervaring hebben met,ervaring hebben,met,no,hebben + substantief
+feliciteren met,feliciteren,met,no,verbum
+gebrek hebben aan,gebrek hebben,aan,no,hebben + substantief
+gebruik maken van,gebruik maken,van,no,verbum
+geïnteresseerd zijn in,geïnteresseerd zijn,in,no,zijn + adjectief
+gek zijn op,gek zijn,op,no,zijn + adjectief
+geloven in,geloven,in,no,verbum
+gelukkig zijn met,gelukkig zijn,met,no,zijn + adjectief
+genieten van,genieten,van,no,verbum
+gepaard gaan met,gepaard gaan,met,no,verbum
+geschikt zijn voor,geschikt zijn,voor,no,zijn + adjectief
+gewend zijn aan,gewend zijn,aan,no,zijn + adjectief
+goed zijn in,goed zijn,in,no,zijn + adjectief
+een hekel hebben aan,een hekel hebben,aan,no,hebben + substantief
+op de hoogte zijn van,op de hoogte zijn,van,no,zijn + adjectief
+hopen op,hopen,op,no,verbum
+houden van,houden,van,no,verbum
+zich houden aan,zich houden,aan,yes,verbum
+informeren naar,informeren,naar,no,verbum
+interesse hebben in,interesse hebben,in,no,hebben + substantief
+invloed hebben op,invloed hebben,op,no,hebben + substantief
+kijken naar,kijken,naar,no,verbum
+kritiek hebben op,kritiek hebben,op,no,hebben + substantief
+kwaad zijn op,kwaad zijn,op,no,zijn + adjectief
+lachen om,lachen,om,no,verbum
+lijken op,lijken,op,no,verbum
+luisteren naar,luisteren,naar,no,verbum
+meedoen met,meedoen,met,no,verbum
+ongerust zijn over,ongerust zijn,over,no,zijn + adjectief
+ophouden met,ophouden,met,no,verbum
+opkomen voor,opkomen,voor,no,verbum
+opzien tegen,opzien,tegen,no,verbum
+overtuigen van,overtuigen,van,no,verbum
+passen op / bij,passen,op/bij,no,verbum
+plezier hebben in / van,plezier hebben,in/van,no,hebben + substantief
+profiteren van,profiteren,van,no,verbum
+reageren op,reageren,op,no,verbum
+recht hebben op,recht hebben,op,no,hebben + substantief
+rekenen op,rekenen,op,no,verbum
+rekening houden met,rekening houden,met,no,verbum
+zich schamen voor,zich schamen,voor,yes,verbum
+schrikken van,schrikken,van,no,verbum
+slagen voor,slagen,voor,no,verbum
+slecht zijn in,slecht zijn,in,no,zijn + adjectief
+solliciteren naar,solliciteren,naar,no,verbum
+spijt hebben van,spijt hebben,van,no,hebben + substantief
+stemmen op,stemmen,op,no,verbum
+stoppen met,stoppen,met,no,verbum
+teleurgesteld zijn in,teleurgesteld zijn,in,no,zijn + adjectief
+tevreden zijn met / over,tevreden zijn,met/over,no,zijn + adjectief
+toevoegen aan,toevoegen,aan,no,verbum
+trek hebben in,trek hebben,in,no,hebben + substantief
+trots zijn op,trots zijn,op,no,zijn + adjectief
+trouwen met,trouwen,met,no,verbum
+verantwoordelijk zijn voor,verantwoordelijk zijn,voor,no,zijn + adjectief
+zich verdiepen in,zich verdiepen,in,yes,verbum
+verdriet hebben om,verdriet hebben,om,no,hebben + substantief
+vergelijken met,vergelijken,met,no,verbum
+zich vergissen in,zich vergissen,in,yes,verbum
+zich verheugen op,zich verheugen,op,yes,verbum
+verlangen naar,verlangen,naar,no,verbum
+verliefd zijn op,verliefd zijn,op,no,zijn + adjectief
+verliezen van,verliezen,van,no,verbum
+verslaafd zijn aan,verslaafd zijn,aan,no,zijn + adjectief
+verstand hebben van,verstand hebben,van,no,hebben + substantief
+vertrouwen op,vertrouwen,op,no,verbum
+vluchten voor,vluchten,voor,no,verbum
+voldoen aan,voldoen,aan,no,verbum
+zich voorbereiden op,zich voorbereiden,op,yes,verbum
+vragen naar / om / over,vragen,naar/om/over,no,verbum
+waarschuwen voor,waarschuwen,voor,no,verbum
+wachten op,wachten,op,no,verbum
+wennen aan,wennen,aan,no,verbum
+winnen van,winnen,van,no,verbum
+zeker zijn van,zeker zijn,van,no,zijn + adjectief
+zich aanmelden voor,zich aanmelden,voor,yes,verbum
+zich abonneren op,zich abonneren,op,yes,verbum
+zich afmelden voor,zich afmelden,voor,yes,verbum
+zich inschrijven voor,zich inschrijven,voor,yes,verbum
+zich interesseren voor,zich interesseren,voor,yes,verbum
+zich melden bij,zich melden,bij,yes,verbum
+zich verbazen over,zich verbazen,over,yes,verbum
+zich voorstellen aan,zich voorstellen,aan,yes,verbum
+zich zorgen maken over,zich zorgen maken,over,yes,verbum
+zin hebben in,zin hebben,in,no,hebben + substantief
+zoeken naar,zoeken,naar,no,verbum
+zorgen voor,zorgen,voor,no,verbum

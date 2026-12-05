@@ -1,0 +1,180 @@
+id,type,priority,order,parent,nl,en,kb_ref
+F1,function,core,,,Praten over studie en beroep,Talking about study and work,04-phrasebook.md#F1
+F2,function,core,,,Persoonlijke situatie: wonen en werken,Personal situation: living and working,04-phrasebook.md#F2
+F3,function,core,,,Woonomgeving en buren,Neighbourhood and neighbours,04-phrasebook.md#F3
+F4,function,core,,,Klacht uiten en reageren,Complaining and responding,04-phrasebook.md#F4
+F5,function,core,,,Mening geven en reageren,Giving and reacting to opinions,04-phrasebook.md#F5
+F6,function,core,,,Discussiëren,Discussing,04-phrasebook.md#F6
+F7,function,core,,,Telefoneren,Phone calls,04-phrasebook.md#F7
+F8,function,core,,,Emoties uiten,Expressing emotions,04-phrasebook.md#F8
+F9,function,core,,,Smalltalk over het weer,Weather small talk,04-phrasebook.md#F9
+F10,function,core,,,Afspreken en uitnodigen,"Making plans, inviting",04-phrasebook.md#F10
+F11,function,extra,,,Een afbeelding beschrijven,Describing a picture,04-phrasebook.md#F11
+F12,function,core,,,Beleefd vragen en advies geven,Polite requests and advice,04-phrasebook.md#F12
+F13,function,core,,,Thuis en dagelijkse handelingen,"At home, daily actions",daily-life
+F14,function,core,,,Winkel en horeca,"Shops, cafés, restaurants",daily-life
+F15,function,core,,,Huisarts en apotheek,GP and pharmacy,daily-life
+F16,function,core,,,Openbaar vervoer en de weg vragen,"Public transport, asking the way",daily-life
+F17,function,core,,,Kennismaken en smalltalk,"Getting acquainted, small talk",daily-life
+G1.1,grammar,core,1,,Presens,Present tense,01-grammar-verbs.md#1.1
+G2.1,grammar,core,1,,"Woordvolgorde: hoofdzin, inversie, vragen, T-M-P",Word order,02-grammar-sentences.md#2.1
+G1.2,grammar,core,2,,Perfectum,Present perfect,01-grammar-verbs.md#1.2
+G1.3,grammar,core,3,,Imperfectum,Simple past,01-grammar-verbs.md#1.3
+G1.8,grammar,core,4,,Modale verba,Modal verbs,01-grammar-verbs.md#1.8
+G1.5,grammar,core,5,,Separabele verba,Separable verbs,01-grammar-verbs.md#1.5
+G1.7,grammar,core,6,,Instructie geven en beleefd vragen,"Instructions, polite requests",01-grammar-verbs.md#1.7
+G2.2,grammar,core,7,,"Conjuncties (omdat, als, toen, dus …)",Conjunctions,02-grammar-sentences.md#2.2
+G1.11,grammar,core,8,,Om … te + infinitief,Om … te,01-grammar-verbs.md#1.11
+G1.9,grammar,core,8,,Verbum + (te +) infinitief,Verb + (te +) infinitive,01-grammar-verbs.md#1.9
+G1.10,grammar,core,8,,Zijn aan het / zitten te + infinitief,Ongoing actions,01-grammar-verbs.md#1.10
+G1.6,grammar,core,9,,Reflexieve verba,Reflexive verbs,01-grammar-verbs.md#1.6
+G4,grammar,core,10,,"Verwijzen: hij/hem/het/ze, er/daar + prepositie",Referring words,03-grammar-words.md#4
+G5,grammar,core,10,,"Waar + prepositie, prepositie + wie",Questions with prepositions,03-grammar-words.md#5
+G6,grammar,core,11,,Die/dat in korte antwoorden,Short answers with die/dat,03-grammar-words.md#6
+G3,grammar,core,12,,Comparatief en superlatief,Comparing,03-grammar-words.md#3
+G2.3,grammar,core,13,,Indirecte rede en indirecte vraag,Indirect speech and questions,02-grammar-sentences.md#2.3
+G2.4,grammar,core,14,,Relatieve bijzin,Relative clauses,02-grammar-sentences.md#2.4
+G1.12,grammar,core,15,,"Zou(den): beleefd, irrealis, wens, advies",Zou(den),01-grammar-verbs.md#1.12
+G1.4,grammar,core,16,,Plusquamperfectum,Past perfect,01-grammar-verbs.md#1.4
+G1.13,grammar,core,17,,Passief,Passive,01-grammar-verbs.md#1.13
+G1.15,grammar,extra,18,,Verba met vaste prepositie,Fixed prepositions,03-grammar-words.md#1.15
+G1.14,grammar,skip,99,,Lijst onregelmatige werkwoorden (naslag),Irregular verb list (reference only),data/irregular-verbs.csv
+F1-01,pattern,core,,F1,Ik werk als …,I work as …,04-phrasebook.md#F1
+F1-02,pattern,core,,F1,Ik werk bij een … / voor een …,I work at / for a …,04-phrasebook.md#F1
+F1-03,pattern,core,,F1,Ik ben verantwoordelijk voor …,I'm responsible for …,04-phrasebook.md#F1
+F1-04,pattern,core,,F1,Ik heb … gestudeerd.,I studied …,04-phrasebook.md#F1
+F1-05,pattern,core,,F1,Ik volg een cursus Nederlands.,I'm taking a Dutch course.,04-phrasebook.md#F1
+F1-06,pattern,core,,F1,Ik vind het leuk om met klanten te praten.,I enjoy talking to customers.,04-phrasebook.md#F1
+F1-07,pattern,extra,,F1,Ik heb een eigen bedrijf.,I have my own business.,04-phrasebook.md#F1
+F1-08,pattern,extra,,F1,Ik werk in loondienst.,I'm employed (salaried).,04-phrasebook.md#F1
+F1-09,pattern,extra,,F1,Mijn taken zijn …,My tasks are …,04-phrasebook.md#F1
+F2-01,pattern,core,,F2,Ik woon samen met mijn partner.,I live with my partner.,04-phrasebook.md#F2
+F2-02,pattern,core,,F2,Ik ben getrouwd. / Ik ben alleenstaand.,I'm married. / I'm single.,04-phrasebook.md#F2
+F2-03,pattern,core,,F2,Ik werk op maandag en donderdag thuis.,I work from home on Mondays and Thursdays.,04-phrasebook.md#F2
+F2-04,pattern,core,,F2,Ik ga elke dag naar kantoor.,I go to the office every day.,04-phrasebook.md#F2
+F2-05,pattern,core,,F2,Ik zoek werk.,I'm looking for work.,04-phrasebook.md#F2
+F2-06,pattern,core,,F2,Ik ben lid van een sportclub.,I'm a member of a sports club.,04-phrasebook.md#F2
+F2-07,pattern,extra,,F2,Ik doe vrijwilligerswerk bij de voedselbank.,I volunteer at the food bank.,04-phrasebook.md#F2
+F2-08,pattern,extra,,F2,Mijn kinderen zijn het huis uit.,My children have left home.,04-phrasebook.md#F2
+F3-01,pattern,core,,F3,Ik woon in een rustige buurt.,I live in a quiet neighbourhood.,04-phrasebook.md#F3
+F3-02,pattern,core,,F3,In mijn buurt zijn veel voorzieningen.,There are lots of facilities in my neighbourhood.,04-phrasebook.md#F3
+F3-03,pattern,core,,F3,Ik heb veel contact met de buren.,I have a lot of contact with the neighbours.,04-phrasebook.md#F3
+F3-04,pattern,core,,F3,Ik woon hier al twee jaar.,I've lived here for two years.,04-phrasebook.md#F3
+F3-05,pattern,extra,,F3,De mensen zijn erg op zichzelf.,People keep to themselves.,04-phrasebook.md#F3
+F3-06,pattern,extra,,F3,Het leven speelt zich buiten af.,Life happens outdoors.,04-phrasebook.md#F3
+F4-01,pattern,core,,F4,Heb je even?,Do you have a minute?,04-phrasebook.md#F4
+F4-02,pattern,core,,F4,Ik wil iets met je bespreken.,I'd like to discuss something with you.,04-phrasebook.md#F4
+F4-03,pattern,core,,F4,Ik heb last van …,I'm bothered by …,04-phrasebook.md#F4
+F4-04,pattern,core,,F4,Ik vind het niet prettig dat …,I don't like it that …,04-phrasebook.md#F4
+F4-05,pattern,core,,F4,"Ik snap best dat …, maar …","I do understand that …, but …",04-phrasebook.md#F4
+F4-06,pattern,core,,F4,Kun je de muziek wat zachter zetten?,Could you turn the music down a bit?,04-phrasebook.md#F4
+F4-07,pattern,core,,F4,Wat is er aan de hand?,What's going on?,04-phrasebook.md#F4
+F4-08,pattern,core,,F4,"Het spijt me, dat wist ik niet.","I'm sorry, I didn't know that.",04-phrasebook.md#F4
+F4-09,pattern,core,,F4,"Ja, dat zal ik doen.","Yes, I'll do that.",04-phrasebook.md#F4
+F4-10,pattern,extra,,F4,Wat wil je dat ik doe?,What do you want me to do?,04-phrasebook.md#F4
+F4-11,pattern,extra,,F4,Ik kan er niks aan doen.,I can't help it.,04-phrasebook.md#F4
+F5-01,pattern,core,,F5,Wat vind jij?,What do you think?,04-phrasebook.md#F5
+F5-02,pattern,core,,F5,Ik vind dat …,I think that …,04-phrasebook.md#F5
+F5-03,pattern,core,,F5,Volgens mij …,In my opinion …,04-phrasebook.md#F5
+F5-04,pattern,core,,F5,Ik ben het met je eens.,I agree with you.,04-phrasebook.md#F5
+F5-05,pattern,core,,F5,"Daar ben ik het niet mee eens, want …","I don't agree with that, because …",04-phrasebook.md#F5
+F5-06,pattern,core,,F5,Je hebt gelijk.,You're right.,04-phrasebook.md#F5
+F5-07,pattern,core,,F5,Dat denk ik niet.,I don't think so.,04-phrasebook.md#F5
+F5-08,pattern,extra,,F5,"Aan de ene kant …, aan de andere kant …","On the one hand …, on the other hand …",04-phrasebook.md#F5
+F5-09,pattern,extra,,F5,"Ten eerste …, ten tweede …","Firstly …, secondly …",04-phrasebook.md#F5
+F5-10,pattern,extra,,F5,Hoe kom je erbij?,What makes you think that?,04-phrasebook.md#F5
+F6-01,pattern,core,,F6,Mag ik je even onderbreken?,May I interrupt you for a moment?,04-phrasebook.md#F6
+F6-02,pattern,core,,F6,Wat bedoel je precies?,What exactly do you mean?,04-phrasebook.md#F6
+F6-03,pattern,core,,F6,Kun je dat uitleggen?,Can you explain that?,04-phrasebook.md#F6
+F6-04,pattern,core,,F6,Dat klopt. / Dat klopt niet.,That's right. / That's not right.,04-phrasebook.md#F6
+F6-05,pattern,extra,,F6,Ik was nog niet uitgesproken.,I hadn't finished speaking.,04-phrasebook.md#F6
+F6-06,pattern,extra,,F6,Bovendien …,Moreover …,04-phrasebook.md#F6
+F7-01,pattern,core,,F7,"Goedemorgen, met …","Good morning, this is … (on the phone)",04-phrasebook.md#F7
+F7-02,pattern,core,,F7,Kan ik meneer / mevrouw … spreken?,Could I speak to Mr / Ms …?,04-phrasebook.md#F7
+F7-03,pattern,core,,F7,Ik heb een vraag over mijn rekening.,I have a question about my bill.,04-phrasebook.md#F7
+F7-04,pattern,core,,F7,Kan hij me misschien terugbellen?,Could he call me back?,04-phrasebook.md#F7
+F7-05,pattern,core,,F7,Ik bel later wel terug.,I'll call back later.,04-phrasebook.md#F7
+F7-06,pattern,core,,F7,"Sorry, ik heb u niet goed verstaan.","Sorry, I didn't catch that.",04-phrasebook.md#F7
+F7-07,pattern,core,,F7,Kunt u dat herhalen?,Could you repeat that?,04-phrasebook.md#F7
+F7-08,pattern,core,,F7,Bedankt voor de informatie. Prettige dag verder.,Thanks for the information. Have a nice day.,04-phrasebook.md#F7
+F7-09,pattern,extra,,F7,Kunt u me doorverbinden met de klantenservice?,Could you put me through to customer service?,04-phrasebook.md#F7
+F7-10,pattern,extra,,F7,"Momentje, ik verbind u door.","One moment, I'll put you through.",04-phrasebook.md#F7
+F8-01,pattern,core,,F8,Wat leuk!,How nice!,04-phrasebook.md#F8
+F8-02,pattern,core,,F8,Dat is jammer.,That's a pity.,04-phrasebook.md#F8
+F8-03,pattern,core,,F8,Wat erg voor je!,How awful for you!,04-phrasebook.md#F8
+F8-04,pattern,core,,F8,Sterkte!,Good luck / be strong!,04-phrasebook.md#F8
+F8-05,pattern,core,,F8,Gelukkig!,Luckily! / Thank goodness!,04-phrasebook.md#F8
+F8-06,pattern,core,,F8,Dat valt mee. / Dat valt tegen.,That's not too bad. / That's disappointing.,04-phrasebook.md#F8
+F8-07,pattern,core,,F8,Ik ben bang dat …,I'm afraid that …,04-phrasebook.md#F8
+F8-08,pattern,core,,F8,Ik heb een hekel aan …,I hate / can't stand …,04-phrasebook.md#F8
+F8-09,pattern,core,,F8,"Sorry, dat was niet de bedoeling.","Sorry, I didn't mean to.",04-phrasebook.md#F8
+F8-10,pattern,core,,F8,Dat heb je goed gedaan!,Well done!,04-phrasebook.md#F8
+F8-11,pattern,extra,,F8,Daar baal ik van.,That's annoying / I'm fed up with that.,04-phrasebook.md#F8
+F8-12,pattern,extra,,F8,Ik voel me rot.,I feel lousy.,04-phrasebook.md#F8
+F9-01,pattern,core,,F9,"Lekker weertje, hè?","Nice weather, isn't it?",04-phrasebook.md#F9
+F9-02,pattern,core,,F9,Wat een rotweer!,What awful weather!,04-phrasebook.md#F9
+F9-03,pattern,core,,F9,Het gaat straks regenen.,It's going to rain later.,04-phrasebook.md#F9
+F9-04,pattern,extra,,F9,Het is veel te koud voor de tijd van het jaar.,It's much too cold for the time of year.,04-phrasebook.md#F9
+F9-05,pattern,extra,,F9,"Ach, het kon slechter.","Oh well, it could be worse.",04-phrasebook.md#F9
+F10-01,pattern,core,,F10,Zullen we …?,Shall we …?,04-phrasebook.md#F10
+F10-02,pattern,core,,F10,Lijkt me leuk!,Sounds good!,04-phrasebook.md#F10
+F10-03,pattern,core,,F10,Hoe laat spreken we af?,What time shall we meet?,04-phrasebook.md#F10
+F10-04,pattern,core,,F10,Heb je zin om mee te gaan?,Do you feel like coming along?,04-phrasebook.md#F10
+F10-05,pattern,core,,F10,"Ik kan helaas niet, ik heb al een afspraak.","Unfortunately I can't, I already have an appointment.",04-phrasebook.md#F10
+F10-06,pattern,core,,F10,Zal ik …?,Shall I …?,04-phrasebook.md#F10
+F10-07,pattern,extra,,F10,Laat je nog even weten of …?,Will you let me know whether …?,04-phrasebook.md#F10
+F10-08,pattern,extra,,F10,Ik app je wel.,I'll text you.,04-phrasebook.md#F10
+F11-01,pattern,extra,,F11,Op de foto zie je …,In the photo you see …,04-phrasebook.md#F11
+F11-02,pattern,extra,,F11,Op de voorgrond / achtergrond zie je …,In the foreground / background you see …,04-phrasebook.md#F11
+F11-03,pattern,extra,,F11,Linksboven / in het midden …,Top left / in the middle …,04-phrasebook.md#F11
+F11-04,pattern,extra,,F11,Ik vind het mooi omdat …,I like it because …,04-phrasebook.md#F11
+F11-05,pattern,extra,,F11,Het lijkt op …,It looks like …,04-phrasebook.md#F11
+F12-01,pattern,core,,F12,Zou ik even … mogen …?,Could I just … ?,04-phrasebook.md#F12
+F12-02,pattern,core,,F12,Zou u … willen …?,Would you mind …?,04-phrasebook.md#F12
+F12-03,pattern,core,,F12,Kunt u me vertellen …?,Can you tell me …?,04-phrasebook.md#F12
+F12-04,pattern,core,,F12,Mag ik vragen of …?,May I ask whether …?,04-phrasebook.md#F12
+F12-05,pattern,core,,F12,"Als ik jou was, zou ik …","If I were you, I would …",04-phrasebook.md#F12
+F12-06,pattern,core,,F12,Je zou … kunnen …,You could …,04-phrasebook.md#F12
+F12-07,pattern,extra,,F12,Kom maar even binnen.,Do come in.,04-phrasebook.md#F12
+F13-01,pattern,core,,F13,Zet de tv uit.,Turn off the TV.,daily-life
+F13-02,pattern,core,,F13,Doe je jas uit.,Take off your coat.,daily-life
+F13-03,pattern,core,,F13,Trek je schoenen uit.,Take off your shoes.,daily-life
+F13-04,pattern,core,,F13,Doe het licht aan.,Turn on the light.,daily-life
+F13-05,pattern,core,,F13,Doe het raam dicht.,Close the window.,daily-life
+F13-06,pattern,core,,F13,Ruim je kamer op.,Tidy your room.,daily-life
+F13-07,pattern,core,,F13,Ik ga even boodschappen doen.,I'm just going to do the shopping.,daily-life
+F13-08,pattern,core,,F13,Kun je het vuilnis buiten zetten?,Can you put the rubbish out?,daily-life
+F13-09,pattern,core,,F13,Het eten is klaar.,Dinner is ready.,daily-life
+F13-10,pattern,core,,F13,Ik ben zo terug.,I'll be right back.,daily-life
+F14-01,pattern,core,,F14,Mag ik een … van u?,"Could I have a …, please?",daily-life
+F14-02,pattern,core,,F14,Ik wil graag bestellen.,I'd like to order.,daily-life
+F14-03,pattern,core,,F14,Mag ik de rekening?,Could I have the bill?,daily-life
+F14-04,pattern,core,,F14,Kan ik pinnen?,Can I pay by card?,daily-life
+F14-05,pattern,core,,F14,Heeft u dit ook in een andere maat?,Do you have this in another size?,daily-life
+F14-06,pattern,core,,F14,Ik kijk alleen even rond.,I'm just looking around.,daily-life
+F14-07,pattern,core,,F14,"Nee, dat was het.","No, that's all.",daily-life
+F14-08,pattern,extra,,F14,Wilt u een tasje?,Would you like a bag?,daily-life
+F15-01,pattern,core,,F15,Ik wil graag een afspraak maken.,I'd like to make an appointment.,daily-life
+F15-02,pattern,core,,F15,Ik heb al drie dagen hoofdpijn.,I've had a headache for three days.,daily-life
+F15-03,pattern,core,,F15,Ik voel me niet lekker.,I don't feel well.,daily-life
+F15-04,pattern,core,,F15,Het doet hier pijn.,It hurts here.,daily-life
+F15-05,pattern,core,,F15,Hoe vaak moet ik dit innemen?,How often do I have to take this?,daily-life
+F15-06,pattern,core,,F15,Ik moet me ziek melden.,I have to call in sick.,daily-life
+F15-07,pattern,extra,,F15,Ik ben allergisch voor …,I'm allergic to …,daily-life
+F16-01,pattern,core,,F16,Weet u hoe ik bij het station kom?,Do you know how to get to the station?,daily-life
+F16-02,pattern,core,,F16,Is dit de trein naar Utrecht?,Is this the train to Utrecht?,daily-life
+F16-03,pattern,core,,F16,Waar moet ik overstappen?,Where do I have to change?,daily-life
+F16-04,pattern,core,,F16,De trein heeft vertraging.,The train is delayed.,daily-life
+F16-05,pattern,core,,F16,Ga rechtdoor en dan linksaf.,Go straight on and then turn left.,daily-life
+F16-06,pattern,core,,F16,Ik ben de weg kwijt.,I'm lost.,daily-life
+F16-07,pattern,extra,,F16,Vergeet niet in en uit te checken.,Don't forget to check in and out.,daily-life
+F17-01,pattern,core,,F17,"Hoe gaat het met je? — Goed, en met jou?","How are you? — Fine, and you?",daily-life
+F17-02,pattern,core,,F17,Waar kom je vandaan?,Where are you from?,daily-life
+F17-03,pattern,core,,F17,Hoe lang woon je al in Nederland?,How long have you lived in the Netherlands?,daily-life
+F17-04,pattern,core,,F17,Wat doe je voor werk?,What do you do for a living?,daily-life
+F17-05,pattern,core,,F17,Leuk je te ontmoeten.,Nice to meet you.,daily-life
+F17-06,pattern,core,,F17,"Sorry, ik spreek nog niet zo goed Nederlands.","Sorry, my Dutch isn't very good yet.",daily-life
+F17-07,pattern,core,,F17,Kun je wat langzamer praten?,Could you speak a bit more slowly?,daily-life
+F17-08,pattern,core,,F17,Hoe zeg je … in het Nederlands?,How do you say … in Dutch?,daily-life
+F17-09,pattern,core,,F17,Fijn weekend! — Jij ook!,Have a nice weekend! — You too!,daily-life
+F17-10,pattern,core,,F17,Wat ga je dit weekend doen?,What are you doing this weekend?,daily-life
