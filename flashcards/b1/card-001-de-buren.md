@@ -4,7 +4,7 @@ level: B1
 function: F4 klacht uiten en reageren
 grammar: G1.5 separabele verba
 scene: thuis / buren
-kb_sources: 04-phrasebook F4; 01-grammar-verbs 1.5; 05-conversation-prompts P2; 06-vocabulary-themes V1, V10; data/*.csv
+kb_sources: 04-phrasebook F4 (Dialoog 1); 01-grammar-verbs 1.5; 05-conversation-prompts P2; 06-vocabulary-themes V1, V10; data/*.csv
 ---
 # Kaart 001 — Last van de buren
 <!-- Copy everything below this line into a new AI chat. Add your error note from last session at the very bottom (optional). -->
@@ -22,9 +22,9 @@ Rules:
 
 Session plan (about 25 minutes):
 1. **Warm-up (recall):** give me the 8 English cues from the PATTERNS list below (ignore the id column), one at a time, in random order. I answer in Dutch. Show the correct Dutch after each answer in one line.
-2. **Grammar gym:** do 6 quick transformations using today's GRAMMAR POINT (examples below). Then, for each of the 6 VERBS, ask me one short everyday question that makes me use that verb, in today's grammar point where it fits (otherwise in the perfectum). One at a time.
+2. **Grammar gym:** do the 6 DRILLS of today's GRAMMAR POINT: give me the sentence and the instruction, I say the new sentence. Then, for each of the 6 VERBS, ask me one short everyday question that makes me use that verb, in today's grammar point where it fits (otherwise in the perfectum). One at a time.
 3. **Gesprek:** ask me the 4 QUESTIONS below, one at a time, like a friendly native in a café. After each answer, ask one natural follow-up question.
-4. **City scene:** play the role in the SCENE below. Be a realistic native: talk naturally, ask follow-up questions, push back once, and include at least one surprise. Use the WORDS below naturally and give me chances to use them. Stop after about 12 turns or when the problem is solved.
+4. **City scene:** play the role in the SCENE below (built on the SCENARIO row when there is one). Be a realistic native: talk naturally, ask follow-up questions, push back once, and include at least one surprise. Use the WORDS below naturally and give me chances to use them. Stop after about 12 turns or when the problem is solved.
 5. **Listening + shadowing:** write a short monologue (60–80 words) that your scene character might say, in natural spoken Dutch, using some of today's patterns and words. Then ask me 2 comprehension questions. Then tell me to read it aloud twice (shadowing).
 6. **Debrief (English allowed):** max **3 corrections**, the most important ones, in this format: `You said: … → Native says: … (why, in 1 short line)`. Then 1 thing I did well. Then write my **ERROR NOTE** (max 3 lines) in a code block so I can paste it into the next session.
 
@@ -58,13 +58,15 @@ Start immediately with step 1. Begin with: "Goedemorgen! We beginnen. Zin 1:"
 - Modaal: Ik **wil** de tv **uitzetten**. / **Kun** je het raam **dichtdoen**?
 - Bijzin: …, omdat ik de tv **uitzet**.
 
-Transformation examples (for the AI to vary):
-- "Ik zet de muziek zachter. → perfectum" (Ik heb de muziek zachter gezet.)
-- "Doe de deur dicht. → beleefd vragen met *kun je*" (Kun je de deur dichtdoen?)
-- "Hij ruimt zijn kamer op. → met *moeten*" (Hij moet zijn kamer opruimen.)
-- "Ik doe mijn jas uit. → begin met *Als ik thuiskom, …*" (Als ik thuiskom, doe ik mijn jas uit.)
-- "We staan om zeven uur op. → gisteren (perfectum)" (We zijn gisteren om zeven uur opgestaan.)
-- "Ze belt de buurman op. → *omdat* + bijzin" (…, omdat ze de buurman opbelt.)
+## DRILLS (6)
+| id | zin | opdracht | antwoord |
+|---|---|---|---|
+| G1.5-02 | Op zondagochtend slaap ik vaak tot 10 uur uit. | perfectum (afgelopen zondag) | Afgelopen zondag heb ik tot 10 uur uitgeslapen. |
+| G1.5-09 | Doordeweeks staat Amer om zeven uur op. | met *moeten* | Doordeweeks moet Amer om zeven uur opstaan. |
+| G1.5-08 | In het weekend slapen we tot elf uur uit. | imperfectum | In het weekend sliepen we tot elf uur uit. |
+| G1.5-17 | Sta om zeven uur op! | beleefd vragen met *Kun je …?* | Kun je om zeven uur opstaan? |
+| G1.5-01 | De zomertijd gaat in het laatste weekend van maart in. | begin met *Ik heb gehoord dat …* | Ik heb gehoord dat de zomertijd in het laatste weekend van maart ingaat. |
+| G1.5-33 | Columbus heeft in 1492 Amerika ontdekt. | begin met *Ik heb geleerd dat …* (niet-separabel!) | Ik heb geleerd dat Columbus in 1492 Amerika heeft ontdekt. |
 
 ## VERBS (6)
 | id | werkwoord | vorm / voorbeeld |
@@ -85,6 +87,10 @@ Transformation examples (for the AI to vary):
 | P2-12 | Gooi je etensresten meestal weg, of bewaar je ze voor de volgende dag? |
 
 ## SCENE
+| id | scenario |
+|---|---|
+| S-02 | Dialoog 1, two neighbours |
+
 **AI plays:** Mark, mijn buurman (35, vriendelijk maar een beetje defensief). Hij speelt bijna elke avond na 23.00 uur gitaar en zet harde muziek aan.
 **I play:** mezelf. Ik woon in de flat naast hem en bel aan. Ik moet om 6.30 uur opstaan voor mijn werk.
 **My goal:** het probleem vriendelijk maar duidelijk uitleggen en samen een concrete afspraak maken (bijvoorbeeld een tijd).

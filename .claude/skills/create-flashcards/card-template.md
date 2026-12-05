@@ -22,9 +22,9 @@ Rules:
 
 Session plan (about 25 minutes):
 1. **Warm-up (recall):** give me the 8 English cues from the PATTERNS list below (ignore the id column), one at a time, in random order. I answer in Dutch. Show the correct Dutch after each answer in one line.
-2. **Grammar gym:** do 6 quick transformations using today's GRAMMAR POINT (examples below). Then, for each of the 6 VERBS, ask me one short everyday question that makes me use that verb, in today's grammar point where it fits (otherwise in the perfectum). One at a time.
+2. **Grammar gym:** do the 6 DRILLS of today's GRAMMAR POINT: give me the sentence and the instruction, I say the new sentence. Then, for each of the 6 VERBS, ask me one short everyday question that makes me use that verb, in today's grammar point where it fits (otherwise in the perfectum). One at a time.
 3. **Gesprek:** ask me the 4 QUESTIONS below, one at a time, like a friendly native in a café. After each answer, ask one natural follow-up question.
-4. **City scene:** play the role in the SCENE below. Be a realistic native: talk naturally, ask follow-up questions, push back once, and include at least one surprise. Use the WORDS below naturally and give me chances to use them. Stop after about 12 turns or when the problem is solved.
+4. **City scene:** play the role in the SCENE below (built on the SCENARIO row when there is one). Be a realistic native: talk naturally, ask follow-up questions, push back once, and include at least one surprise. Use the WORDS below naturally and give me chances to use them. Stop after about 12 turns or when the problem is solved.
 5. **Listening + shadowing:** write a short monologue (60–80 words) that your scene character might say, in natural spoken Dutch, using some of today's patterns and words. Then ask me 2 comprehension questions. Then tell me to read it aloud twice (shadowing).
 6. **Debrief (English allowed):** max **3 corrections**, the most important ones, in this format: `You said: … → Native says: … (why, in 1 short line)`. Then 1 thing I did well. Then write my **ERROR NOTE** (max 3 lines) in a code block so I can paste it into the next session.
 
@@ -52,9 +52,12 @@ Start immediately with step 1. Begin with: "Goedemorgen! We beginnen. Zin 1:"
 - <form 3>: …
 - <form 4>: …
 
-Transformation examples (for the AI to vary):
-- "<sentence> → <instruction>" (<answer>)
-- … (6 in total)
+## DRILLS (6)
+| id | zin | opdracht | antwoord |
+|---|---|---|---|
+| <G-id-NN> | <sentence from the curriculum> | <instruction: tense, modal, inversion, bijzin …> | <answer> |
+| … | … | … | … |
+(6 rows, all from today's grammar point; fewer only if the grammar point has fewer)
 
 ## VERBS (6)
 | id | werkwoord | vorm / voorbeeld |
@@ -71,6 +74,11 @@ Transformation examples (for the AI to vary):
 (4 rows, all from one group: the grammar point's or the function's)
 
 ## SCENE
+| id | scenario |
+|---|---|
+| <S-NN> | <the scenario name: its curriculum text up to the first colon> |
+(only when the function has a scenario; otherwise delete this table and invent the scene)
+
 **AI plays:** <name>, <role> (<age, attitude>). <the situation from their side>
 **I play:** mezelf. <where I am, why I am there>
 **My goal:** <a concrete outcome the conversation must reach>

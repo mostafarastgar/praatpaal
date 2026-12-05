@@ -22,9 +22,9 @@ Cards are in [`flashcards/b1/`](flashcards/b1/), numbered in order. Do them one 
 | step | what you do | trains |
 |---|---|---|
 | 1. Warm-up | The AI gives 8 English sentences; you say them in Dutch | quick recall |
-| 2. Grammar gym | 6 quick sentence changes (tense, word order, polite form), then 6 verbs from the card in short answers | accuracy, verb forms |
+| 2. Grammar gym | 6 drill sentences to change (tense, word order, polite form), then 6 verbs from the card in short answers | accuracy, verb forms |
 | 3. Gesprek | 4 conversation questions, each with one follow-up | talking about yourself |
-| 4. City scene | A role-play with a "real" Dutch person: neighbour, GP, shop, NS desk …, using the card's 8 words | fluency under pressure |
+| 4. City scene | A role-play with a "real" Dutch person: neighbour, GP, shop, NS desk …, often based on a ready-made scenario, using the card's 8 words | fluency under pressure |
 | 5. Listening | A short text, 2 questions, then read it aloud twice (shadowing) | listening + pronunciation |
 | 6. Debrief | At most 3 corrections, 1 compliment, and your **error note** | fixing your real mistakes |
 
@@ -63,21 +63,23 @@ Open Claude Code in this folder and run:
 **Focus** is optional. Leave it out and the topics are chosen automatically. Add it when something real is coming up and you want to practise for it.
 
 ### How the cards stay varied and even
-[`knowledge-base/b1/curriculum.csv`](knowledge-base/b1/curriculum.csv) is the index of the whole knowledge base. Every item has an ID and a priority (`core`, `extra` or `skip`):
+[`knowledge-base/b1/curriculum.csv`](knowledge-base/b1/curriculum.csv) is the index of the whole knowledge base: **every** phrase, example sentence, question, word, verb and role-play has a row with an ID and a priority (`core`, `extra` or `skip`):
 
 | kind | IDs | from | per card |
 |---|---|---|---|
 | situations | `F1`–`F17` | phrasebook + daily life | 1 |
 | grammar points | `G1.1` … | grammar files | 1 |
 | everyday phrases | `F4-03` … | phrasebook + daily life | 8 (≥6 new) |
+| grammar drills | `G1.5-02` … | example sentences in the grammar files | 6 (≥4 new), from the card's grammar point |
 | verbs | `IV-…` irregular, `PV-…` with preposition, `RV-…` reflexive | verb lists | 6 (≥4 new) |
 | conversation questions | `P0-01` … | conversation prompts, linked to a grammar point or situation | 4 (≥3 new) |
 | words and chunks | `V1-01` … | vocabulary themes | 8 (≥6 new) |
+| scenarios | `S-01` … | role-plays, dialogues and tasks | 1 when the situation has one |
 
 The checker script enforces these rules:
 - Each card has those counts, with enough **new** items; the rest are for review.
 - **Round-robin:** no item, situation or grammar point is used twice until all core ones of its kind have been used once. `extra` items come after that.
-- The questions match the card's grammar point or situation.
+- Drills match the card's grammar point, questions its grammar point or situation, the scenario its situation.
 - A card overlaps **less than 60%** with any other card.
 
 Run it yourself to see coverage and what the next card should use:
@@ -89,7 +91,19 @@ python3 tools/check_flashcards.py flashcards/b1
 It prints coverage per kind (e.g. `verbs 6/143 (4%)`), a list of every card, the **NEXT CARD** suggestion and `PASS` or `FAIL`. Plain Python 3, nothing to install.
 
 ### Adding your own material
-Need a sentence, verb, question or word that isn't in the curriculum (something you heard at work, say)? Add a row to `curriculum.csv` with the next free ID of its kind (and the right `parent`: situation for phrases, grammar point or situation for questions, theme for words). Use `core` for very common items and `extra` for the rest. The next generated cards will pick it up.
+Put new material in the knowledge-base files (a phrase in the phrasebook, a question in the conversation prompts, a verb in `data/` …), then sync the curriculum:
+
+```bash
+python3 tools/build_curriculum.py b1
+```
+
+It adds a row for every new item with the next free ID (existing IDs never change) and a default priority; set `core` by hand for very common items. To check that nothing in the knowledge base is missing from the curriculum:
+
+```bash
+python3 tools/build_curriculum.py b1 --check
+```
+
+A single everyday phrase (something you heard at work, say) can also go straight into `curriculum.csv` as a new pattern row under the right situation.
 
 ---
 
@@ -106,6 +120,7 @@ praatpaal/
 │       ├── data/*.csv         irregular verbs, verbs with fixed prepositions, reflexive verbs
 │       └── README.md          sources and how the knowledge base is organised
 ├── tools/
+│   ├── build_curriculum.py    keeps curriculum.csv in sync with the knowledge base
 │   └── check_flashcards.py    overlap + coverage checker
 └── .claude/skills/
     └── create-flashcards/     the /create-flashcards skill + card template

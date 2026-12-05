@@ -23,7 +23,7 @@ Reference data for an AI that helps a learner (around B1) build **fluent daily c
 | `data/irregular-verbs.csv` | 164 irregular verbs: infinitive, past sg/pl, participle, auxiliary (hebben/zijn) | look-ups and drills |
 | `data/verbs-with-fixed-preposition.csv` | 109 fixed verb/adjective/noun + preposition combinations, with core, preposition(s), reflexive flag, pattern type | look-ups and drills |
 | `data/reflexive-verbs.csv` | 37 reflexive verbs with preposition and an example sentence where one exists | look-ups and drills |
-| `curriculum.csv` | **Index of everything the flashcards must cover**, one row per item with a stable ID and priority `core` / `extra` / `skip`: 17 functions (F1–F12 from the phrasebook + F13–F17 daily life), 23 grammar points with teaching `order`, 139 patterns (`F4-03`), 310 verbs from `data/` (`IV-`, `PV-`, `RV-`), 332 conversation questions from `05` (`P0-01`; `parent` = grammar point or function), 394 words and chunks from `06` (`V1-01`; `parent` = theme). | creating flashcards (read by `tools/check_flashcards.py`) |
+| `curriculum.csv` | **Index of everything the flashcards must cover**: every item of this knowledge base has one row with a stable ID and priority `core` / `extra` / `skip`: functions (`F1`), grammar points (`G1.5`), phrases (`F4-03`), grammar drills (`G1.5-02`), verbs (`IV-`, `PV-`, `RV-`), conversation questions (`P0-01`), words and chunks (`V1-01`), scenarios (`S-01`). `parent` links an item to its function, grammar point or theme. | creating flashcards (read by `tools/check_flashcards.py`) |
 
 ## Conventions (for the AI)
 - Dutch example text is plain; added English glosses and explanations are marked **EN:**, **AI note**, or "AI-derived".
@@ -37,4 +37,4 @@ Reference data for an AI that helps a learner (around B1) build **fluent daily c
 4. **Politeness ladder** (F12): teach the learner to move up a level when talking to strangers or officials (*Zou u … willen …? / Kunt u me vertellen …?*).
 
 ## Adding material
-New content goes into the matching file here **and** gets a row in `curriculum.csv`. Only items with a curriculum row reach the flashcards.
+Add new content to the matching file here, then run `python3 tools/build_curriculum.py b1` from the repo root. It gives every new item a curriculum row (existing IDs never change). `python3 tools/build_curriculum.py b1 --check` confirms that nothing here is missing from the curriculum. Only items with a curriculum row reach the flashcards.

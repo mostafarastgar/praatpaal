@@ -1214,3 +1214,855 @@ V10-45,word,extra,,V10,de spreekvaardigheid,,06-vocabulary-themes.md#V10
 V10-46,word,extra,,V10,de leesvaardigheid,,06-vocabulary-themes.md#V10
 V10-47,word,extra,,V10,de woordenschat uitbreiden,,06-vocabulary-themes.md#V10
 V10-48,word,extra,,V10,de spelfouten opzoeken,,06-vocabulary-themes.md#V10
+F1-10,pattern,core,,F1,Ik studeer …,I study …,04-phrasebook.md#F1
+F1-11,pattern,extra,,F1,Ik doe de opleiding …,I'm doing the … programme,04-phrasebook.md#F1
+F1-12,pattern,core,,F1,Ik doe / volg een cursus …,I'm taking a course in …,04-phrasebook.md#F1
+F1-13,pattern,extra,,F1,Ik heb de opleiding … gedaan.,I completed the … programme,04-phrasebook.md#F1
+F1-14,pattern,core,,F1,Ik ben …,I am a … (no article before the job!),04-phrasebook.md#F1
+F1-15,pattern,extra,,F1,Ik ben werkzaam als …,(more formal) I am employed as …,04-phrasebook.md#F1
+F1-16,pattern,core,,F1,Ik werk voor …,I work for …,04-phrasebook.md#F1
+F1-17,pattern,extra,,F1,Mijn werkzaamheden zijn …,My duties are …,04-phrasebook.md#F1
+F1-18,pattern,extra,,F1,Ik vind het leuk om …,I enjoy … (om … te!),04-phrasebook.md#F1
+F1-19,pattern,extra,,F1,Ik vind … interessant.,I find … interesting,04-phrasebook.md#F1
+F2-09,pattern,core,,F2,Ik woon samen.,,04-phrasebook.md#F2
+F2-10,pattern,extra,,F2,Ik ben vrijgezel.,,04-phrasebook.md#F2
+F2-11,pattern,extra,,F2,Ik ben gescheiden.,,04-phrasebook.md#F2
+F2-12,pattern,core,,F2,Ik woon alleen.,,04-phrasebook.md#F2
+F2-13,pattern,extra,,F2,Ik woon samen met mijn partner in Eindhoven.,,04-phrasebook.md#F2
+F2-14,pattern,extra,,F2,Ik woon met mijn gezin in een gezellig dorp.,,04-phrasebook.md#F2
+F2-15,pattern,extra,,F2,Ik woon met mijn kinderen in het centrum van de stad.,,04-phrasebook.md#F2
+F2-16,pattern,core,,F2,Ik woon nog bij mijn ouders.,,04-phrasebook.md#F2
+F2-17,pattern,extra,,F2,Ik woon in een studentenhuis.,,04-phrasebook.md#F2
+F2-18,pattern,extra,,F2,Ik werk voor een bouwbedrijf.,,04-phrasebook.md#F2
+F2-19,pattern,extra,,F2,Ik werk bij een advocatenkantoor.,,04-phrasebook.md#F2
+F2-20,pattern,extra,,F2,Ik werk op een school.,,04-phrasebook.md#F2
+F2-21,pattern,extra,,F2,Ik werk aan de universiteit.,,04-phrasebook.md#F2
+F2-22,pattern,extra,,F2,Ik werk zelfstandig.,,04-phrasebook.md#F2
+F2-23,pattern,extra,,F2,Ik ben zzp'er (zelfstandige zonder personeel).,,04-phrasebook.md#F2
+F2-24,pattern,core,,F2,Ik werk in een team.,,04-phrasebook.md#F2
+F2-25,pattern,extra,,F2,Ik werk op de financiële afdeling.,,04-phrasebook.md#F2
+F2-26,pattern,core,,F2,Ik werk vanuit huis.,,04-phrasebook.md#F2
+F2-27,pattern,extra,,F2,We hebben elke dinsdag om 10 uur een afdelingsoverleg.,,04-phrasebook.md#F2
+F2-28,pattern,extra,,F2,We hebben wekelijks een vergadering met het team.,,04-phrasebook.md#F2
+F2-29,pattern,extra,,F2,Ik wil graag voor de krant werken.,,04-phrasebook.md#F2
+F2-30,pattern,extra,,F2,Ik wil graag bij een energiebedrijf werken.,,04-phrasebook.md#F2
+F2-31,pattern,extra,,F2,Ik wil graag op een basisschool werken.,,04-phrasebook.md#F2
+F2-32,pattern,extra,,F2,Ik ben lid van een basketbalclub / voetbalclub / tennisvereniging / sportschool.,,04-phrasebook.md#F2
+F2-33,pattern,extra,,F2,Ik ben lid van een toneelvereniging / muziekvereniging.,,04-phrasebook.md#F2
+F2-34,pattern,extra,,F2,Ik zing in een koor.,,04-phrasebook.md#F2
+F2-35,pattern,extra,,F2,Ik speel in een orkest.,,04-phrasebook.md#F2
+F2-36,pattern,extra,,F2,Ik speel in een band.,,04-phrasebook.md#F2
+F2-37,pattern,extra,,F2,Ik ben actief op de school van mijn kinderen.,,04-phrasebook.md#F2
+F2-38,pattern,extra,,F2,Ik zet me voor de buurtspeeltuin in.,,04-phrasebook.md#F2
+F2-39,pattern,extra,,F2,Ik doe vrijwilligerswerk bij het wijkcentrum / bij de sportclub / bij de voedselbank.,,04-phrasebook.md#F2
+F3-07,pattern,extra,,F3,Wij wonen in een grote stad / in een klein dorp.,,04-phrasebook.md#F3
+F3-08,pattern,extra,,F3,De stad / Het dorp is gezellig / saai / mooi / oud / historisch / modern / druk / rustig.,,04-phrasebook.md#F3
+F3-09,pattern,extra,,F3,Ik woon in een gezellige buurt / een saaie buurt / een drukke buurt / een rustige buurt.,,04-phrasebook.md#F3
+F3-10,pattern,extra,,F3,In mijn buurt staan rijtjeshuizen / flats / appartementen / grote huizen / villa's.,,04-phrasebook.md#F3
+F3-11,pattern,extra,,F3,"In mijn buurt zijn veel voorzieningen: winkels, scholen, een park, een speeltuin, sportverenigingen en openbaar vervoer.",,04-phrasebook.md#F3
+F3-12,pattern,extra,,F3,In mijn buurt wonen veel verschillende mensen.,,04-phrasebook.md#F3
+F3-13,pattern,extra,,F3,In onze wijk wonen veel oudere mensen / kinderen / jonge mensen / studenten / gezinnen / alleenstaanden.,,04-phrasebook.md#F3
+F3-14,pattern,extra,,F3,De bewoners hebben veel / weinig contact met elkaar.,,04-phrasebook.md#F3
+F3-15,pattern,extra,,F3,De mensen komen veel buiten. Het leven speelt zich buiten af.,,04-phrasebook.md#F3
+F3-16,pattern,extra,,F3,De mensen zijn heel sociaal. Ze gaan goed met elkaar om en helpen elkaar graag.,,04-phrasebook.md#F3
+F3-17,pattern,extra,,F3,De mensen zijn erg op zichzelf. Ze hebben weinig contact met elkaar.,,04-phrasebook.md#F3
+F3-18,pattern,extra,,F3,de buurman – de buurvrouw – de buren,,04-phrasebook.md#F3
+F3-19,pattern,extra,,F3,Ik heb (geen) leuke buren / gezellige buren / aardige buren.,,04-phrasebook.md#F3
+F3-20,pattern,extra,,F3,Ik heb veel / weinig / geen contact met de buren.,,04-phrasebook.md#F3
+F4-12,pattern,core,,F4,Kan ik je even spreken?,,04-phrasebook.md#F4
+F4-13,pattern,core,,F4,Waar gaat het over?,,04-phrasebook.md#F4
+F4-14,pattern,core,,F4,Hoezo (dan)? Is er iets?,,04-phrasebook.md#F4
+F4-15,pattern,core,,F4,Echt waar? Wat vervelend.,,04-phrasebook.md#F4
+F4-16,pattern,core,,F4,"Sorry, daar heb ik niet aan gedacht.",,04-phrasebook.md#F4
+F4-17,pattern,extra,,F4,Ik weet dat … maar de laatste tijd …,,04-phrasebook.md#F4
+F4-18,pattern,core,,F4,Ik begrijp dat … maar …,,04-phrasebook.md#F4
+F4-19,pattern,core,,F4,Kan je … (misschien) …?,,04-phrasebook.md#F4
+F4-20,pattern,core,,F4,"Ja, dat is misschien wel een goed idee.",,04-phrasebook.md#F4
+F4-21,pattern,extra,,F4,Je kan (bijvoorbeeld) …,,04-phrasebook.md#F4
+F4-22,pattern,extra,,F4,Daar heb ik eigenlijk nog nooit aan gedacht.,,04-phrasebook.md#F4
+F4-23,pattern,core,,F4,Ik wil je vragen om …,,04-phrasebook.md#F4
+F5-11,pattern,core,,F5,Wat vind je daarvan?,,04-phrasebook.md#F5
+F5-12,pattern,core,,F5,Wat denk jij?,,04-phrasebook.md#F5
+F5-13,pattern,extra,,F5,Wat denk je daarvan?,,04-phrasebook.md#F5
+F5-14,pattern,extra,,F5,Hoe denken jullie erover?,,04-phrasebook.md#F5
+F5-15,pattern,core,,F5,Ik vind …,,04-phrasebook.md#F5
+F5-16,pattern,core,,F5,Ik denk dat …,,04-phrasebook.md#F5
+F5-17,pattern,extra,,F5,Ten eerste … / Ten tweede … / Ten derde … / Ten slotte … / Tot slot …,,04-phrasebook.md#F5
+F5-18,pattern,extra,,F5,Je hebt gelijk. / U hebt gelijk.,,04-phrasebook.md#F5
+F5-19,pattern,core,,F5,Dat vind ik niet.,,04-phrasebook.md#F5
+F5-20,pattern,core,,F5,Dat vind ik ook.,,04-phrasebook.md#F5
+F5-21,pattern,core,,F5,Dat denk ik ook.,,04-phrasebook.md#F5
+F5-22,pattern,core,,F5,Ik ben het er niet mee eens.,,04-phrasebook.md#F5
+F5-23,pattern,extra,,F5,Wat een onzin!,,04-phrasebook.md#F5
+F6-07,pattern,core,,F6,Dat is waar.,,04-phrasebook.md#F6
+F6-08,pattern,extra,,F6,Dat is niet waar.,,04-phrasebook.md#F6
+F6-09,pattern,core,,F6,Ik ben het niet met je eens.,,04-phrasebook.md#F6
+F6-10,pattern,extra,,F6,Dat ben ik met je eens.,,04-phrasebook.md#F6
+F6-11,pattern,extra,,F6,Ik ben het ermee eens.,,04-phrasebook.md#F6
+F6-12,pattern,extra,,F6,Daar ben ik het mee eens.,,04-phrasebook.md#F6
+F6-13,pattern,extra,,F6,"Sorry, mag ik (ook) even?",,04-phrasebook.md#F6
+F6-14,pattern,core,,F6,Ik ben nog niet klaar.,,04-phrasebook.md#F6
+F6-15,pattern,extra,,F6,Mag ik misschien even uitpraten?,,04-phrasebook.md#F6
+F6-16,pattern,extra,,F6,In de eerste plaats … / In de tweede plaats …,,04-phrasebook.md#F6
+F6-17,pattern,extra,,F6,bovendien / verder / ook / ten slotte / tot slot,,04-phrasebook.md#F6
+F6-18,pattern,extra,,F6,Hoe kom je daarbij?,,04-phrasebook.md#F6
+F6-19,pattern,extra,,F6,Hoe kom je op dat idee?,,04-phrasebook.md#F6
+F7-11,pattern,core,,F7,"Hoi, met Diana.",,04-phrasebook.md#F7
+F7-12,pattern,extra,,F7,"Hallo, met Diana van Someren.",,04-phrasebook.md#F7
+F7-13,pattern,extra,,F7,"Hi, met mij.",,04-phrasebook.md#F7
+F7-14,pattern,extra,,F7,"Hé, met Pawel.",,04-phrasebook.md#F7
+F7-15,pattern,core,,F7,Doei.,,04-phrasebook.md#F7
+F7-16,pattern,extra,,F7,Dag.,,04-phrasebook.md#F7
+F7-17,pattern,core,,F7,Tot gauw.,,04-phrasebook.md#F7
+F7-18,pattern,extra,,F7,Tot horens.,,04-phrasebook.md#F7
+F7-19,pattern,core,,F7,Tot morgen.,,04-phrasebook.md#F7
+F7-20,pattern,extra,,F7,"Goedemorgen, met Pedro Alvarez.",,04-phrasebook.md#F7
+F7-21,pattern,extra,,F7,"Goedemiddag, met Jan de Boer.",,04-phrasebook.md#F7
+F7-22,pattern,extra,,F7,"Goedenavond, met mevrouw Santori.",,04-phrasebook.md#F7
+F7-23,pattern,extra,,F7,Kan ik mevrouw Santori spreken?,,04-phrasebook.md#F7
+F7-24,pattern,core,,F7,Is meneer Alvarez aanwezig?,,04-phrasebook.md#F7
+F7-25,pattern,extra,,F7,Ik ben op zoek naar meneer De Boer.,,04-phrasebook.md#F7
+F7-26,pattern,extra,,F7,Kan ik iemand van de afdeling personeelszaken spreken?,,04-phrasebook.md#F7
+F7-27,pattern,extra,,F7,Ik heb een vraag over mijn telefoonrekening. Wie kan ik daarover spreken?,,04-phrasebook.md#F7
+F7-28,pattern,core,,F7,Ik heb een vraag over mijn bestelling. Misschien kunt u mij helpen.,,04-phrasebook.md#F7
+F7-29,pattern,extra,,F7,Ik wil graag wat meer informatie over de examenlocatie.,,04-phrasebook.md#F7
+F7-30,pattern,extra,,F7,Ik heb een vraag. Weet u misschien of ik bij de examenlocatie kan parkeren?,,04-phrasebook.md#F7
+F7-31,pattern,extra,,F7,Weet u misschien hoe ik hem kan bereiken?,,04-phrasebook.md#F7
+F7-32,pattern,core,,F7,Weet u misschien wanneer ik haar kan bereiken?,,04-phrasebook.md#F7
+F7-33,pattern,extra,,F7,Kan ze me misschien vanmiddag terugbellen?,,04-phrasebook.md#F7
+F7-34,pattern,extra,,F7,Ik probeer het later nog een keer.,,04-phrasebook.md#F7
+F7-35,pattern,extra,,F7,Bedankt.,,04-phrasebook.md#F7
+F7-36,pattern,extra,,F7,Dank u wel.,,04-phrasebook.md#F7
+F7-37,pattern,extra,,F7,Bedankt voor de informatie.,,04-phrasebook.md#F7
+F7-38,pattern,core,,F7,Dank u wel voor uw hulp.,,04-phrasebook.md#F7
+F7-39,pattern,extra,,F7,Prettige dag verder.,,04-phrasebook.md#F7
+F7-40,pattern,core,,F7,Tot ziens.,,04-phrasebook.md#F7
+F7-41,pattern,extra,,F7,"Goedemorgen, boekhandel De Bladwijzer, u spreekt met Jan de Boer.",,04-phrasebook.md#F7
+F7-42,pattern,extra,,F7,"Goedemiddag, Boels verhuur, met Harrie Smids.",,04-phrasebook.md#F7
+F7-43,pattern,extra,,F7,"Goedenavond, restaurant Europa, u spreekt met Maria Alvarez.",,04-phrasebook.md#F7
+F7-44,pattern,core,,F7,Wat kan ik voor u doen?,,04-phrasebook.md#F7
+F7-45,pattern,core,,F7,Waar kan ik u mee helpen?,,04-phrasebook.md#F7
+F7-46,pattern,extra,,F7,Ik zal even kijken of hij nu aanwezig is.,,04-phrasebook.md#F7
+F7-47,pattern,extra,,F7,Ik zal even kijken of zij nu bereikbaar is.,,04-phrasebook.md#F7
+F7-48,pattern,extra,,F7,Meneer Ford is momenteel niet bereikbaar.,,04-phrasebook.md#F7
+F7-49,pattern,extra,,F7,Mevrouw La Porta is niet bereikbaar.,,04-phrasebook.md#F7
+F7-50,pattern,extra,,F7,Mevrouw De Boer is op dit moment in vergadering.,,04-phrasebook.md#F7
+F7-51,pattern,extra,,F7,Meneer Ford is vandaag niet aanwezig.,,04-phrasebook.md#F7
+F7-52,pattern,extra,,F7,Probeer het over een uur nog een keer.,,04-phrasebook.md#F7
+F7-53,pattern,extra,,F7,U kunt na 15.00 uur opnieuw bellen.,,04-phrasebook.md#F7
+F7-54,pattern,core,,F7,Kan ik een boodschap van u aannemen?,,04-phrasebook.md#F7
+F7-55,pattern,extra,,F7,Kan ik u misschien helpen?,,04-phrasebook.md#F7
+F7-56,pattern,extra,,F7,Kan meneer Van der Plas u later terugbellen?,,04-phrasebook.md#F7
+F7-57,pattern,core,,F7,Wat is uw nummer?,,04-phrasebook.md#F7
+F7-58,pattern,core,,F7,Graag gedaan.,,04-phrasebook.md#F7
+F7-59,pattern,extra,,F7,Tot uw dienst.,,04-phrasebook.md#F7
+F7-60,pattern,extra,,F7,Dag meneer / mevrouw.,,04-phrasebook.md#F7
+F7-61,pattern,extra,,F7,Prettige dag nog.,,04-phrasebook.md#F7
+F8-13,pattern,extra,,F8,Wat doe jij nou?,,04-phrasebook.md#F8
+F8-14,pattern,extra,,F8,"Sorry, maar nu ga je echt te ver.",,04-phrasebook.md#F8
+F8-15,pattern,extra,,F8,Dit accepteer ik niet!,,04-phrasebook.md#F8
+F8-16,pattern,core,,F8,Ik vind het vervelend dat je …,,04-phrasebook.md#F8
+F8-17,pattern,extra,,F8,Ik heb er genoeg van!,,04-phrasebook.md#F8
+F8-18,pattern,extra,,F8,Ik vind het niet prettig dat je …,,04-phrasebook.md#F8
+F8-19,pattern,extra,,F8,En nu is het afgelopen!,,04-phrasebook.md#F8
+F8-20,pattern,extra,,F8,Dit is belachelijk!,,04-phrasebook.md#F8
+F8-21,pattern,extra,,F8,Ik heb een hekel aan hardrock.,,04-phrasebook.md#F8
+F8-22,pattern,core,,F8,Ik houd niet zo van spinazie.,,04-phrasebook.md#F8
+F8-23,pattern,extra,,F8,Ik houd niet van sciencefiction.,,04-phrasebook.md#F8
+F8-24,pattern,extra,,F8,Dit is niet echt mijn muziek. Geef mij maar klassieke muziek.,,04-phrasebook.md#F8
+F8-25,pattern,extra,,F8,Ik haat honden.,,04-phrasebook.md#F8
+F8-26,pattern,extra,,F8,Ik vind erwtensoep vies.,,04-phrasebook.md#F8
+F8-27,pattern,core,,F8,Sorry!,,04-phrasebook.md#F8
+F8-28,pattern,core,,F8,Het spijt me.,,04-phrasebook.md#F8
+F8-29,pattern,core,,F8,Ik deed het niet expres.,,04-phrasebook.md#F8
+F8-30,pattern,extra,,F8,Ik deed het niet met opzet.,,04-phrasebook.md#F8
+F8-31,pattern,extra,,F8,Excuses voor het ongemak.,,04-phrasebook.md#F8
+F8-32,pattern,extra,,F8,Ik ben bang voor honden.,,04-phrasebook.md#F8
+F8-33,pattern,extra,,F8,Ik vind horrorfilms eng.,,04-phrasebook.md#F8
+F8-34,pattern,core,,F8,Dat durf ik niet.,,04-phrasebook.md#F8
+F8-35,pattern,extra,,F8,Ik durf niet op een hoge ladder te staan.,,04-phrasebook.md#F8
+F8-36,pattern,extra,,F8,Ik ben bang dat het gaat regenen.,,04-phrasebook.md#F8
+F8-37,pattern,extra,,F8,Ik vrees dat het examen heel moeilijk wordt.,,04-phrasebook.md#F8
+F8-38,pattern,extra,,F8,Ik ben hartstikke blij!,,04-phrasebook.md#F8
+F8-39,pattern,core,,F8,Ik ben heel tevreden!,,04-phrasebook.md#F8
+F8-40,pattern,extra,,F8,Heel fijn!,,04-phrasebook.md#F8
+F8-41,pattern,core,,F8,Top!,,04-phrasebook.md#F8
+F8-42,pattern,core,,F8,Super!,,04-phrasebook.md#F8
+F8-43,pattern,core,,F8,Geweldig!,,04-phrasebook.md#F8
+F8-44,pattern,extra,,F8,Fantastisch!,,04-phrasebook.md#F8
+F8-45,pattern,extra,,F8,Schitterend!,,04-phrasebook.md#F8
+F8-46,pattern,extra,,F8,Te gek!,,04-phrasebook.md#F8
+F8-47,pattern,core,,F8,Is er iets met je?,,04-phrasebook.md#F8
+F8-48,pattern,core,,F8,Kan ik je helpen?,,04-phrasebook.md#F8
+F8-49,pattern,core,,F8,Wil je erover praten?,,04-phrasebook.md#F8
+F8-50,pattern,core,,F8,Dat kan ik me voorstellen.,,04-phrasebook.md#F8
+F8-51,pattern,extra,,F8,Ik begrijp hoe je je voelt.,,04-phrasebook.md#F8
+F8-52,pattern,core,,F8,Helaas!,,04-phrasebook.md#F8
+F8-53,pattern,extra,,F8,Wat een teleurstelling!,,04-phrasebook.md#F8
+F8-54,pattern,extra,,F8,Wat een tegenvaller!,,04-phrasebook.md#F8
+F8-55,pattern,extra,,F8,Wat een opluchting!,,04-phrasebook.md#F8
+F8-56,pattern,core,,F8,Dat valt (best) mee!,,04-phrasebook.md#F8
+F8-57,pattern,core,,F8,Ik ben verdrietig.,,04-phrasebook.md#F8
+F8-58,pattern,extra,,F8,Ik voel me ellendig.,,04-phrasebook.md#F8
+F8-59,pattern,core,,F8,Heel goed.,,04-phrasebook.md#F8
+F8-60,pattern,core,,F8,Prima!,,04-phrasebook.md#F8
+F8-61,pattern,extra,,F8,Complimenten!,,04-phrasebook.md#F8
+F8-62,pattern,extra,,F8,Dat is een mooi resultaat.,,04-phrasebook.md#F8
+F9-06,pattern,core,,F9,Hoe is het weer bij jullie?,,04-phrasebook.md#F9
+F9-07,pattern,extra,,F9,Goed!,,04-phrasebook.md#F9
+F9-08,pattern,extra,,F9,Redelijk.,,04-phrasebook.md#F9
+F9-09,pattern,extra,,F9,Slecht!,,04-phrasebook.md#F9
+F9-10,pattern,core,,F9,Lekker!,,04-phrasebook.md#F9
+F9-11,pattern,extra,,F9,Het gaat.,,04-phrasebook.md#F9
+F9-12,pattern,extra,,F9,Heerlijk!,,04-phrasebook.md#F9
+F9-13,pattern,core,,F9,Het gaat wel.,,04-phrasebook.md#F9
+F9-14,pattern,extra,,F9,Het is redelijk weer hier.,,04-phrasebook.md#F9
+F9-15,pattern,core,,F9,Het is veel te warm.,,04-phrasebook.md#F9
+F9-16,pattern,extra,,F9,Ik word gek van die hitte.,,04-phrasebook.md#F9
+F9-17,pattern,core,,F9,Het is lekker weer.,,04-phrasebook.md#F9
+F9-18,pattern,extra,,F9,Beter dan gisteren.,,04-phrasebook.md#F9
+F9-19,pattern,extra,,F9,Ik word chagrijnig van dit weer.,,04-phrasebook.md#F9
+F9-20,pattern,extra,,F9,Het is stralend weer.,,04-phrasebook.md#F9
+F10-09,pattern,extra,,F10,Zullen we samen koffie drinken?,,04-phrasebook.md#F10
+F10-10,pattern,extra,,F10,"Komen jullie morgen? Ja, dat zullen we doen.",,04-phrasebook.md#F10
+F10-11,pattern,extra,,F10,Willen jullie …? Of liever een andere dag?,,04-phrasebook.md#F10
+F10-12,pattern,extra,,F10,Kunnen we …? Ik heb namelijk nog een andere afspraak die ochtend.,,04-phrasebook.md#F10
+F10-13,pattern,extra,,F10,Gaan jullie komend weekend …? Ik wil graag mee als dat kan.,,04-phrasebook.md#F10
+F10-14,pattern,extra,,F10,Ik wil jullie graag uitnodigen. Komen jullie …?,,04-phrasebook.md#F10
+F11-06,pattern,extra,,F11,Op de afbeelding / de foto / het schilderij zie je …,,04-phrasebook.md#F11
+F11-07,pattern,extra,,F11,Je kunt … zien.,,04-phrasebook.md#F11
+F11-08,pattern,extra,,F11,in / op de achtergrond ↔ in / op de voorgrond,,04-phrasebook.md#F11
+F11-09,pattern,extra,,F11,linksonder – linksboven,,04-phrasebook.md#F11
+F11-10,pattern,extra,,F11,rechtsonder – rechtsboven,,04-phrasebook.md#F11
+F11-11,pattern,extra,,F11,aan de linkerkant ↔ aan de rechterkant,,04-phrasebook.md#F11
+F11-12,pattern,extra,,F11,in de linkerbovenhoek ↔ in de rechterbovenhoek,,04-phrasebook.md#F11
+F11-13,pattern,extra,,F11,De afbeelding is somber – vrolijk – grappig – mooi – prachtig – mysterieus.,,04-phrasebook.md#F11
+F11-14,pattern,extra,,F11,realistisch – abstract,,04-phrasebook.md#F11
+F11-15,pattern,extra,,F11,"beige, blauw, bruin, geel, grijs, groen, oranje, paars, rood, roze, wit, zwart",,04-phrasebook.md#F11
+F11-16,pattern,extra,,F11,"helder, fel, vaag, flets, licht, donker, somber",,04-phrasebook.md#F11
+F12-08,pattern,extra,,F12,Zou je … willen/kunnen …?,,04-phrasebook.md#F12
+F12-09,pattern,core,,F12,Kun je / Wil je / Wilt u …?,,04-phrasebook.md#F12
+F12-10,pattern,extra,,F12,Je moet …,,04-phrasebook.md#F12
+F12-11,pattern,extra,,F12,Doe maar even … (imperatief + maar even),,04-phrasebook.md#F12
+F12-12,pattern,extra,,F12,Zou ik … mogen …?,,04-phrasebook.md#F12
+F12-13,pattern,core,,F12,Mag ik …?,,04-phrasebook.md#F12
+F12-14,pattern,extra,,F12,Je zou … kunnen / moeten …,,04-phrasebook.md#F12
+F12-15,pattern,core,,F12,Ik zou graag … (willen) …,,04-phrasebook.md#F12
+F12-16,pattern,core,,F12,Ik wil graag weten …,,04-phrasebook.md#F12
+F12-17,pattern,core,,F12,"Ja, dat kan.",,04-phrasebook.md#F12
+F12-18,pattern,core,,F12,"Ja, dat mag.",,04-phrasebook.md#F12
+F12-19,pattern,core,,F12,"Oh, dat wist ik niet.",,04-phrasebook.md#F12
+F12-20,pattern,extra,,F12,"Ja, dat heb ik gedaan.",,04-phrasebook.md#F12
+G1.2-01,drill,core,,G1.2,Ik heb een mooie reis gemaakt.,,01-grammar-verbs.md#1.2
+G1.2-02,drill,core,,G1.2,We hebben zondag 45 kilometer gefietst.,,01-grammar-verbs.md#1.2
+G1.2-03,drill,core,,G1.2,Ze heeft vijf minuten op de bus gewacht.,,01-grammar-verbs.md#1.2
+G1.2-04,drill,core,,G1.2,Haar man heeft in Colombia gewoond.,,01-grammar-verbs.md#1.2
+G1.2-05,drill,core,,G1.2,Hebt u gisteren meneer Johnson gebeld?,,01-grammar-verbs.md#1.2
+G1.2-06,drill,core,,G1.2,Ik heb de bal naar Karim gegooid.,,01-grammar-verbs.md#1.2
+G1.2-07,drill,core,,G1.2,We zijn door Zuid-Amerika gereisd.,,01-grammar-verbs.md#1.2
+G1.2-08,drill,core,,G1.2,Heb je die lekkere kaas al geproefd?,,01-grammar-verbs.md#1.2
+G1.2-09,drill,core,,G1.2,Ik ben naar mijn vader in Miami gegaan.,,01-grammar-verbs.md#1.2
+G1.2-10,drill,core,,G1.2,We hebben van het feest genoten.,,01-grammar-verbs.md#1.2
+G1.2-11,drill,core,,G1.2,Hij heeft de klant goed geholpen.,,01-grammar-verbs.md#1.2
+G1.2-12,drill,core,,G1.2,We zijn vorige zomer in Miami geweest.,,01-grammar-verbs.md#1.2
+G1.2-13,drill,core,,G1.2,Ik ben om 13.00 uur naar het station gegaan.,,01-grammar-verbs.md#1.2
+G1.2-14,drill,core,,G1.2,De familie is voor de bruiloft naar Colombia gekomen.,,01-grammar-verbs.md#1.2
+G1.2-15,drill,core,,G1.2,"Het feest was gezellig, dus we zijn daar lang gebleven.",,01-grammar-verbs.md#1.2
+G1.2-16,drill,core,,G1.2,Peter is gisteren 23 jaar geworden.,,01-grammar-verbs.md#1.2
+G1.2-17,drill,core,,G1.2,De les is om 11.00 uur begonnen.,,01-grammar-verbs.md#1.2
+G1.2-18,drill,core,,G1.2,Elsa is met haar studie gestopt.,,01-grammar-verbs.md#1.2
+G1.2-19,drill,core,,G1.2,Op de A2 is vanmiddag een ongeluk gebeurd.,,01-grammar-verbs.md#1.2
+G1.2-20,drill,core,,G1.2,Er is de laatste jaren veel veranderd.,,01-grammar-verbs.md#1.2
+G1.2-21,drill,core,,G1.2,Carla en Johan zijn vorig jaar getrouwd.,,01-grammar-verbs.md#1.2
+G1.2-22,drill,core,,G1.2,Ik ben voor het examen geslaagd.,,01-grammar-verbs.md#1.2
+G1.2-23,drill,core,,G1.2,Veel studenten zijn voor het examen gezakt.,,01-grammar-verbs.md#1.2
+G1.2-24,drill,core,,G1.2,De gasprijs is afgelopen maand weer gestegen.,,01-grammar-verbs.md#1.2
+G1.2-25,drill,core,,G1.2,De benzineprijs is met 5 cent per liter gedaald.,,01-grammar-verbs.md#1.2
+G1.2-26,drill,core,,G1.2,Wat is er gebeurd?,,01-grammar-verbs.md#1.2
+G1.2-27,drill,core,,G1.2,De les is om 9.00 uur begonnen.,,01-grammar-verbs.md#1.2
+G1.2-28,drill,core,,G1.2,Linda heeft haar vriend tijdens haar studie ontmoet.,,01-grammar-verbs.md#1.2
+G1.2-29,drill,core,,G1.2,De studenten hebben het eerste thema herhaald.,,01-grammar-verbs.md#1.2
+G1.2-30,drill,core,,G1.2,De docent heeft een interessant verhaal verteld.,,01-grammar-verbs.md#1.2
+G1.2-31,drill,core,,G1.2,Op mijn wereldreis heb ik veel nieuwe dingen ervaren.,,01-grammar-verbs.md#1.2
+G1.3-01,drill,core,,G1.3,Ik werkte na mijn studie een paar jaar als verpleegkundige in een ziekenhuis.,,01-grammar-verbs.md#1.3
+G1.3-02,drill,core,,G1.3,"Vroeger dansten mijn ouders veel, nu dansen ze niet vaak meer.",,01-grammar-verbs.md#1.3
+G1.3-03,drill,core,,G1.3,We praatten in onze studententijd vaak over onze dromen.,,01-grammar-verbs.md#1.3
+G1.3-04,drill,core,,G1.3,"Vroeger woonde Antonio in Spanje, nu woont hij in Nederland.",,01-grammar-verbs.md#1.3
+G1.3-05,drill,core,,G1.3,De studenten antwoordden op de vragen van de docent.,,01-grammar-verbs.md#1.3
+G1.3-06,drill,core,,G1.3,De jongen gooide de bal in de tuin van de buren.,,01-grammar-verbs.md#1.3
+G1.3-07,drill,core,,G1.3,Daniëlle reisde niet graag alleen.,,01-grammar-verbs.md#1.3
+G1.3-08,drill,core,,G1.3,Ze geloofde altijd in haar droom.,,01-grammar-verbs.md#1.3
+G1.3-09,drill,core,,G1.3,In mijn eerste baan moest ik iedere dag om zeven uur beginnen met werken.,,01-grammar-verbs.md#1.3
+G1.3-10,drill,core,,G1.3,"Dat vond ik vervelend, want ik hield niet van vroeg opstaan.",,01-grammar-verbs.md#1.3
+G1.3-11,drill,core,,G1.3,"In mijn tweede baan begon mijn werkdag pas om tien uur, dat was veel prettiger voor mij.",,01-grammar-verbs.md#1.3
+G1.4-01,drill,core,,G1.4,"Nadat De Dijk het afscheid van de band had aangekondigd, wilden veel mensen kaartjes voor de laatste concerten kopen.",,01-grammar-verbs.md#1.4
+G1.4-04,drill,core,,G1.4,"Toen ik mijn middelbare schooldiploma had gehaald, ging ik naar de universiteit.",,01-grammar-verbs.md#1.4
+G1.4-05,drill,core,,G1.4,"Toen hij op de basisschool zat, woonde hij in Utrecht.",,01-grammar-verbs.md#1.4
+G1.5-01,drill,core,,G1.5,De zomertijd gaat in het laatste weekend van maart in.,,01-grammar-verbs.md#1.5
+G1.5-02,drill,core,,G1.5,Op zondagochtend slaap ik vaak tot 10 uur uit.,,01-grammar-verbs.md#1.5
+G1.5-03,drill,core,,G1.5,"Als de wekker gaat, sta ik direct op.",,01-grammar-verbs.md#1.5
+G1.5-04,drill,core,,G1.5,Wat gaan we doen in Nederland?,,01-grammar-verbs.md#1.5
+G1.5-05,drill,core,,G1.5,Schaffen we de zomertijd af?,,01-grammar-verbs.md#1.5
+G1.5-06,drill,core,,G1.5,Veel landen doen niet aan het systeem van zomer- en wintertijd mee.,,01-grammar-verbs.md#1.5
+G1.5-07,drill,core,,G1.5,De zomertijd gaat de laatste zondag van maart in.,,01-grammar-verbs.md#1.5
+G1.5-08,drill,core,,G1.5,In het weekend slapen we tot elf uur uit.,,01-grammar-verbs.md#1.5
+G1.5-09,drill,core,,G1.5,Doordeweeks staat Amer om zeven uur op.,,01-grammar-verbs.md#1.5
+G1.5-10,drill,core,,G1.5,Ik heb gehoord dat de zomertijd de laatste zondag van maart ingaat.,,01-grammar-verbs.md#1.5
+G1.5-11,drill,core,,G1.5,Jullie hebben gezegd dat jullie in het weekend tot elf uur uitslapen.,,01-grammar-verbs.md#1.5
+G1.5-12,drill,core,,G1.5,Doordeweeks gaat Amer op tijd slapen omdat hij elke werkdag om zeven opstaat.,,01-grammar-verbs.md#1.5
+G1.5-13,drill,core,,G1.5,De zomertijd zal komend weekend ingaan.,,01-grammar-verbs.md#1.5
+G1.5-14,drill,core,,G1.5,We kunnen in het weekend tot elf uur uitslapen.,,01-grammar-verbs.md#1.5
+G1.5-15,drill,core,,G1.5,Doordeweeks moet Amer om zeven uur opstaan.,,01-grammar-verbs.md#1.5
+G1.5-16,drill,core,,G1.5,Slaap niet zo lang uit!,,01-grammar-verbs.md#1.5
+G1.5-17,drill,core,,G1.5,Sta om zeven uur op!,,01-grammar-verbs.md#1.5
+G1.5-18,drill,core,,G1.5,We hebben zin om tot elf uur uit te slapen.,,01-grammar-verbs.md#1.5
+G1.5-19,drill,core,,G1.5,Amer heeft beloofd om zeven uur op te staan.,,01-grammar-verbs.md#1.5
+G1.5-20,drill,core,,G1.5,De zomertijd ging afgelopen weekend in.,,01-grammar-verbs.md#1.5
+G1.5-21,drill,core,,G1.5,In het weekend sliepen we tot elf uur uit.,,01-grammar-verbs.md#1.5
+G1.5-22,drill,core,,G1.5,Amer stond elke dag om zeven uur op.,,01-grammar-verbs.md#1.5
+G1.5-23,drill,core,,G1.5,"Toen de zomertijd afgelopen weekend inging, heb ik de klok verzet.",,01-grammar-verbs.md#1.5
+G1.5-24,drill,core,,G1.5,"We hebben zondag niet geluncht, omdat we tot tien uur uitsliepen.",,01-grammar-verbs.md#1.5
+G1.5-25,drill,core,,G1.5,Ik hoorde dat Amer maandag om zeven uur opstond.,,01-grammar-verbs.md#1.5
+G1.5-26,drill,core,,G1.5,De zomertijd is afgelopen zondag ingegaan.,,01-grammar-verbs.md#1.5
+G1.5-27,drill,core,,G1.5,In het weekend hebben we tot elf uur uitgeslapen.,,01-grammar-verbs.md#1.5
+G1.5-28,drill,core,,G1.5,Amer is vandaag om zeven uur opgestaan.,,01-grammar-verbs.md#1.5
+G1.5-29,drill,core,,G1.5,Hij zegt dat de zomertijd zondag is ingegaan.,,01-grammar-verbs.md#1.5
+G1.5-30,drill,core,,G1.5,Hij zegt dat de zomertijd zondag ingegaan is.,,01-grammar-verbs.md#1.5
+G1.5-31,drill,core,,G1.5,De docent onderbreekt de discussie. / Ik hoop dat de docent de discussie niet onderbreekt.,,01-grammar-verbs.md#1.5
+G1.5-32,drill,core,,G1.5,Ons team onderzocht de werking van een nieuw corona-vaccin. / Ik las op internet dat jullie team de werking van een nieuw corona-vaccin onderzocht.,,01-grammar-verbs.md#1.5
+G1.5-33,drill,core,,G1.5,Columbus heeft in 1492 Amerika ontdekt.,,01-grammar-verbs.md#1.5
+G1.5-34,drill,core,,G1.5,Ik heb op de basisschool geleerd dat Columbus in 1492 Amerika heeft ontdekt.,,01-grammar-verbs.md#1.5
+G1.5-35,drill,core,,G1.5,Buienradar heeft voor vandaag regen voorspeld.,,01-grammar-verbs.md#1.5
+G1.5-36,drill,core,,G1.5,Ik zie dat Buienradar voor vandaag regen heeft voorspeld.,,01-grammar-verbs.md#1.5
+G1.6-01,drill,core,,G1.6,Ik kan me voorstellen dat het Nederlandse weer mensen depressief maakt.,,01-grammar-verbs.md#1.6
+G1.6-02,drill,core,,G1.6,Jij verbaasde je over de uitkomst van de verkiezingen.,,01-grammar-verbs.md#1.6
+G1.6-03,drill,core,,G1.6,U realiseert zich niet hoeveel problemen er in de horeca waren door corona.,,01-grammar-verbs.md#1.6
+G1.6-04,drill,core,,G1.6,Mijn buurman zet zich als vrijwilliger voor vluchtelingen in.,,01-grammar-verbs.md#1.6
+G1.6-05,drill,core,,G1.6,Wij interesseren ons niet voor lokale politiek.,,01-grammar-verbs.md#1.6
+G1.6-06,drill,core,,G1.6,Jullie focussen je meer op de landelijke politiek.,,01-grammar-verbs.md#1.6
+G1.6-07,drill,core,,G1.6,Ze oriënteren zich op een politieke carrière in Den Haag.,,01-grammar-verbs.md#1.6
+G1.6-08,drill,core,,G1.6,Over de uitkomst van de verkiezingen verbaasde ik me.,,01-grammar-verbs.md#1.6
+G1.6-09,drill,core,,G1.6,Kan jij je iets bij extreme droogte in Nederland voorstellen?,,01-grammar-verbs.md#1.6
+G1.6-10,drill,core,,G1.6,Sinds vorig jaar zet mijn buurman zich voor vluchtelingen in.,,01-grammar-verbs.md#1.6
+G1.6-11,drill,core,,G1.6,Waarom focussen jullie je meer op de landelijke politiek?,,01-grammar-verbs.md#1.6
+G1.6-12,drill,core,,G1.6,Kan je uitleggen waarom je je over de uitkomst van de verkiezingen verbaasde?,,01-grammar-verbs.md#1.6
+G1.6-13,drill,core,,G1.6,Mijn buurman zegt dat hij zich sinds vorig jaar als vrijwilliger voor vluchtelingen inzet.,,01-grammar-verbs.md#1.6
+G1.6-14,drill,core,,G1.6,"Omdat we ons niet voor politiek interesseren, hebben we niet gestemd.",,01-grammar-verbs.md#1.6
+G1.6-15,drill,core,,G1.6,Ik heb gehoord dat jullie je meer op de landelijke politiek focussen.,,01-grammar-verbs.md#1.6
+G1.6-16,drill,core,,G1.6,Waar schaamde je je vroeger voor?,,01-grammar-verbs.md#1.6
+G1.6-17,drill,core,,G1.6,Ik schaamde me vroeger voor mijn slechte cijfers op school.,,01-grammar-verbs.md#1.6
+G1.7-01,drill,core,,G1.7,Kun je me helpen?,,01-grammar-verbs.md#1.7
+G1.7-02,drill,core,,G1.7,Kunnen jullie ons naar het station brengen?,,01-grammar-verbs.md#1.7
+G1.7-03,drill,core,,G1.7,Wilt u me met de auto ophalen?,,01-grammar-verbs.md#1.7
+G1.7-04,drill,core,,G1.7,Je moet me helpen.,,01-grammar-verbs.md#1.7
+G1.7-05,drill,core,,G1.7,Jullie moeten ons naar het station brengen.,,01-grammar-verbs.md#1.7
+G1.7-06,drill,core,,G1.7,U moet me met de auto ophalen.,,01-grammar-verbs.md#1.7
+G1.7-07,drill,core,,G1.7,Breng ons naar het station!,,01-grammar-verbs.md#1.7
+G1.7-08,drill,core,,G1.7,Haal me met de auto op!,,01-grammar-verbs.md#1.7
+G1.7-09,drill,core,,G1.7,Kom maar (even) binnen.,,01-grammar-verbs.md#1.7
+G1.7-10,drill,core,,G1.7,Wacht op ons!,,01-grammar-verbs.md#1.7
+G1.7-11,drill,core,,G1.7,Wacht maar (even) op ons.,,01-grammar-verbs.md#1.7
+G1.7-12,drill,core,,G1.7,Willen / Kunnen jullie voor de schrijftest een woordenboek meenemen?,,01-grammar-verbs.md#1.7
+G1.7-13,drill,core,,G1.7,Jullie moeten voor de schrijftest een woordenboek meenemen.,,01-grammar-verbs.md#1.7
+G1.7-14,drill,core,,G1.7,Neem voor de schrijftest een woordenboek mee!,,01-grammar-verbs.md#1.7
+G1.8-01,drill,core,,G1.8,"Ja, dat zullen we doen.",,01-grammar-verbs.md#1.8
+G1.8-02,drill,core,,G1.8,U kunt met de wijkbeheerder contact opnemen.,,01-grammar-verbs.md#1.8
+G1.8-03,drill,core,,G1.8,Zij kan u helpen.,,01-grammar-verbs.md#1.8
+G1.8-04,drill,core,,G1.8,Mag ik u iets vragen?,,01-grammar-verbs.md#1.8
+G1.8-05,drill,core,,G1.8,Jullie mogen hier niet parkeren.,,01-grammar-verbs.md#1.8
+G1.8-06,drill,core,,G1.8,Wil jij voor me boodschappen doen?,,01-grammar-verbs.md#1.8
+G1.8-07,drill,core,,G1.8,Ik wil morgen naar de kapper gaan.,,01-grammar-verbs.md#1.8
+G1.8-08,drill,core,,G1.8,U moet het vuilnis op woensdagochtend voor 8 uur buiten zetten.,,01-grammar-verbs.md#1.8
+G1.8-09,drill,core,,G1.8,We moeten de kinderen naar school brengen.,,01-grammar-verbs.md#1.8
+G1.8-10,drill,core,,G1.8,Ik wil een huis kopen.,,01-grammar-verbs.md#1.8
+G1.8-11,drill,core,,G1.8,Ik wilde graag een huis kopen.,,01-grammar-verbs.md#1.8
+G1.8-12,drill,core,,G1.8,Ik heb altijd al een huis willen kopen.,,01-grammar-verbs.md#1.8
+G1.8-13,drill,core,,G1.8,Hij kan de huur niet op tijd betalen.,,01-grammar-verbs.md#1.8
+G1.8-14,drill,core,,G1.8,Hij kon de huur niet op tijd betalen.,,01-grammar-verbs.md#1.8
+G1.8-15,drill,core,,G1.8,Hij heeft de huur niet op tijd kunnen betalen.,,01-grammar-verbs.md#1.8
+G1.8-16,drill,core,,G1.8,We mogen het afval niet 's avonds buiten zetten.,,01-grammar-verbs.md#1.8
+G1.8-17,drill,core,,G1.8,We mochten het afval niet 's avonds buiten zetten.,,01-grammar-verbs.md#1.8
+G1.8-18,drill,core,,G1.8,We hebben het afval niet 's avonds buiten mogen zetten.,,01-grammar-verbs.md#1.8
+G1.8-19,drill,core,,G1.8,Zijn vader moet over een maand verhuizen.,,01-grammar-verbs.md#1.8
+G1.8-20,drill,core,,G1.8,Zijn vader moest vorige maand verhuizen.,,01-grammar-verbs.md#1.8
+G1.8-21,drill,core,,G1.8,Zijn vader heeft vorige maand moeten verhuizen.,,01-grammar-verbs.md#1.8
+G1.8-22,drill,core,,G1.8,Ik wil dit jaar een cursus Koreaans volgen.,,01-grammar-verbs.md#1.8
+G1.8-23,drill,core,,G1.8,Ik wilde vorig jaar een cursus Koreaans volgen.,,01-grammar-verbs.md#1.8
+G1.8-24,drill,core,,G1.8,Ik heb al vaak een cursus Koreaans willen volgen (maar ik had nog geen tijd).,,01-grammar-verbs.md#1.8
+G1.8-25,drill,core,,G1.8,Waarom ging je gisteren niet mee naar dat concert?,,01-grammar-verbs.md#1.8
+G1.8-26,drill,core,,G1.8,"Sorry, maar ik moest …",,01-grammar-verbs.md#1.8
+G1.8-27,drill,core,,G1.8,Op het station kan je … Dat is handig voor mensen die geen tijd hebben om thuis te ontbijten.,,01-grammar-verbs.md#1.8
+G1.8-28,drill,core,,G1.8,"Ja, wat een goed idee!",,01-grammar-verbs.md#1.8
+G1.8-29,drill,core,,G1.8,Ik ga graag met je mee.,,01-grammar-verbs.md#1.8
+G1.8-30,drill,core,,G1.8,Deze zomer willen we … Dat hebben we nog nooit gedaan!,,01-grammar-verbs.md#1.8
+G1.8-31,drill,core,,G1.8,"Toen ik klein was, moest ik altijd … Dat vond ik niet leuk.",,01-grammar-verbs.md#1.8
+G1.8-32,drill,core,,G1.8,Of liever een andere dag?,,01-grammar-verbs.md#1.8
+G1.8-33,drill,core,,G1.8,Ik heb namelijk nog een andere afspraak die ochtend.,,01-grammar-verbs.md#1.8
+G1.8-34,drill,core,,G1.8,Van mijn manager mag ik … Dat vind ik erg leuk!,,01-grammar-verbs.md#1.8
+G1.8-35,drill,core,,G1.8,De buurtbewoners wilden in hun wijk … maar ze kregen geen toestemming van de gemeente.,,01-grammar-verbs.md#1.8
+G1.8-36,drill,core,,G1.8,Daarom gaan ze nu protesteren.,,01-grammar-verbs.md#1.8
+G1.8-37,drill,core,,G1.8,De jonge kinderen van mijn buren mogen …?,,01-grammar-verbs.md#1.8
+G1.8-38,drill,core,,G1.8,"Dat vind ik gek, volgens mij zijn ze daar nog te jong voor.",,01-grammar-verbs.md#1.8
+G1.8-39,drill,core,,G1.8,"Vanaf mijn jeugd heb ik altijd al … willen …, maar nu ben ik 40 jaar en het is nog niet gelukt.",,01-grammar-verbs.md#1.8
+G1.8-40,drill,core,,G1.8,Maarten had veel moeite met zijn studie.,,01-grammar-verbs.md#1.8
+G1.8-41,drill,core,,G1.8,"Hij heeft de hele studietijd … moeten …, maar hij hield vol en zo heeft hij toch zijn diploma gehaald.",,01-grammar-verbs.md#1.8
+G1.9-01,drill,core,,G1.9,De meeste mensen hoeven op zondag niet te werken.,,01-grammar-verbs.md#1.9
+G1.9-02,drill,core,,G1.9,Hij durft niet met zijn baas te praten.,,01-grammar-verbs.md#1.9
+G1.9-03,drill,core,,G1.9,Carla vraagt een collega haar met dit project te helpen.,,01-grammar-verbs.md#1.9
+G1.9-04,drill,core,,G1.9,Ik probeer Chinees te spreken.,,01-grammar-verbs.md#1.9
+G1.9-05,drill,core,,G1.9,Wij beloven onze manager harder te werken.,,01-grammar-verbs.md#1.9
+G1.9-06,drill,core,,G1.9,De cursisten beginnen de tekst te lezen.,,01-grammar-verbs.md#1.9
+G1.9-07,drill,core,,G1.9,Ik besluit vaker thuis te werken.,,01-grammar-verbs.md#1.9
+G1.9-08,drill,core,,G1.9,Ze hopen snel een leuke baan te vinden.,,01-grammar-verbs.md#1.9
+G1.9-09,drill,core,,G1.9,Hij verwacht dit jaar een betere baan te vinden.,,01-grammar-verbs.md#1.9
+G1.9-10,drill,core,,G1.9,Vergeet niet deze klant te bellen!,,01-grammar-verbs.md#1.9
+G1.9-11,drill,core,,G1.9,John zit aan zijn bureau een rapport te schrijven.,,01-grammar-verbs.md#1.9
+G1.9-12,drill,core,,G1.9,Wij staan op straat met elkaar te praten.,,01-grammar-verbs.md#1.9
+G1.9-13,drill,core,,G1.9,Ik lig op de bank een boek te lezen.,,01-grammar-verbs.md#1.9
+G1.9-14,drill,core,,G1.9,Ik loop de hele dag rommel van mijn kinderen op te ruimen.,,01-grammar-verbs.md#1.9
+G1.9-15,drill,core,,G1.9,Jullie mogen tijdens het examen geen mobiele telefoon gebruiken.,,01-grammar-verbs.md#1.9
+G1.9-16,drill,core,,G1.9,Ik moet vandaag tot laat in de avond op kantoor werken.,,01-grammar-verbs.md#1.9
+G1.9-17,drill,core,,G1.9,Wij kunnen helaas niet naar de vergadering komen.,,01-grammar-verbs.md#1.9
+G1.9-18,drill,core,,G1.9,Ze willen liever online overleggen.,,01-grammar-verbs.md#1.9
+G1.9-19,drill,core,,G1.9,Ik zal mijn hand opsteken als ik een vraag heb.,,01-grammar-verbs.md#1.9
+G1.9-20,drill,core,,G1.9,Ik laat mijn printer repareren.,,01-grammar-verbs.md#1.9
+G1.9-21,drill,core,,G1.9,Gaan jullie vanmiddag samen lunchen?,,01-grammar-verbs.md#1.9
+G1.9-22,drill,core,,G1.9,We blijven ook in de toekomst online werken.,,01-grammar-verbs.md#1.9
+G1.9-23,drill,core,,G1.9,Kom je me met dit project helpen?,,01-grammar-verbs.md#1.9
+G1.10-01,drill,core,,G1.10,Wat is de kunstenaar aan het doen?,,01-grammar-verbs.md#1.10
+G1.10-02,drill,core,,G1.10,Hij is een schilderij aan het maken.,,01-grammar-verbs.md#1.10
+G1.10-03,drill,core,,G1.10,Ik ben aan het schilderen.,,01-grammar-verbs.md#1.10
+G1.10-04,drill,core,,G1.10,Hij is aan het zingen.,,01-grammar-verbs.md#1.10
+G1.10-05,drill,core,,G1.10,Wij zijn muziek aan het maken.,,01-grammar-verbs.md#1.10
+G1.10-06,drill,core,,G1.10,Jullie zijn naar een film aan het kijken.,,01-grammar-verbs.md#1.10
+G1.10-07,drill,core,,G1.10,De beeldhouwer was een sculptuur aan het maken.,,01-grammar-verbs.md#1.10
+G1.10-08,drill,core,,G1.10,Zij was piano aan het spelen.,,01-grammar-verbs.md#1.10
+G1.10-09,drill,core,,G1.10,"Jullie waren televisie aan het kijken, toen hij belde.",,01-grammar-verbs.md#1.10
+G1.10-10,drill,core,,G1.10,Ik zit mijn huiswerk te maken.,,01-grammar-verbs.md#1.10
+G1.10-11,drill,core,,G1.10,Hij ligt op de bank te slapen.,,01-grammar-verbs.md#1.10
+G1.10-12,drill,core,,G1.10,Ze staat met de buurvrouw te praten.,,01-grammar-verbs.md#1.10
+G1.10-13,drill,core,,G1.10,De kinderen lopen op hun mobieltjes te kijken.,,01-grammar-verbs.md#1.10
+G1.10-14,drill,core,,G1.10,Ze zit de krant te lezen.,,01-grammar-verbs.md#1.10
+G1.10-15,drill,core,,G1.10,Ze is de krant aan het lezen.,,01-grammar-verbs.md#1.10
+G1.10-16,drill,core,,G1.10,Mijn collega's staan buiten te roken.,,01-grammar-verbs.md#1.10
+G1.10-17,drill,core,,G1.10,Mijn collega's zijn buiten aan het roken.,,01-grammar-verbs.md#1.10
+G1.10-18,drill,core,,G1.10,Ik lig op de bank televisie te kijken.,,01-grammar-verbs.md#1.10
+G1.10-19,drill,core,,G1.10,Ik ben op de bank televisie aan het kijken.,,01-grammar-verbs.md#1.10
+G1.10-20,drill,core,,G1.10,Hij stond op de bus te wachten.,,01-grammar-verbs.md#1.10
+G1.10-21,drill,core,,G1.10,Hij was op de bus aan het wachten.,,01-grammar-verbs.md#1.10
+G1.10-22,drill,core,,G1.10,Het meisje liep de hele tijd te huilen.,,01-grammar-verbs.md#1.10
+G1.10-23,drill,core,,G1.10,Het meisje was de hele tijd aan het huilen.,,01-grammar-verbs.md#1.10
+G1.10-24,drill,core,,G1.10,Ze zaten gezellig met elkaar te praten.,,01-grammar-verbs.md#1.10
+G1.10-25,drill,core,,G1.10,Ze waren gezellig met elkaar aan het praten.,,01-grammar-verbs.md#1.10
+G1.10-26,drill,core,,G1.10,We kijken naar een spannende film.,,01-grammar-verbs.md#1.10
+G1.10-27,drill,core,,G1.10,Karin belt met haar vriendin Caroline.,,01-grammar-verbs.md#1.10
+G1.10-28,drill,core,,G1.10,Tim schreef een e-mail aan de gemeente.,,01-grammar-verbs.md#1.10
+G1.10-29,drill,core,,G1.10,De journalist praat met de minister-president.,,01-grammar-verbs.md#1.10
+G1.10-30,drill,core,,G1.10,De docent legt de nieuwe grammatica uit.,,01-grammar-verbs.md#1.10
+G1.10-31,drill,core,,G1.10,We dronken een kopje koffie in de kantine.,,01-grammar-verbs.md#1.10
+G1.10-32,drill,core,,G1.10,Mijn moeder bakt een heerlijke appeltaart.,,01-grammar-verbs.md#1.10
+G1.10-33,drill,core,,G1.10,We wachten op de trein naar Amsterdam.,,01-grammar-verbs.md#1.10
+G1.10-34,drill,core,,G1.10,De docenten praatten met hun studenten.,,01-grammar-verbs.md#1.10
+G1.10-35,drill,core,,G1.10,We wachtten op de trein naar Amsterdam.,,01-grammar-verbs.md#1.10
+G1.10-36,drill,core,,G1.10,De mensen wandelen in het stadspark.,,01-grammar-verbs.md#1.10
+G1.10-37,drill,core,,G1.10,Jeanet las een boek op de bank.,,01-grammar-verbs.md#1.10
+G1.10-38,drill,core,,G1.10,Pedro keek televisie op bed.,,01-grammar-verbs.md#1.10
+G1.10-39,drill,core,,G1.10,De kinderen eten een lekker ijsje.,,01-grammar-verbs.md#1.10
+G1.10-40,drill,core,,G1.10,De fans luisterden naar het concert van hun favoriete band.,,01-grammar-verbs.md#1.10
+G1.11-01,drill,core,,G1.11,Carolina gaat naar coolblue.nl om een nieuwe printer te bestellen.,,01-grammar-verbs.md#1.11
+G1.11-02,drill,core,,G1.11,Ik bel de bioscoop om kaartjes voor vanavond te reserveren.,,01-grammar-verbs.md#1.11
+G1.11-03,drill,core,,G1.11,Wim vindt het leuk om naar series op Netflix te kijken.,,01-grammar-verbs.md#1.11
+G1.11-04,drill,core,,G1.11,We vinden het vervelend om de hele dag achter de computer te zitten.,,01-grammar-verbs.md#1.11
+G1.11-05,drill,core,,G1.11,Pjotr is nog te jong om een eigen telefoon te hebben.,,01-grammar-verbs.md#1.11
+G1.11-06,drill,core,,G1.11,Nour heeft zin om met Rahim te facetimen.,,01-grammar-verbs.md#1.11
+G1.11-07,drill,core,,G1.11,Maria heeft geen tijd om elke dag de krant te lezen.,,01-grammar-verbs.md#1.11
+G1.11-08,drill,core,,G1.11,Ik bel je vanavond om iets af te spreken.,,01-grammar-verbs.md#1.11
+G1.11-09,drill,core,,G1.11,Het is te laat om Ellen op te bellen.,,01-grammar-verbs.md#1.11
+G1.12-01,drill,core,,G1.12,Zou ik u iets mogen vragen?,,01-grammar-verbs.md#1.12
+G1.12-02,drill,core,,G1.12,Willen jullie deze flyer lezen?,,01-grammar-verbs.md#1.12
+G1.12-03,drill,core,,G1.12,Zouden jullie deze flyer willen lezen?,,01-grammar-verbs.md#1.12
+G1.12-04,drill,core,,G1.12,Kun je me iets over het partijprogramma van Lokaal Belang vertellen?,,01-grammar-verbs.md#1.12
+G1.12-05,drill,core,,G1.12,Zou je me iets over het partijprogramma van Lokaal Belang kunnen vertellen?,,01-grammar-verbs.md#1.12
+G1.12-08,drill,core,,G1.12,"Je wilt de trein uitstappen, maar iemand wil op dat moment instappen.",,01-grammar-verbs.md#1.12
+G1.12-09,drill,core,,G1.12,"Sorry, maar zou ik eerst even mogen uitstappen?",,01-grammar-verbs.md#1.12
+G1.12-10,drill,core,,G1.12,"Als ik de minister van Wonen was, zou ik meer woningen bouwen.",,01-grammar-verbs.md#1.12
+G1.12-11,drill,core,,G1.12,"Als ik voor de gemeenteraadsverkiezingen mocht stemmen, zou ik op een lokale partij stemmen.",,01-grammar-verbs.md#1.12
+G1.12-12,drill,core,,G1.12,"Als ik de loterij won, zou ik een wereldreis gaan maken.",,01-grammar-verbs.md#1.12
+G1.12-13,drill,core,,G1.12,We zouden graag meer musea in onze stad (willen) hebben.,,01-grammar-verbs.md#1.12
+G1.12-14,drill,core,,G1.12,Hij zou graag gemeenteraadslid (willen) worden.,,01-grammar-verbs.md#1.12
+G1.12-15,drill,core,,G1.12,Jullie zouden op internet de stemwijzer kunnen invullen.,,01-grammar-verbs.md#1.12
+G1.12-16,drill,core,,G1.12,Hij zou zich meer in politiek moeten verdiepen.,,01-grammar-verbs.md#1.12
+G1.12-17,drill,core,,G1.12,"Als ik jou / u was, zou ik …",,01-grammar-verbs.md#1.12
+G1.12-18,drill,core,,G1.12,"Als ik jou was, zou ik morgen gaan stemmen.",,01-grammar-verbs.md#1.12
+G1.12-19,drill,core,,G1.12,"Als ik u was, zou ik uw stemrecht gebruiken.",,01-grammar-verbs.md#1.12
+G1.12-20,drill,core,,G1.12,Ik heb al een paar dagen hoofdpijn.,,01-grammar-verbs.md#1.12
+G1.12-21,drill,core,,G1.12,Het gaat niet over.,,01-grammar-verbs.md#1.12
+G1.12-22,drill,core,,G1.12,"Je zou naar de dokter kunnen gaan. of Als ik jou was, zou ik naar de dokter gaan.",,01-grammar-verbs.md#1.12
+G1.12-23,drill,core,,G1.12,Ze zouden graag naar de musical Cats in Londen willen gaan.,,01-grammar-verbs.md#1.12
+G1.12-24,drill,core,,G1.12,Zou u dit boek aan Peter willen geven?,,01-grammar-verbs.md#1.12
+G1.12-25,drill,core,,G1.12,Ze zou niet zoveel moeten roken.,,01-grammar-verbs.md#1.12
+G1.12-26,drill,core,,G1.12,"Als ik jou was, zou ik vanavond niet naar dat feestje gaan.",,01-grammar-verbs.md#1.12
+G1.12-27,drill,core,,G1.12,Je hebt morgen een toets!,,01-grammar-verbs.md#1.12
+G1.12-28,drill,core,,G1.12,Hij zou graag naar een voetbalwedstrijd van Ajax willen gaan.,,01-grammar-verbs.md#1.12
+G1.12-29,drill,core,,G1.12,Zouden jullie wat zachter willen praten?,,01-grammar-verbs.md#1.12
+G1.12-30,drill,core,,G1.12,"Als we genoeg geld hadden, zouden we een groot huis in een mooi dorp kopen.",,01-grammar-verbs.md#1.12
+G1.12-31,drill,core,,G1.12,Hij zou niet zo hard moeten werken.,,01-grammar-verbs.md#1.12
+G1.12-32,drill,core,,G1.12,Zou ik even mogen bellen?,,01-grammar-verbs.md#1.12
+G1.12-33,drill,core,,G1.12,"Als ik in Den Haag woonde, zou ik elk weekend naar het strand gaan.",,01-grammar-verbs.md#1.12
+G1.13-01,drill,core,,G1.13,De folie wordt achter de radiator geplaatst.,,01-grammar-verbs.md#1.13
+G1.13-02,drill,core,,G1.13,Dit dak wordt volgende week geïsoleerd.,,01-grammar-verbs.md#1.13
+G1.13-03,drill,core,,G1.13,Ons huis wordt door stadsverwarming verwarmd.,,01-grammar-verbs.md#1.13
+G1.13-04,drill,core,,G1.13,Alle maaltijden worden in de magnetron opgewarmd.,,01-grammar-verbs.md#1.13
+G1.13-05,drill,core,,G1.13,Morgen wordt Pieter aan zijn knie geopereerd.,,01-grammar-verbs.md#1.13
+G1.13-06,drill,core,,G1.13,Er wordt een windmolen geplaatst.,,01-grammar-verbs.md#1.13
+G1.13-07,drill,core,,G1.13,Morgen worden er zonnepanelen op ons dak geplaatst.,,01-grammar-verbs.md#1.13
+G1.13-08,drill,core,,G1.13,Er worden minder benzineauto's verkocht.,,01-grammar-verbs.md#1.13
+G1.13-09,drill,core,,G1.13,Er worden meer hybride en elektrische auto's verkocht.,,01-grammar-verbs.md#1.13
+G1.13-10,drill,core,,G1.13,In de politiek wordt er over de gevaren van kernenergie gediscussieerd.,,01-grammar-verbs.md#1.13
+G1.13-11,drill,core,,G1.13,Er wordt in isolatiematerialen geïnvesteerd.,,01-grammar-verbs.md#1.13
+G1.13-12,drill,core,,G1.13,Er wordt veel over duurzame energie gepraat.,,01-grammar-verbs.md#1.13
+G2.1-01,drill,core,,G2.1,Johan ontmoette zijn vrouw tien jaar geleden.,,02-grammar-sentences.md#2.1
+G2.1-02,drill,core,,G2.1,Ze hebben een huis in Andalusië gekocht.,,02-grammar-sentences.md#2.1
+G2.1-03,drill,core,,G2.1,Corona leek aan het begin van 2020 nog heel ver weg.,,02-grammar-sentences.md#2.1
+G2.1-04,drill,core,,G2.1,Zakelijk was het een drama.,,02-grammar-sentences.md#2.1
+G2.1-05,drill,core,,G2.1,Van de ene op de andere dag hadden we geen gasten meer.,,02-grammar-sentences.md#2.1
+G2.1-06,drill,core,,G2.1,In Utrecht is een nieuw studiejaar begonnen.,,02-grammar-sentences.md#2.1
+G2.1-07,drill,core,,G2.1,Hoe heb je je droom waargemaakt?,,02-grammar-sentences.md#2.1
+G2.1-08,drill,core,,G2.1,Wanneer zijn jullie vertrokken?,,02-grammar-sentences.md#2.1
+G2.1-09,drill,core,,G2.1,Hoelang woont Daniëlle al in Miami?,,02-grammar-sentences.md#2.1
+G2.1-10,drill,core,,G2.1,Heeft u een droom voor de toekomst?,,02-grammar-sentences.md#2.1
+G2.1-11,drill,core,,G2.1,Heb je bij de NS gewerkt?,,02-grammar-sentences.md#2.1
+G2.1-12,drill,core,,G2.1,Drinken jullie een glaasje wijn bij het eten?,,02-grammar-sentences.md#2.1
+G2.1-13,drill,core,,G2.1,Ik ga morgen (T) met de trein (M) naar Amsterdam (P).,,02-grammar-sentences.md#2.1
+G2.1-15,drill,core,,G2.1,Morgen ga ik met de trein naar Amsterdam.,,02-grammar-sentences.md#2.1
+G2.1-16,drill,core,,G2.1,Met de trein ga ik morgen naar Amsterdam.,,02-grammar-sentences.md#2.1
+G2.1-17,drill,core,,G2.1,Naar Amsterdam ga ik morgen met de trein.,,02-grammar-sentences.md#2.1
+G2.1-18,drill,core,,G2.1,Gisteren was de verjaardag van mijn zus.,,02-grammar-sentences.md#2.1
+G2.1-19,drill,core,,G2.1,Dat was heel gezellig.,,02-grammar-sentences.md#2.1
+G2.1-20,drill,core,,G2.1,In ons bedrijfsrestaurant … Dan hoef ik zelf geen brood mee te nemen.,,02-grammar-sentences.md#2.1
+G2.1-21,drill,core,,G2.1,Op de markt … Die zijn gezonder en goedkoper dan in de supermarkt.,,02-grammar-sentences.md#2.1
+G2.1-22,drill,core,,G2.1,Eind van de middag na mijn werk … Dan hoef ik 's avonds niks meer te doen.,,02-grammar-sentences.md#2.1
+G2.1-23,drill,core,,G2.1,In Nederland … Dat is heel anders in mijn land.,,02-grammar-sentences.md#2.1
+G2.1-24,drill,core,,G2.1,Met mijn broer … Soms vragen we onze zus om mee te gaan maar zij durft dat niet.,,02-grammar-sentences.md#2.1
+G2.1-25,drill,core,,G2.1,Tijdens het spitsuur … Daarom moeten veel mensen staan in de bus of de trein.,,02-grammar-sentences.md#2.1
+G2.1-26,drill,core,,G2.1,"Answers to build a question for: Ik spreek Engels, Chinees en Nederlands. / Meestal neem ik de auto maar soms ga ik op de fiets. / Omdat ik dan moet werken.",,02-grammar-sentences.md#2.1
+G2.2-01,drill,core,,G2.2,Ik woon graag in mijn buurt want het is hier rustig.,,02-grammar-sentences.md#2.2
+G2.2-02,drill,core,,G2.2,Vandaag ben ik vrij maar morgen moet ik werken.,,02-grammar-sentences.md#2.2
+G2.2-03,drill,core,,G2.2,Ik woon in de Bloemenbuurt en we hebben leuke buren.,,02-grammar-sentences.md#2.2
+G2.2-04,drill,core,,G2.2,Je kan met de auto komen of je kan de bus nemen.,,02-grammar-sentences.md#2.2
+G2.2-05,drill,core,,G2.2,"Ze woont in een flat, dus ze heeft veel buren.",,02-grammar-sentences.md#2.2
+G2.2-06,drill,core,,G2.2,"Ze woont in een flat, dus heeft ze veel buren.",,02-grammar-sentences.md#2.2
+G2.2-07,drill,core,,G2.2,Ik ben blij omdat ik in een leuke stad woon.,,02-grammar-sentences.md#2.2
+G2.2-08,drill,core,,G2.2,"Omdat Khaled van rust houdt, woont hij liever in een dorp.",,02-grammar-sentences.md#2.2
+G2.2-09,drill,core,,G2.2,Mensen bellen het Juridisch Loket als ze een probleem met hun buren hebben.,,02-grammar-sentences.md#2.2
+G2.2-10,drill,core,,G2.2,"Als Sara gaat studeren, wil ze in Amsterdam gaan wonen.",,02-grammar-sentences.md#2.2
+G2.2-11,drill,core,,G2.2,Sandro luistert naar muziek terwijl hij in de trein zit.,,02-grammar-sentences.md#2.2
+G2.2-12,drill,core,,G2.2,"Terwijl we een film kijken, eten we popcorn.",,02-grammar-sentences.md#2.2
+G2.2-13,drill,core,,G2.2,We zijn blij met ons huis hoewel het niet zo groot is.,,02-grammar-sentences.md#2.2
+G2.2-14,drill,core,,G2.2,"Hoewel Tatiana pas kort in Arnhem woont, heeft ze al een paar nieuwe vrienden.",,02-grammar-sentences.md#2.2
+G2.2-15,drill,core,,G2.2,Ik bel je zodra ik op Utrecht CS ben.,,02-grammar-sentences.md#2.2
+G2.2-16,drill,core,,G2.2,"Zodra Esma achttien is, koopt ze een auto.",,02-grammar-sentences.md#2.2
+G2.2-17,drill,core,,G2.2,Je moet een kattenluikje in je deur zetten voor(dat) je een kat neemt.,,02-grammar-sentences.md#2.2
+G2.2-18,drill,core,,G2.2,"Voor(dat) ik naar de les ga, lunch ik.",,02-grammar-sentences.md#2.2
+G2.2-19,drill,core,,G2.2,Hij vertrekt naar Australië nadat hij zijn visum heeft gekregen.,,02-grammar-sentences.md#2.2
+G2.2-20,drill,core,,G2.2,"Nadat de buurman trompet heeft gespeeld, kijkt hij naar het journaal.",,02-grammar-sentences.md#2.2
+G2.2-21,drill,core,,G2.2,We woonden in een dorp tot(dat) mijn vader een baan in Den Haag kreeg.,,02-grammar-sentences.md#2.2
+G2.2-22,drill,core,,G2.2,"Tot(dat) ik een eigen huis heb, blijf ik nog bij mijn ouders wonen.",,02-grammar-sentences.md#2.2
+G2.2-23,drill,core,,G2.2,Er lagen steeds meer coronapatiënten in de ziekenhuizen zodat er minder plaats voor andere patiënten was.,,02-grammar-sentences.md#2.2
+G2.2-24,drill,core,,G2.2,Ik speelde elke dag in de speeltuin toen ik nog een kind was.,,02-grammar-sentences.md#2.2
+G2.2-25,drill,core,,G2.2,"Toen de buurman trompet speelde, konden mijn kinderen niet slapen.",,02-grammar-sentences.md#2.2
+G2.2-26,drill,core,,G2.2,Wanneer bel je het Juridisch Loket?,,02-grammar-sentences.md#2.2
+G2.2-27,drill,core,,G2.2,Als ik juridisch advies nodig heb.,,02-grammar-sentences.md#2.2
+G2.2-28,drill,core,,G2.2,Wat doe je nadat je huiswerk hebt gemaakt?,,02-grammar-sentences.md#2.2
+G2.2-29,drill,core,,G2.2,Dan ga ik sporten.,,02-grammar-sentences.md#2.2
+G2.2-30,drill,core,,G2.2,Waar woonde je voordat je naar Nederland kwam?,,02-grammar-sentences.md#2.2
+G2.2-31,drill,core,,G2.2,Toen woonde ik in Turkije.,,02-grammar-sentences.md#2.2
+G2.2-32,drill,core,,G2.2,"Toen ik 20 jaar was, studeerde ik in Rotterdam.",,02-grammar-sentences.md#2.2
+G2.2-33,drill,core,,G2.2,Juan gaat volgende week naar Barcelona want …,,02-grammar-sentences.md#2.2
+G2.2-34,drill,core,,G2.2,"Nadat de secretaresse de e-mails had gelezen, …",,02-grammar-sentences.md#2.2
+G2.2-35,drill,core,,G2.2,"Zodra …, zal de assistente van de dokter u bellen.",,02-grammar-sentences.md#2.2
+G2.2-36,drill,core,,G2.2,We sparen 50 euro per maand zodat …,,02-grammar-sentences.md#2.2
+G2.2-37,drill,core,,G2.2,"Hoewel …, draagt Tim vandaag toch een korte broek.",,02-grammar-sentences.md#2.2
+G2.2-38,drill,core,,G2.2,"Morgen hebben jullie een belangrijk examen, dus …",,02-grammar-sentences.md#2.2
+G2.2-39,drill,core,,G2.2,We wilden gisteren naar een rockfestival gaan maar …,,02-grammar-sentences.md#2.2
+G2.2-40,drill,core,,G2.2,"Als …, doe ik het Staatsexamen NT2 programma 2.",,02-grammar-sentences.md#2.2
+G2.2-41,drill,core,,G2.2,"Voordat …, doe ik de verwarming en de lichten in de woonkamer uit.",,02-grammar-sentences.md#2.2
+G2.2-42,drill,core,,G2.2,"Terwijl ik …, lees ik de appjes op mijn telefoon.",,02-grammar-sentences.md#2.2
+G2.2-43,drill,core,,G2.2,Anna komt morgen iets later naar de les omdat …,,02-grammar-sentences.md#2.2
+G2.2-44,drill,core,,G2.2,"Toen …, ging de milieuactiegroep met veel mensen protesteren.",,02-grammar-sentences.md#2.2
+G2.2-45,drill,core,,G2.2,Veel mensen zijn nerveus als …,,02-grammar-sentences.md#2.2
+G2.2-46,drill,core,,G2.2,"Hoewel …, kochten ze een nieuwe auto.",,02-grammar-sentences.md#2.2
+G2.2-47,drill,core,,G2.2,"Nadat we deze oefening hebben gemaakt, …",,02-grammar-sentences.md#2.2
+G2.2-48,drill,core,,G2.2,Sandra en Juan geven een groot feest omdat …,,02-grammar-sentences.md#2.2
+G2.2-49,drill,core,,G2.2,"Zodra …, ga ik naar huis.",,02-grammar-sentences.md#2.2
+G2.2-50,drill,core,,G2.2,We willen vanavond naar de bioscoop gaan maar …,,02-grammar-sentences.md#2.2
+G2.2-51,drill,core,,G2.2,Peter en Mo bleven op het feest totdat …,,02-grammar-sentences.md#2.2
+G2.2-52,drill,core,,G2.2,"Voordat ik bij de buren een kopje koffie ga drinken, …",,02-grammar-sentences.md#2.2
+G2.2-53,drill,core,,G2.2,"Terwijl …, begon het hard te regenen.",,02-grammar-sentences.md#2.2
+G2.2-54,drill,core,,G2.2,"Ik wil in september psychologie gaan studeren, dus …",,02-grammar-sentences.md#2.2
+G2.3-01,drill,core,,G2.3,Mijn telefoon heeft een goede camera.,,02-grammar-sentences.md#2.3
+G2.3-02,drill,core,,G2.3,Ik vind dat mijn telefoon een goede camera heeft.,,02-grammar-sentences.md#2.3
+G2.3-03,drill,core,,G2.3,Alicia zegt dat zij op Instagram ongeveer tweehonderdvijftig mensen en bedrijven volgt.,,02-grammar-sentences.md#2.3
+G2.3-04,drill,core,,G2.3,"Mensen gebruiken hun telefoon gemiddeld 2,5 uur per dag.",,02-grammar-sentences.md#2.3
+G2.3-05,drill,core,,G2.3,"Ik heb in een artikel gelezen dat mensen hun telefoon gemiddeld 2,5 uur per dag gebruiken.",,02-grammar-sentences.md#2.3
+G2.3-06,drill,core,,G2.3,Hij zegt dat …,,02-grammar-sentences.md#2.3
+G2.3-07,drill,core,,G2.3,Ze denkt dat …,,02-grammar-sentences.md#2.3
+G2.3-08,drill,core,,G2.3,Ik weet zeker dat …,,02-grammar-sentences.md#2.3
+G2.3-09,drill,core,,G2.3,Hij vindt dat …,,02-grammar-sentences.md#2.3
+G2.3-10,drill,core,,G2.3,Ik hoop dat …,,02-grammar-sentences.md#2.3
+G2.3-11,drill,core,,G2.3,Ze geloven dat …,,02-grammar-sentences.md#2.3
+G2.3-12,drill,core,,G2.3,Ik heb gelezen dat …,,02-grammar-sentences.md#2.3
+G2.3-13,drill,core,,G2.3,We hebben gehoord dat …,,02-grammar-sentences.md#2.3
+G2.3-14,drill,core,,G2.3,Hoeveel uur per dag gebruiken jullie je telefoon?,,02-grammar-sentences.md#2.3
+G2.3-15,drill,core,,G2.3,Kunnen jullie me vertellen hoeveel uur per dag jullie je telefoon gebruiken?,,02-grammar-sentences.md#2.3
+G2.3-16,drill,core,,G2.3,Wanneer heb je die e-mail gestuurd?,,02-grammar-sentences.md#2.3
+G2.3-17,drill,core,,G2.3,Ik wil graag weten wanneer je die e-mail hebt gestuurd.,,02-grammar-sentences.md#2.3
+G2.3-18,drill,core,,G2.3,Zijn jullie actief op Facebook?,,02-grammar-sentences.md#2.3
+G2.3-19,drill,core,,G2.3,Mag ik vragen of jullie actief op Facebook zijn?,,02-grammar-sentences.md#2.3
+G2.3-20,drill,core,,G2.3,Heeft Henk een nieuwe mobiele telefoon gekocht?,,02-grammar-sentences.md#2.3
+G2.3-21,drill,core,,G2.3,Ik weet niet of Henk een nieuwe mobiele telefoon heeft gekocht.,,02-grammar-sentences.md#2.3
+G2.3-22,drill,core,,G2.3,Kunt u me vertellen …?,,02-grammar-sentences.md#2.3
+G2.3-23,drill,core,,G2.3,Mag ik vragen …?,,02-grammar-sentences.md#2.3
+G2.3-24,drill,core,,G2.3,Ik wil graag weten …,,02-grammar-sentences.md#2.3
+G2.3-25,drill,core,,G2.3,Ik vraag me af …,,02-grammar-sentences.md#2.3
+G2.3-26,drill,core,,G2.3,Kunnen jullie me zeggen …?,,02-grammar-sentences.md#2.3
+G2.3-27,drill,core,,G2.3,Ze weet niet …,,02-grammar-sentences.md#2.3
+G2.3-28,drill,core,,G2.3,Completion starters: Weet jij hoe het nu met Carlo gaat?,,02-grammar-sentences.md#2.3
+G2.3-29,drill,core,,G2.3,Ik heb hem al lang niet meer gezien.,,02-grammar-sentences.md#2.3
+G2.3-30,drill,core,,G2.3,We denken dat de minister … Hij ziet er de laatste tijd zo moe uit.,,02-grammar-sentences.md#2.3
+G2.3-31,drill,core,,G2.3,Ze hopen dat … Ze willen namelijk in mei een weekje naar Italië gaan.,,02-grammar-sentences.md#2.3
+G2.3-32,drill,core,,G2.3,Mijn opa heeft zelf geen smartphone.,,02-grammar-sentences.md#2.3
+G2.3-33,drill,core,,G2.3,Daarom vraagt hij mij vaak …,,02-grammar-sentences.md#2.3
+G2.3-34,drill,core,,G2.3,"Ik heb op internet gelezen dat …, maar volgens mij is dat helemaal niet waar!",,02-grammar-sentences.md#2.3
+G2.3-35,drill,core,,G2.3,Kunt u me zeggen …?,,02-grammar-sentences.md#2.3
+G2.3-36,drill,core,,G2.3,Ik moet vanmiddag om 14 uur in Rotterdam zijn.,,02-grammar-sentences.md#2.3
+G2.3-37,drill,core,,G2.3,De docent zegt dat … De studenten realiseren zich nu dat ze harder moeten werken.,,02-grammar-sentences.md#2.3
+G2.3-38,drill,core,,G2.3,Ik weet zeker dat … Dat heb ik in een wetenschappelijk artikel gelezen.,,02-grammar-sentences.md#2.3
+G2.3-39,drill,core,,G2.3,De buren hebben ons gevraagd … Dat willen we graag voor ze doen.,,02-grammar-sentences.md#2.3
+G2.3-40,drill,core,,G2.3,Ik weet niet … Misschien moet ik eens op de website van het taalinstituut kijken.,,02-grammar-sentences.md#2.3
+G2.3-41,drill,core,,G2.3,We willen graag weten … We willen morgen namelijk een fietstocht maken.,,02-grammar-sentences.md#2.3
+G2.3-42,drill,core,,G2.3,We geloven dat …,,02-grammar-sentences.md#2.3
+G2.3-43,drill,core,,G2.3,Ik vraag me af … Wie kan me daar meer informatie over geven?,,02-grammar-sentences.md#2.3
+G2.4-01,drill,core,,G2.4,"De zorg die mensen thuis kunnen krijgen, noemen we thuiszorg.",,02-grammar-sentences.md#2.4
+G2.4-02,drill,core,,G2.4,"De vrijwilliger die de moeder van Yvonne elke zaterdag bezoekt, woont in de buurt.",,02-grammar-sentences.md#2.4
+G2.4-03,drill,core,,G2.4,"In het tuintje dat ze samen onderhouden, staan bloemen en planten.",,02-grammar-sentences.md#2.4
+G2.4-04,drill,core,,G2.4,"De tuin waar de moeder van Yvonne trots op is, ligt op het zuiden.",,02-grammar-sentences.md#2.4
+G2.4-05,drill,core,,G2.4,"De vrijwilliger met wie Yvonne regelmatig contact heeft, bezoekt haar moeder elke zaterdag.",,02-grammar-sentences.md#2.4
+G2.4-06,drill,core,,G2.4,"De vaas waar de bloemen in staan, kost € 17,50.",,02-grammar-sentences.md#2.4
+G2.4-07,drill,core,,G2.4,De losse combinatie is frequenter.,,02-grammar-sentences.md#2.4
+G2.4-08,drill,core,,G2.4,"De pen waar ik meestal mee schrijf, heb ik van mijn collega's gekregen.",,02-grammar-sentences.md#2.4
+G2.4-09,drill,core,,G2.4,"De stad waar we wonen, is Utrecht.",,02-grammar-sentences.md#2.4
+G2.4-11,drill,core,,G2.4,"De vrouw voor wie Yvonne zorgt, is haar moeder.",,02-grammar-sentences.md#2.4
+G2.4-12,drill,core,,G2.4,Ik woon naast een Nederlands gezin.,,02-grammar-sentences.md#2.4
+G2.4-13,drill,core,,G2.4,"Het Nederlandse gezin waar ik naast woon, bestaat uit zes personen.",,02-grammar-sentences.md#2.4
+G2.4-14,drill,core,,G2.4,"De appeltaart die ik zelf heb gebakken, staat op tafel.",,02-grammar-sentences.md#2.4
+G2.4-15,drill,core,,G2.4,"Practice frames: Het meisje …, is zenuwachtig.",,02-grammar-sentences.md#2.4
+G2.4-16,drill,core,,G2.4,"De collega …, weet het altijd beter en wil niet echt samenwerken.",,02-grammar-sentences.md#2.4
+G2.4-17,drill,core,,G2.4,"Mariëtte …, geeft al vijftien jaar les.",,02-grammar-sentences.md#2.4
+G2.4-18,drill,core,,G2.4,"De nieuwe laptop …, heb ik voor mijn verjaardag gekregen.",,02-grammar-sentences.md#2.4
+G2.4-19,drill,core,,G2.4,"De auto …, is van een oude dame geweest.",,02-grammar-sentences.md#2.4
+G2.4-20,drill,core,,G2.4,Ik ben niet tevreden over het internetabonnement …,,02-grammar-sentences.md#2.4
+G2.4-21,drill,core,,G2.4,"De appels …, zijn biologisch.",,02-grammar-sentences.md#2.4
+G2.4-22,drill,core,,G2.4,"De docent …, is deze week op vakantie.",,02-grammar-sentences.md#2.4
+G2.4-23,drill,core,,G2.4,De schrijfoefeningen … zijn moeilijk.,,02-grammar-sentences.md#2.4
+G2.4-24,drill,core,,G2.4,"De baan …, heeft ze via internet gevonden.",,02-grammar-sentences.md#2.4
+G2.4-25,drill,core,,G2.4,"Mijn vriend …, is vorige maand naar Nederland gekomen.",,02-grammar-sentences.md#2.4
+G2.4-26,drill,core,,G2.4,Rianne zoekt een kamer … De kans is klein dat ze snel zo'n kamer zal vinden.,,02-grammar-sentences.md#2.4
+G2.4-27,drill,core,,G2.4,"Het restaurant …, was inderdaad erg goed.",,02-grammar-sentences.md#2.4
+G2.4-28,drill,core,,G2.4,Bedankt voor de tip!,,02-grammar-sentences.md#2.4
+G2.4-29,drill,core,,G2.4,"Onze nieuwe manager …, is erg aardig en behulpzaam.",,02-grammar-sentences.md#2.4
+G2.4-30,drill,core,,G2.4,Waar zijn de sleutels …?,,02-grammar-sentences.md#2.4
+G2.4-31,drill,core,,G2.4,Heb jij ze misschien ergens gezien?,,02-grammar-sentences.md#2.4
+G2.4-32,drill,core,,G2.4,We wonen aan de rand van een bos … Daar gaan we vaak wandelen.,,02-grammar-sentences.md#2.4
+G2.4-33,drill,core,,G2.4,"Het grote landhuis …, staat nu al ruim een jaar te koop.",,02-grammar-sentences.md#2.4
+G2.4-34,drill,core,,G2.4,"De filmactrice …, heeft een Oscar gewonnen voor haar laatste hoofdrol.",,02-grammar-sentences.md#2.4
+G3-01,drill,core,,G3,klein – kleiner,,03-grammar-words.md#3
+G3-02,drill,core,,G3,Nederland is kleiner dan Duitsland.,,03-grammar-words.md#3
+G3-03,drill,core,,G3,oud – ouder,,03-grammar-words.md#3
+G3-04,drill,core,,G3,Maastricht is ouder dan Amsterdam.,,03-grammar-words.md#3
+G3-05,drill,core,,G3,lang – langer,,03-grammar-words.md#3
+G3-06,drill,core,,G3,De Rijn is langer dan de Maas.,,03-grammar-words.md#3
+G3-07,drill,core,,G3,groot – groter,,03-grammar-words.md#3
+G3-08,drill,core,,G3,Nederland is groter dan België.,,03-grammar-words.md#3
+G3-09,drill,core,,G3,laag – lager,,03-grammar-words.md#3
+G3-10,drill,core,,G3,Nederland ligt lager dan Oostenrijk.,,03-grammar-words.md#3
+G3-11,drill,core,,G3,smal – smaller,,03-grammar-words.md#3
+G3-12,drill,core,,G3,De rivier de Rijn is smaller dan de IJssel.,,03-grammar-words.md#3
+G3-13,drill,core,,G3,vol – voller,,03-grammar-words.md#3
+G3-14,drill,core,,G3,De wegen in de Randstad zijn voller dan in Friesland.,,03-grammar-words.md#3
+G3-15,drill,core,,G3,positief – positiever,,03-grammar-words.md#3
+G3-16,drill,core,,G3,Mijn partner is positiever over ons dorp dan ik.,,03-grammar-words.md#3
+G3-17,drill,core,,G3,vies – viezer,,03-grammar-words.md#3
+G3-18,drill,core,,G3,Het water in de Maas is viezer dan tien jaar geleden.,,03-grammar-words.md#3
+G3-19,drill,core,,G3,donker – donkerder,,03-grammar-words.md#3
+G3-20,drill,core,,G3,In Noord-Europa is het in de winter donkerder dan in Zuid-Europa.,,03-grammar-words.md#3
+G3-21,drill,core,,G3,ver – verder,,03-grammar-words.md#3
+G3-22,drill,core,,G3,Nederland ligt verder van Frankrijk dan van België.,,03-grammar-words.md#3
+G3-23,drill,core,,G3,Maastricht is een oudere stad dan Amsterdam.,,03-grammar-words.md#3
+G3-24,drill,core,,G3,Spanje is groter dan Nederland.,,03-grammar-words.md#3
+G3-25,drill,core,,G3,Spanje is een groter land dan Nederland.,,03-grammar-words.md#3
+G3-26,drill,core,,G3,klein – kleinste,,03-grammar-words.md#3
+G3-27,drill,core,,G3,Het kleinste dorp van Nederland is Staverden.,,03-grammar-words.md#3
+G3-28,drill,core,,G3,groot – grootste,,03-grammar-words.md#3
+G3-29,drill,core,,G3,Amsterdam is de grootste stad van Nederland.,,03-grammar-words.md#3
+G3-30,drill,core,,G3,jong – jongste,,03-grammar-words.md#3
+G3-31,drill,core,,G3,De jongste provincie van Nederland is Flevoland.,,03-grammar-words.md#3
+G3-32,drill,core,,G3,duur – duurste,,03-grammar-words.md#3
+G3-33,drill,core,,G3,De duurste huizen van Nederland staan in de Randstad.,,03-grammar-words.md#3
+G3-34,drill,core,,G3,vies – vieste,,03-grammar-words.md#3
+G3-35,drill,core,,G3,Wat is de vieste rivier van de wereld?,,03-grammar-words.md#3
+G3-36,drill,core,,G3,Ik woon in het kleinste dorp van Nederland.,,03-grammar-words.md#3
+G3-37,drill,core,,G3,Van alle dorpen in Nederland is mijn dorp het kleinst(e).,,03-grammar-words.md#3
+G3-38,drill,core,,G3,Van de vier grote steden is Amsterdam het grootst(e).,,03-grammar-words.md#3
+G3-39,drill,core,,G3,Van de twaalf provincies is Flevoland het jongst(e).,,03-grammar-words.md#3
+G3-40,drill,core,,G3,In de Randstad staan de duurste huizen van Nederland.,,03-grammar-words.md#3
+G3-41,drill,core,,G3,De huizen in de Randstad zijn het duurst(e).,,03-grammar-words.md#3
+G3-42,drill,core,,G3,Van alle rivieren is de Ganges het viest(e).,,03-grammar-words.md#3
+G3-45,drill,core,,G3,Mijn Nederlands is goed.,,03-grammar-words.md#3
+G3-46,drill,core,,G3,Mijn Engels is beter.,,03-grammar-words.md#3
+G3-47,drill,core,,G3,Mijn Spaans is het beste.,,03-grammar-words.md#3
+G3-48,drill,core,,G3,Ik drink veel thee.,,03-grammar-words.md#3
+G3-49,drill,core,,G3,Ik drink meer koffie.,,03-grammar-words.md#3
+G3-50,drill,core,,G3,Water drink ik het meest.,,03-grammar-words.md#3
+G3-51,drill,core,,G3,Ik drink weinig bier.,,03-grammar-words.md#3
+G3-52,drill,core,,G3,Ik drink minder wijn.,,03-grammar-words.md#3
+G3-53,drill,core,,G3,Cola drink ik het minste.,,03-grammar-words.md#3
+G3-54,drill,core,,G3,Ik ga graag met de trein.,,03-grammar-words.md#3
+G3-55,drill,core,,G3,Ik neem liever de auto.,,03-grammar-words.md#3
+G3-56,drill,core,,G3,Ik fiets het liefst.,,03-grammar-words.md#3
+G3-57,drill,core,,G3,In Groningen wonen even veel mensen als in Tilburg.,,03-grammar-words.md#3
+G3-58,drill,core,,G3,Ik ga net zo graag op vakantie naar de bergen als naar de zee.,,03-grammar-words.md#3
+G3-59,drill,core,,G3,"Hoe meer plaatsen ik bezoek, hoe beter ik Nederland leer kennen.",,03-grammar-words.md#3
+G3-60,drill,core,,G3,"Hoe langer we in Nederland wonen, hoe leuker we het vinden.",,03-grammar-words.md#3
+G4-01,drill,core,,G4,Ik heb een nieuwe telefoon gekocht.,,03-grammar-words.md#4
+G4-02,drill,core,,G4,De telefoon kostte 85 euro.,,03-grammar-words.md#4
+G4-03,drill,core,,G4,Hij kostte 85 euro.,,03-grammar-words.md#4
+G4-04,drill,core,,G4,Waar heb je de telefoon gekocht?,,03-grammar-words.md#4
+G4-05,drill,core,,G4,Waar heb je hem gekocht?,,03-grammar-words.md#4
+G4-06,drill,core,,G4,Pedro heeft een mooi boek gekregen.,,03-grammar-words.md#4
+G4-07,drill,core,,G4,Het boek gaat over politiek.,,03-grammar-words.md#4
+G4-08,drill,core,,G4,Het gaat over politiek.,,03-grammar-words.md#4
+G4-09,drill,core,,G4,Ik heb het boek van Tim gekregen.,,03-grammar-words.md#4
+G4-10,drill,core,,G4,Ik heb het van Tim gekregen.,,03-grammar-words.md#4
+G4-11,drill,core,,G4,We lezen verschillende artikelen.,,03-grammar-words.md#4
+G4-12,drill,core,,G4,De artikelen gaan over social media.,,03-grammar-words.md#4
+G4-13,drill,core,,G4,Ze gaan over social media.,,03-grammar-words.md#4
+G4-14,drill,core,,G4,Wil jij de artikelen lezen?,,03-grammar-words.md#4
+G4-15,drill,core,,G4,Wil jij ze lezen?,,03-grammar-words.md#4
+G4-16,drill,core,,G4,Luisterde je vader vaak naar klassieke muziek?,,03-grammar-words.md#4
+G4-17,drill,core,,G4,"Nee, hij luisterde er nooit naar. / Nee, daar luisterde hij nooit naar.",,03-grammar-words.md#4
+G4-18,drill,core,,G4,Houden jullie van talkshows op tv?,,03-grammar-words.md#4
+G4-19,drill,core,,G4,"Nee, we houden er helemaal niet van. / Nee, daar houden we helemaal niet van.",,03-grammar-words.md#4
+G4-20,drill,core,,G4,Heeft u een abonnement op Netflix?,,03-grammar-words.md#4
+G4-21,drill,core,,G4,"Ja, ik heb er al twee jaar een abonnement op. / Ja, daar heb ik al twee jaar een abonnement op.",,03-grammar-words.md#4
+G4-22,drill,core,,G4,Heb je al met dat nieuwe computerprogramma gewerkt?,,03-grammar-words.md#4
+G4-23,drill,core,,G4,"Ja, ik heb er gisteren voor het eerst mee gewerkt. / Ja, daar heb ik gisteren voor het eerst mee gewerkt.",,03-grammar-words.md#4
+G4-24,drill,core,,G4,Hoe vaak kijk je naar het nieuws op tv?,,03-grammar-words.md#4
+G4-25,drill,core,,G4,Ik kijk er elke dag naar. / Daar kijk ik elke dag naar. / of: Ik kijk daar elke dag naar.,,03-grammar-words.md#4
+G4-26,drill,core,,G4,Hebt u het Rijksmuseum al bezocht?,,03-grammar-words.md#4
+G4-27,drill,core,,G4,"Nee, ik heb het nog niet bezocht.",,03-grammar-words.md#4
+G4-28,drill,core,,G4,Luistert u graag naar klassieke muziek?,,03-grammar-words.md#4
+G4-29,drill,core,,G4,"Ja, ik luister er graag naar. / Ja, daar luister ik graag naar.",,03-grammar-words.md#4
+G5-01,drill,core,,G5,Waar hebt u last van?,,03-grammar-words.md#5
+G5-02,drill,core,,G5,Ik heb last van het lawaai van de verbouwing.,,03-grammar-words.md#5
+G5-03,drill,core,,G5,Waar ben je bang voor?,,03-grammar-words.md#5
+G5-04,drill,core,,G5,Ik ben bang voor de boze reactie van de buurman.,,03-grammar-words.md#5
+G5-05,drill,core,,G5,Waar hebt u over geklaagd?,,03-grammar-words.md#5
+G5-06,drill,core,,G5,Ik heb over de parkeerproblemen in onze wijk geklaagd.,,03-grammar-words.md#5
+G5-07,drill,core,,G5,Van wie hebt u last?,,03-grammar-words.md#5
+G5-08,drill,core,,G5,Ik heb last van de buren.,,03-grammar-words.md#5
+G5-09,drill,core,,G5,Over wie hebt u geklaagd?,,03-grammar-words.md#5
+G5-10,drill,core,,G5,Ik heb over de buren geklaagd.,,03-grammar-words.md#5
+G5-11,drill,core,,G5,Met wie hebt u gesproken?,,03-grammar-words.md#5
+G5-12,drill,core,,G5,Ik heb met een ambtenaar van de gemeente gesproken.,,03-grammar-words.md#5
+G5-13,drill,core,,G5,Wat hoort u?,,03-grammar-words.md#5
+G5-14,drill,core,,G5,Waar luistert u naar?,,03-grammar-words.md#5
+G5-15,drill,core,,G5,Wat zien jullie?,,03-grammar-words.md#5
+G5-16,drill,core,,G5,Waar kijken jullie naar?,,03-grammar-words.md#5
+G5-17,drill,core,,G5,Wat denkt u?,,03-grammar-words.md#5
+G5-18,drill,core,,G5,Waar denkt u aan?,,03-grammar-words.md#5
+G5-19,drill,core,,G5,Wat vind je moeilijk?,,03-grammar-words.md#5
+G5-20,drill,core,,G5,Waar heb je moeite mee?,,03-grammar-words.md#5
+G5-21,drill,core,,G5,Wat vindt u vervelend?,,03-grammar-words.md#5
+G5-22,drill,core,,G5,Waar ergert u zich aan?,,03-grammar-words.md#5
+G5-23,drill,core,,G5,Waar is het Nederlandse parlement?,,03-grammar-words.md#5
+G5-24,drill,core,,G5,Het Nederlandse parlement is in Den Haag.,,03-grammar-words.md#5
+G5-25,drill,core,,G5,Ik luister naar Radio 1.,,03-grammar-words.md#5
+G5-26,drill,core,,G5,Practice answers: Stefan is boos op zijn vrouw.,,03-grammar-words.md#5
+G5-27,drill,core,,G5,We hebben haar een bosje bloemen gegeven.,,03-grammar-words.md#5
+G5-28,drill,core,,G5,Ik ben bezig met een studie psychologie.,,03-grammar-words.md#5
+G5-29,drill,core,,G5,De studenten hebben veel ervaring met nieuwe media.,,03-grammar-words.md#5
+G5-30,drill,core,,G5,We hebben genoten van een weekendje Berlijn.,,03-grammar-words.md#5
+G5-31,drill,core,,G5,Ik heb een nieuwe laptop gekocht.,,03-grammar-words.md#5
+G5-32,drill,core,,G5,We wachten nog op Isabel en Tom.,,03-grammar-words.md#5
+G5-33,drill,core,,G5,Ik doe mijn boodschappen bij Lidl en Albert Heijn.,,03-grammar-words.md#5
+G5-34,drill,core,,G5,We zijn blij met de goede resultaten van de toets.,,03-grammar-words.md#5
+G5-35,drill,core,,G5,Ik heb een hekel aan agressieve mensen.,,03-grammar-words.md#5
+G6-01,drill,core,,G6,Waar heb je de magnetron gekocht?,,03-grammar-words.md#6
+G6-02,drill,core,,G6,Die heb ik online gekocht.,,03-grammar-words.md#6
+G6-03,drill,core,,G6,Waar zijn de tandenborstels?,,03-grammar-words.md#6
+G6-04,drill,core,,G6,Die staan in het badkamerkastje.,,03-grammar-words.md#6
+G6-05,drill,core,,G6,Kookt Rachid vanavond?,,03-grammar-words.md#6
+G6-06,drill,core,,G6,"Ja, die kookt vanavond.",,03-grammar-words.md#6
+G6-07,drill,core,,G6,Heb je Sacha en Elsa gesproken?,,03-grammar-words.md#6
+G6-08,drill,core,,G6,"Ja, die heb ik gesproken.",,03-grammar-words.md#6
+G6-09,drill,core,,G6,Heb je het scheerapparaat gezien?,,03-grammar-words.md#6
+G6-10,drill,core,,G6,"Ja, dat ligt in de la onder de wastafel.",,03-grammar-words.md#6
+G6-11,drill,core,,G6,Heb je het koffiezetapparaat uitgezet?,,03-grammar-words.md#6
+G6-12,drill,core,,G6,"Ja, dat heb ik uitgezet.",,03-grammar-words.md#6
+G6-13,drill,core,,G6,Heb je het eten opgewarmd?,,03-grammar-words.md#6
+G6-14,drill,core,,G6,"Ja, dat heb ik gedaan.",,03-grammar-words.md#6
+G6-15,drill,core,,G6,Mag ik de printer gebruiken?,,03-grammar-words.md#6
+G6-16,drill,core,,G6,"Ja, dat mag.",,03-grammar-words.md#6
+G6-17,drill,core,,G6,Ben jij Johan van Dam?,,03-grammar-words.md#6
+G6-18,drill,core,,G6,"Ja, dat klopt.",,03-grammar-words.md#6
+G6-19,drill,core,,G6,Doet de oven het niet?,,03-grammar-words.md#6
+G6-20,drill,core,,G6,"Oh, dat wist ik niet.",,03-grammar-words.md#6
+G6-21,drill,core,,G6,Kan ik wat informatie over wasmachines krijgen?,,03-grammar-words.md#6
+G6-22,drill,core,,G6,"Ja, dat kan.",,03-grammar-words.md#6
+G6-23,drill,core,,G6,Heb je de oven aangezet?,,03-grammar-words.md#6
+G6-24,drill,core,,G6,"Ja, die heb ik aangezet.",,03-grammar-words.md#6
+G6-25,drill,core,,G6,Wie is dat?,,03-grammar-words.md#6
+G6-26,drill,core,,G6,Dat is mijn collega Jan.,,03-grammar-words.md#6
+G6-27,drill,core,,G6,Wie zijn dat?,,03-grammar-words.md#6
+G6-28,drill,core,,G6,Dat zijn onze nieuwe buren.,,03-grammar-words.md#6
+G6-29,drill,core,,G6,Wat is dat?,,03-grammar-words.md#6
+G6-30,drill,core,,G6,Dat is een e-reader.,,03-grammar-words.md#6
+G6-31,drill,core,,G6,Wat zijn dat?,,03-grammar-words.md#6
+G6-32,drill,core,,G6,Dat zijn audio-speakers.,,03-grammar-words.md#6
+G6-33,drill,core,,G6,Heb je Peter gezien?,,03-grammar-words.md#6
+G6-34,drill,core,,G6,"Ja, die heb ik gezien.",,03-grammar-words.md#6
+G6-35,drill,core,,G6,Mogen we hier roken?,,03-grammar-words.md#6
+G6-36,drill,core,,G6,"Nee, dat mag niet.",,03-grammar-words.md#6
+S-01,scenario,core,,F4,"Klacht over de hond van de buurvrouw (model dialogue): A: Melissa, ik wil iets met je bespreken. Heb je even? B: Ja hoor. Is er iets? A: Ik heb last van je hond. B: Echt waar? Wat vervelend. A: Als jij overdag niet thuis bent, dan blaft hij veel. Ik begrijp dat je niet de hele dag thuis kan zijn maar je kan hem niet de hele dag alleen laten. B: Het spijt me. Dat wist ik niet. A: Je kan hem misschien naar een hondenpension brengen als je de hele dag weg bent. Of je kan vaker thuiswerken. B: Dat is misschien wel een goed idee. A: Oké. Dank je wel.",,04-phrasebook.md#F4
+S-02,scenario,core,,F4,"Dialoog 1, two neighbours: A: Hé, buurman, ik wil iets met je bespreken. — B: Waar gaat het over? — A: Ik heb de laatste tijd veel last van … — B: Echt waar? Wat vervelend. — A: Ik begrijp dat … maar … — B: Wat wil je dan dat ik doe? — A: Nou, je kan bijvoorbeeld … — B: Ok, ik zal … — A: Fijn, bedankt.",,04-phrasebook.md#F4
+S-03,scenario,core,,F4,"Dialoog 2, two colleagues: A: Hoi, Peter, heb je even? — B: Hoezo? Is er iets? — A: Ik vind het niet prettig dat je … — B: Het spijt me, dat wist ik niet. — A: Ik snap best dat je … maar … — B: Wat wil je dan dat ik doe? — A: Nou, ik wil je vragen om … — B: Ok, dat zal ik doen. — A: Fijn, bedankt.",,04-phrasebook.md#F4
+S-04,scenario,core,,F4,"Appje aan de buren: write an appje to the neighbours about your birthday party in the garden on Saturday evening, giving: datum · begin- en eindtijd · excuses voor eventueel lawaai · wat de buren kunnen doen als ze overlast ervaren.",,04-phrasebook.md#F4
+S-05,scenario,core,,F7,"[I] Birthday invitation: A calls friend B. Saturday-evening party from 18:00, barbecue, A thinks of a gift wish. B checks: wanneer? hoe laat? waar? wat wil A hebben voor zijn/haar verjaardag?",,04-phrasebook.md#F7
+S-06,scenario,core,,F7,"[F] Late webshop order: A ordered the book Wonen in Nederland at bol.com on 1 March, delivery time 5 days; it is now 8 March and the book has not arrived. B (bol.com employee): status tijdelijk uitverkocht, delivery time 6 weeks. B proposes: wachten of geld terug?",,04-phrasebook.md#F7
+S-07,scenario,core,,F7,"[F] Renting a tool: A calls Boels (tool rental) on Friday and needs a sander (schuurmachine) for a wooden floor this weekend. B: weekend price small sander €60, large €80; deposit (borg) €200, returned if the machine comes back in good condition; open Saturday from 8:00; return Monday before 10:00.",,04-phrasebook.md#F7
+S-08,scenario,core,,F7,"[F] Internet problem: A calls the internet provider: no wifi, modem reset without effect, works from home. B (customer service): what's the problem? modem reset? no effect → make an appointment for a technician (monteur).",,04-phrasebook.md#F7
+S-09,scenario,core,,F10,"Afspreken via de app (chat dialogue): Ja, ik vind het wel leuk om … Wat vind jij? / Ja, dat is … Tot zaterdag. Hoe laat en waar spreken we af zaterdag? / Zullen we om … bij …? — Oké, … / Hallo Carolien. Op vrijdag 1 december is er een concert van … in de Ziggo Dome in Amsterdam. Zullen we …? / Hoi Sander. Ja, lijkt me leuk, maar …? / Dat weet ik niet, ik kijk wel even op de website van de Ziggo Dome. / Oké, ik wil graag mee. Laat je nog even weten of …? / Ja, doe ik. En misschien kunnen we dan voor het concert … / Goed idee. Ik ken een leuke bistro vlakbij de Ziggo Dome. Zal ik …? / Prima. Dan ga ik nu kijken of er nog concertkaartjes te krijgen zijn. / Als ik …, app ik je weer.",,04-phrasebook.md#F10
+S-10,scenario,core,,F11,"Een schilderij beschrijven (model): Op dit schilderij zie je witte huizen op het platteland. Op de voorgrond zien we bloemen en planten in vrolijke, heldere en felle kleuren. Linksboven zien we een heuvel of een berg. Op de achtergrond zien we een mooie, blauwe lucht met een grote witte wolk. De witte huizen staan in het midden van het schilderij. Tussen de huizen staan een paar smalle bomen. Het schilderij is vrolijk omdat het vrolijke kleuren heeft. We zien veel geel, rood, groen en blauw. Ik vind het een mooi schilderij omdat ik er blij van word.",,04-phrasebook.md#F11
+S-11,scenario,core,,F5,Discussie in twee kringen: the inner circle presents a statement with Ik vind … / Ik vind dat … / Ik denk dat … / Volgens mij … Wat vind jij?; the outer circle reacts with Je hebt gelijk. / U hebt gelijk. / Dat vind ik ook. / Dat vind ik niet. / Wat een onzin!; then swap.,,05-conversation-prompts.md#P12
+S-12,scenario,core,,F16,Waar ligt het? (true/false statements on a map): Portugal ligt in het zuidwesten van Europa. — Dat is waar. · Italië ligt ten noorden van Oostenrijk. — Dat is niet waar want Italië ligt ten zuidwesten van Oostenrijk.,,05-conversation-prompts.md#P12
+S-13,scenario,core,,F12,"Advies geven op een forumvraag: Sinds kort date ik met een leuke jongen. Hij is 22 en werkt in de media. Hij heeft twee iPhones die hij de hele tijd gebruikt. Als we daten, is hij ook vaak met zijn telefoon bezig. Ik weet niet wat ik dan moet doen. Moet ik iets zeggen? Moet ik stoppen met daten? Het irriteert me. Als hij wel aandacht voor me heeft, hebben we het echt gezellig samen. Wat moet ik doen? (John, 21 jaar) Answer frame: Beste John, Wat leuk dat … Maar die jongen heeft blijkbaar meer aandacht voor zijn iPhones dan voor jou. Ik kan me voorstellen dat je … Heb je hem al gevraagd waarom …? Misschien kunnen jullie afspreken dat … En als dat niet lukt, dan … Ik ben benieuwd of … Groeten van …",,05-conversation-prompts.md#P12
+S-14,scenario,core,,F4,Gesprek tussen buren over overlast (luistertaak): Waar heeft de vrouw/man last van? Hoe zegt ze/hij dat? Hoe reageert de man/vrouw? Wat is de oplossing?,,05-conversation-prompts.md#P12
+P4-17,question,core,,G1.9,Maria vergeet vaak … Daardoor komt ze vaak te laat op een afspraak.,,05-conversation-prompts.md#P4
+P4-18,question,core,,G1.9,Gisteravond zat ik … Om 22.00 uur was ik daarmee klaar en daarna keek ik naar een talkshow.,,05-conversation-prompts.md#P4
+P4-19,question,core,,G1.9,Gaan jullie komend weekend …? Ik wil graag mee als dat kan.,,05-conversation-prompts.md#P4
+P4-20,question,extra,,G1.9,Kan je me helpen met mijn huiswerk? Ik probeer … maar ik begrijp de tekst niet zo goed.,,05-conversation-prompts.md#P4
+P4-21,question,core,,G1.9,Ik wil jullie graag uitnodigen. Komen jullie …?,,05-conversation-prompts.md#P4
+P4-22,question,core,,G1.9,Onze dochter is nu 18 maanden oud. Ze begint …,,05-conversation-prompts.md#P4
+P4-23,question,core,,G1.9,"Vroeger hoefde ik niet …, maar nu is dat wel nodig.",,05-conversation-prompts.md#P4
+P4-24,question,core,,G1.9,"Volgende week moeten we … Als we het dan niet doen, zijn we misschien te laat.",,05-conversation-prompts.md#P4
+P4-25,question,core,,G1.9,Ik zal vandaag … als jij dat dan de volgende keer doet.,,05-conversation-prompts.md#P4
+P4-26,question,core,,G1.9,In de hal van onze flat staan vaak jongeren … Dat vinden we erg vervelend.,,05-conversation-prompts.md#P4
+G1.1-01,drill,core,,G1.1,werken: ik werk · jij werkt · werk je? · hij werkt · wij werken,,01-grammar-verbs.md#1.1
+G1.1-02,drill,core,,G1.1,spreken: ik spreek · jij spreekt · spreek je? · hij spreekt · wij spreken,,01-grammar-verbs.md#1.1
+G1.1-03,drill,core,,G1.1,zitten: ik zit · jij zit · zit je? · hij zit · wij zitten,,01-grammar-verbs.md#1.1
+G1.1-04,drill,core,,G1.1,komen: ik kom · jij komt · kom je? · hij komt · wij komen,,01-grammar-verbs.md#1.1
+G1.1-05,drill,core,,G1.1,gaan: ik ga · jij gaat · ga je? · hij gaat · wij gaan,,01-grammar-verbs.md#1.1
+G1.1-06,drill,core,,G1.1,hebben: ik heb · jij hebt · heb jij / je? · hij heeft · wij hebben,,01-grammar-verbs.md#1.1
+G1.1-07,drill,core,,G1.1,zijn: ik ben · jij bent · ben je? · hij is · wij zijn,,01-grammar-verbs.md#1.1
+G2.4-35,drill,core,,G2.4,"Een thema waar ik erg in geïnteresseerd ben, is de Europese politiek.",,02-grammar-sentences.md#2.4
