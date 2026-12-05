@@ -178,6 +178,9 @@ F17-07,pattern,core,,F17,Kun je wat langzamer praten?,Could you speak a bit more
 F17-08,pattern,core,,F17,Hoe zeg je … in het Nederlands?,How do you say … in Dutch?,daily-life
 F17-09,pattern,core,,F17,Fijn weekend! — Jij ook!,Have a nice weekend! — You too!,daily-life
 F17-10,pattern,core,,F17,Wat ga je dit weekend doen?,What are you doing this weekend?,daily-life
+F17-11,pattern,core,,F17,Hoe ken jij …?,How do you know …?,daily-life
+F17-12,pattern,core,,F17,Zeg maar je.,You can call me je (no need for u).,daily-life
+F17-13,pattern,core,,F17,Waar ken ik jou van?,Where do I know you from?,daily-life
 IV-001,verb,extra,,irregular,bakken – bakte – gebakken (hebben),,data/irregular-verbs.csv
 IV-002,verb,extra,,irregular,bederven – bedierf – bedorven (hebben / zijn),,data/irregular-verbs.csv
 IV-003,verb,extra,,irregular,bedragen – bedroeg (het) – bedragen (hebben),,data/irregular-verbs.csv
@@ -1294,6 +1297,8 @@ F5-20,pattern,core,,F5,Dat vind ik ook.,,04-phrasebook.md#F5
 F5-21,pattern,core,,F5,Dat denk ik ook.,,04-phrasebook.md#F5
 F5-22,pattern,core,,F5,Ik ben het er niet mee eens.,,04-phrasebook.md#F5
 F5-23,pattern,extra,,F5,Wat een onzin!,,04-phrasebook.md#F5
+F5-24,pattern,core,,F5,Dat weet ik niet zeker.,I'm not sure about that.,daily-life
+F5-25,pattern,core,,F5,Ik heb gehoord dat …,I've heard that …,daily-life
 F6-07,pattern,core,,F6,Dat is waar.,,04-phrasebook.md#F6
 F6-08,pattern,extra,,F6,Dat is niet waar.,,04-phrasebook.md#F6
 F6-09,pattern,core,,F6,Ik ben het niet met je eens.,,04-phrasebook.md#F6
@@ -1307,6 +1312,8 @@ F6-16,pattern,extra,,F6,In de eerste plaats … / In de tweede plaats …,,04-ph
 F6-17,pattern,extra,,F6,bovendien / verder / ook / ten slotte / tot slot,,04-phrasebook.md#F6
 F6-18,pattern,extra,,F6,Hoe kom je daarbij?,,04-phrasebook.md#F6
 F6-19,pattern,extra,,F6,Hoe kom je op dat idee?,,04-phrasebook.md#F6
+F6-20,pattern,core,,F6,Dat hangt ervan af.,It depends.,daily-life
+F6-21,pattern,core,,F6,Dat is een goed punt.,That's a good point.,daily-life
 F7-11,pattern,core,,F7,"Hoi, met Diana.",,04-phrasebook.md#F7
 F7-12,pattern,extra,,F7,"Hallo, met Diana van Someren.",,04-phrasebook.md#F7
 F7-13,pattern,extra,,F7,"Hi, met mij.",,04-phrasebook.md#F7
