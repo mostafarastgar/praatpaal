@@ -4,7 +4,7 @@ A free daily speaking trainer for Dutch, from **A2 to fluent B1**.
 
 The goal is not to know many words. It's to say **everyday sentences quickly, in the right tense and word order**, when you're talking to a native speaker. Things like *Ik ben het met je eens*, *Zet de tv uit*, *Kan ik pinnen?*, *Ik heb last van …*.
 
-Each **card** is one 25-minute speaking session. You paste it into any free AI chat (Claude, ChatGPT …) and the AI becomes your coach. No apps, no subscriptions, no cost.
+Each **card** is one 30-minute speaking session. You paste it into any free AI chat (Claude, ChatGPT …) and the AI becomes your coach. No apps, no subscriptions, no cost.
 
 ---
 
@@ -14,11 +14,13 @@ Each **card** is one 25-minute speaking session. You paste it into any free AI c
 Cards are in [`flashcards/b1/`](flashcards/b1/), numbered in order. Do them one per day (about 5 per week), starting at `card-001`.
 
 ### 2. Start the session
-1. Open the card and copy **everything from `## INSTRUCTIONS FOR THE AI` downwards**. The small header block above it is for the tools, not for the AI.
+1. Open the card, click **Raw**, and copy **everything from `## INSTRUCTIONS FOR THE AI` downwards**. Paste the text itself, not a link: with a link the AI treats the card as a document to discuss and doesn't follow it. The small header block above it is for the tools, not for the AI.
 2. If you did a session before, paste your **error note** from that session into the last section of the card, `MY ERROR NOTE FROM LAST SESSION`.
 3. Open a **new chat** in a free AI app and paste it. The AI starts straight away.
 
-### 3. Do the session (about 25 minutes)
+### 3. Do the session (about 30 minutes)
+Every step starts with a short **recap**: 2–3 easy example sentences that you read aloud slowly. Then the exercises go from easy to harder. The AI is told to speak slowly and simply (A2–B1), to be patient, to wait for your answer, and to go through all 6 steps without stopping.
+
 | step | what you do | trains |
 |---|---|---|
 | 1. Warm-up | The AI gives 8 English sentences; you say them in Dutch | quick recall |
@@ -33,6 +35,7 @@ Tips:
 - Use the chat's **read-aloud** button to hear the AI's Dutch. Voices differ per app; try a few and keep the one that sounds most natural to you.
 - Answer in **full sentences**, even when you're not sure. Mistakes are fine; the debrief fixes them.
 - The AI doesn't correct you during the conversation, on purpose. Keep talking.
+- If the AI stops halfway or asks "Wil je meer?", type `Ga door met de volgende stap.` In voice mode, ask it to speak slower if it rushes: `Praat alsjeblieft langzamer.`
 
 ### 4. Keep your error note
 At the end, the AI writes a 3-line **error note** in a code block. Save it (a notes app is fine) and paste it into the next card. The next session then rechecks those points. That's the whole memory system.

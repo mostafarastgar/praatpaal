@@ -7,7 +7,7 @@ argument-hint: "[count] [level] [optional focus, e.g. 'telefoneren' or 'perfectu
 
 # Create flashcards
 
-A **card** is one self-contained 25-minute speaking session the learner pastes into a free AI chat. The learner is A2 → B1. The target is **spoken fluency and accuracy with everyday words**: high-frequency sentences in the right tense and word order, said fast to a native speaker.
+A **card** is one self-contained 30-minute speaking session the learner pastes into a free AI chat. The learner is A2 → B1, and Dutch is often their third language. The target is **spoken fluency and accuracy with everyday words**: high-frequency sentences in the right tense and word order. Keep everything on the card at that level: short sentences, common words.
 
 **The checker chooses what a card covers; you write it.** Even coverage comes from the curriculum and the checker's round-robin rules, never from your own selection.
 
@@ -50,7 +50,7 @@ Repeat steps 2–8 once per card, running the checker between cards; each card c
    - English cue for a pattern = natural English that forces the Dutch target without giving away word order.
    Done when all IDs are chosen (26–33).
 
-4. **Write the grammar point** (see the grammar ID's `kb_ref`): 4–5 forms of the structure with a short example each. Then the DRILLS table: each drill's sentence (lightly adapted if needed), an instruction that makes the learner change it (tense, modal, inversion, bijzin, polite form …) and the answer. Done when every answer is correct Dutch.
+4. **Write the grammar point** (see the grammar ID's `kb_ref`): 4–5 forms of the structure with a short example each. Then the DRILLS table, ordered from shortest/easiest to hardest: each drill's sentence (lightly adapted if needed; shorten sentences over ~12 words while keeping the grammar), an instruction that makes the learner change it (tense, modal, inversion, bijzin, polite form …) and the answer. Done when every answer is correct Dutch.
 
 5. **Write the verb rows:** the verb as in the curriculum and one key form or a short everyday example (look it up in the `kb_ref` CSV: imperfectum and participium with hebben/zijn for `IV`, the preposition for `PV`/`RV`). Done when every example is correct Dutch.
 
