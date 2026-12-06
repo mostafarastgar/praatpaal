@@ -66,11 +66,11 @@ Repeat steps 2–8 once per card, running the checker between cards; each card c
 
 Material per card = 8 patterns + 6 drills + 6 verbs + 4 questions + 8 words + 0–1 scenario + function + grammar + scene.
 - **R1:** exact counts per slot, all valid curriculum IDs (not `skip`).
-- **R2:** enough fresh items per slot (patterns ≥6, drills ≥4, verbs ≥4, questions ≥3, words ≥6, scenario 1). Fresh = a core item among the least used, so every core item is used once before any is used twice. Extra items become fresh only after all core items of their pool are used.
+- **R2:** enough fresh items per slot (patterns ≥6, drills ≥4, verbs ≥4, questions ≥3, words ≥6, scenario 1). Fresh = a core item among the least used, so every core item is used once before any is used twice. Extra items become fresh only after all core items of their pool are used. A pattern of the card's own function also counts as fresh when it is among the least used within that function. When fewer least-used items are left than a slot needs, use them all; then items one tier up (and unused extras) count as fresh too.
 - **R3:** overlap with every other card below 60%.
 - **R4 / R5:** function and grammar are among the least-used core ones (round-robin). A `focus:` card is exempt, with a warning.
 - **R6:** drills belong to the card's grammar point, questions to its grammar point or function, the scenario to its function; freshness is counted per group.
-- Warnings: a repeated function + grammar pair, fewer than 4 fresh patterns from the card's own function, card text far from the curriculum text for an ID.
+- Warnings: a repeated function + grammar pair, fewer than 4 fresh patterns from the card's own function (or fewer than it has fresh), card text far from the curriculum text for an ID.
 
 ## When the knowledge base changes
 New material goes into the knowledge-base files first. Then run `python3 tools/build_curriculum.py <level>`: it adds a row for every new item (existing IDs never change). Check the new rows' priority (`core` only for the most frequent everyday items). `--check` must say OK before you generate cards.

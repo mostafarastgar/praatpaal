@@ -72,6 +72,18 @@ related_files: [02-grammar-sentences.md, 03-grammar-words.md, data/irregular-ver
 | jullie | hebben | zijn |
 | zij / ze | hebben | zijn |
 
+### Everyday sentences in presens
+- Ik woon in een klein appartement in het centrum.
+- Mijn buurman werkt elke dag in de tuin.
+- Wij eten meestal om zes uur.
+- Kom je morgen ook naar de verjaardag?
+- Mijn dochter leest graag strips.
+- Jullie hebben een mooi huis.
+- Hij neemt elke ochtend de bus naar zijn werk.
+- Ze drinkt 's ochtends altijd thee met honing.
+- Wat doe je in het weekend?
+- Ik ben vandaag een beetje moe.
+
 ### conversation questions in presens
 See `05-conversation-prompts.md` → *P0 Presens*.
 
@@ -568,6 +580,14 @@ Transformation drill sentences: We kijken naar een spannende film. · Karin belt
 **Let op, separabele verba:** om … prefix + te + infinitief
 - Ik bel je vanavond om iets **af te spreken**.
 - Het is te laat om Ellen **op te bellen**.
+
+**Meer voorbeelden**
+- Ik ga naar de bakker om brood **te kopen**.
+- Hij spaart geld om een nieuwe fiets **te kopen**.
+- Het is te koud om buiten **te zitten**.
+- Ik heb geen zin om vandaag **te koken**.
+- Zij gaat vroeg naar bed om morgen fit **te zijn**.
+- Het is moeilijk om een goedkope woning **te vinden**.
 
 ---
 

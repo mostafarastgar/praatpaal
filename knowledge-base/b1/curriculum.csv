@@ -154,6 +154,9 @@ F14-05,pattern,core,,F14,Heeft u dit ook in een andere maat?,Do you have this in
 F14-06,pattern,core,,F14,Ik kijk alleen even rond.,I'm just looking around.,daily-life
 F14-07,pattern,core,,F14,"Nee, dat was het.","No, that's all.",daily-life
 F14-08,pattern,extra,,F14,Wilt u een tasje?,Would you like a bag?,daily-life
+F14-09,pattern,extra,,F14,Heeft u een tafel voor twee?,Do you have a table for two?,daily-life
+F14-10,pattern,extra,,F14,Wat kunt u aanraden?,What would you recommend?,daily-life
+F14-11,pattern,extra,,F14,Er klopt iets niet met de rekening.,Something is wrong with the bill.,daily-life
 F15-01,pattern,core,,F15,Ik wil graag een afspraak maken.,I'd like to make an appointment.,daily-life
 F15-02,pattern,core,,F15,Ik heb al drie dagen hoofdpijn.,I've had a headache for three days.,daily-life
 F15-03,pattern,core,,F15,Ik voel me niet lekker.,I don't feel well.,daily-life
@@ -2073,3 +2076,19 @@ G1.1-05,drill,core,,G1.1,gaan: ik ga · jij gaat · ga je? · hij gaat · wij ga
 G1.1-06,drill,core,,G1.1,hebben: ik heb · jij hebt · heb jij / je? · hij heeft · wij hebben,,01-grammar-verbs.md#1.1
 G1.1-07,drill,core,,G1.1,zijn: ik ben · jij bent · ben je? · hij is · wij zijn,,01-grammar-verbs.md#1.1
 G2.4-35,drill,core,,G2.4,"Een thema waar ik erg in geïnteresseerd ben, is de Europese politiek.",,02-grammar-sentences.md#2.4
+G1.1-08,drill,core,,G1.1,Ik woon in een klein appartement in het centrum.,,01-grammar-verbs.md#1.1
+G1.1-09,drill,core,,G1.1,Mijn buurman werkt elke dag in de tuin.,,01-grammar-verbs.md#1.1
+G1.1-10,drill,core,,G1.1,Wij eten meestal om zes uur.,,01-grammar-verbs.md#1.1
+G1.1-11,drill,core,,G1.1,Kom je morgen ook naar de verjaardag?,,01-grammar-verbs.md#1.1
+G1.1-12,drill,core,,G1.1,Mijn dochter leest graag strips.,,01-grammar-verbs.md#1.1
+G1.1-13,drill,core,,G1.1,Jullie hebben een mooi huis.,,01-grammar-verbs.md#1.1
+G1.1-14,drill,core,,G1.1,Hij neemt elke ochtend de bus naar zijn werk.,,01-grammar-verbs.md#1.1
+G1.1-15,drill,core,,G1.1,Ze drinkt 's ochtends altijd thee met honing.,,01-grammar-verbs.md#1.1
+G1.1-16,drill,core,,G1.1,Wat doe je in het weekend?,,01-grammar-verbs.md#1.1
+G1.1-17,drill,core,,G1.1,Ik ben vandaag een beetje moe.,,01-grammar-verbs.md#1.1
+G1.11-10,drill,core,,G1.11,Ik ga naar de bakker om brood te kopen.,,01-grammar-verbs.md#1.11
+G1.11-11,drill,core,,G1.11,Hij spaart geld om een nieuwe fiets te kopen.,,01-grammar-verbs.md#1.11
+G1.11-12,drill,core,,G1.11,Het is te koud om buiten te zitten.,,01-grammar-verbs.md#1.11
+G1.11-13,drill,core,,G1.11,Ik heb geen zin om vandaag te koken.,,01-grammar-verbs.md#1.11
+G1.11-14,drill,core,,G1.11,Zij gaat vroeg naar bed om morgen fit te zijn.,,01-grammar-verbs.md#1.11
+G1.11-15,drill,core,,G1.11,Het is moeilijk om een goedkope woning te vinden.,,01-grammar-verbs.md#1.11

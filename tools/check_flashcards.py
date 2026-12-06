@@ -23,14 +23,18 @@ Rules — errors make the exit code 1:
   R2  each slot has at least its minimum of fresh items
       fresh = a core item used least so far (so every core item is used once before any is
               used twice); an extra item only once every core item of its pool is used.
+              When fewer least-used items are left than the slot's minimum, the next tier
+              (items used once more, or unused extras) counts as fresh too.
       Grouped slots (drill, question, scenario) count freshness inside their group.
+      A pattern of the card's own function is also fresh when it is least used within
+      that function (so a function keeps fresh patterns while other functions' are unused).
   R3  overlap with any other card stays below 60% (all items + function + grammar + scene)
   R4  function is a core function used least so far   (skipped when `focus:` is set)
   R5  grammar is a core grammar point used least so far (skipped when `focus:` is set)
   R6  grouped items belong to the card's group (see table). If that group has no items,
       any item of the type is allowed (scenario: none is needed).
 Warnings: function + grammar pair repeated; fewer than 4 fresh patterns from the card's
-function; card text far from the curriculum text for an ID (wrong ID?).
+function (or fewer than it has fresh); card text far from the curriculum text for an ID (wrong ID?).
 Standard library only.
 """
 import csv
@@ -134,12 +138,13 @@ def main(folder, want_function=None, want_grammar=None):
     def pool(t, group=None):
         return ids_of(t, "core", group), ids_of(t, "extra", group)
 
-    def fresh(pid, used, group=None):
+    def fresh(pid, used, group=None, need=0):
         core, extra = pool(cur[pid]["type"], group)
-        low, _ = least_used(core, used)
+        low, tier = least_used(core, used)
+        top = low + 1 if len(tier) < need else low  # nearly empty tier: the next one counts too
         if pid in core:
-            return used[pid] == low
-        return pid in extra and low >= 1 and used[pid] == 0
+            return low <= used[pid] <= top
+        return pid in extra and top >= 1 and used[pid] == 0
 
     def groups_for(t, function, grammar):
         """The groups a grouped slot must draw from for this card; [] = any group allowed."""
@@ -184,22 +189,34 @@ def main(folder, want_function=None, want_grammar=None):
                 elif cells and not any(matches(x, cur[pid]["nl"]) for x in cells):
                     warnings.append(f"{name}: {pid} text is far from the curriculum '{cur[pid]['nl'][:50]}' (wrong ID?)")
             # R6 + R2
+            need = min(min_fresh, count)
             fresh_ids = []
             for pid, _ in rows:
                 group = cur[pid]["parent"] if spec else None
                 if groups and group not in groups:
                     errors.append(f"{name}: R6 {t} {pid} belongs to {group}, not to {' or '.join(groups)}")
                     continue
-                if fresh(pid, used, group):
+                own_fresh = t == "pattern" and cur[pid]["parent"] == c["function"] and fresh(pid, used, c["function"], 4)
+                if fresh(pid, used, group, need) or own_fresh:
                     fresh_ids.append(pid)
-            need = min(min_fresh, count)
+            for g in {cur[p]["parent"] if spec else None for p, _ in rows}:
+                low, tier = least_used(pool(t, g)[0], used)
+                ids = [p for p, _ in rows]
+                via_tier = [p for p in fresh_ids if (cur[p]["parent"] if spec else None) == g and used[p] > low
+                            and not (t == "pattern" and cur[p]["parent"] == c["function"])]
+                if len(tier) < need and via_tier:
+                    left = [p for p in tier if p not in ids]
+                    if left:
+                        errors.append(f"{name}: R2 counts next-tier {t}s as fresh but leaves least-used {left} out")
             if rows and len(fresh_ids) < need:
                 review = [p for p, _ in rows if p not in fresh_ids]
                 errors.append(f"{name}: R2 only {len(fresh_ids)} fresh {t}s (needs {need}); review/not allowed: {review}")
             c["fresh"][t] = len(fresh_ids)
             if t == "pattern":
                 own = [p for p in fresh_ids if cur[p]["parent"] == c["function"]]
-                if len(own) < 4:
+                f_core, f_extra = pool("pattern", c["function"])
+                available = [p for p in f_core + f_extra if fresh(p, used, None, 6) or fresh(p, used, c["function"], 4)]
+                if len(own) < min(4, len(available)):
                     warnings.append(f"{name}: only {len(own)} fresh patterns belong to {c['function']}")
 
         # R3 overlap
@@ -242,13 +259,18 @@ def main(folder, want_function=None, want_grammar=None):
 
     def fresh_list(t, group=None, limit=None):
         core, extra = pool(t, group)
-        low, open_ = least_used(core, used)
-        if low >= 1 or not core:  # all core used at least once: unused extras are fresh too
-            open_ += [p for p in extra if used[p] == 0]
+        open_ = [p for p in core + extra if fresh(p, used, group)]
+        if not core:
+            open_ = [p for p in extra if used[p] == 0]
         return open_[:limit] if limit else open_
 
     def show(ids, width=None):
         return "; ".join(f"{p} {cur[p]['nl'][:width] if width else cur[p]['nl']}" for p in ids)
+
+    def tier_note(t, group=None):
+        low, tier = least_used(pool(t, group)[0], used)
+        if len(tier) < SLOTS[t][1]:
+            print(f"    (only {len(tier)} least-used left: use them all; then any core {t} used {low + 1}× (or unused extra) counts as fresh too)")
 
     _, next_f = least_used(core_f, used)
     _, next_g = least_used(core_g, used)
@@ -265,16 +287,19 @@ def main(folder, want_function=None, want_grammar=None):
     open_p = fresh_list("pattern")
     print(f"  patterns — pick 8: ≥6 fresh, ≥4 of them from the chosen function. Fresh ({len(open_p)}):")
     for f in fn:
-        ids = [p for p in open_p if cur[p]["parent"] == f]
+        ids = list(dict.fromkeys([p for p in open_p if cur[p]["parent"] == f] + fresh_list("pattern", f)))
         if ids:
             print(f"    {f}: {show(ids)}")
     others = sorted({cur[p]["parent"] for p in open_p if cur[p]["parent"] not in fn}, key=lambda x: int(x[1:]))
     if others:
         print(f"    other functions: {', '.join(others)}")
+    tier_note("pattern")
 
     ids = fresh_list("drill", gr) if ("drill", gr) in has_items else fresh_list("drill", None, 12)
     print(f"  drills — pick 6 for the grammar gym, ≥4 fresh, from {gr if ('drill', gr) in has_items else 'any grammar point'}:")
     print(f"    {show(ids)}")
+    if ("drill", gr) in has_items:
+        tier_note("drill", gr)
 
     open_v = fresh_list("verb")
     print(f"  verbs — pick 6: ≥4 fresh; prefer verbs that fit the grammar point. Fresh ({len(open_v)}):")
@@ -282,6 +307,7 @@ def main(folder, want_function=None, want_grammar=None):
         ids = [p for p in open_v if cur[p]["parent"] == kind]
         if ids:
             print(f"    {kind}: {show(ids)}")
+    tier_note("verb")
 
     print("  questions — pick 4, all from ONE group: the grammar point's or the function's. ≥3 fresh:")
     shown = False
@@ -305,6 +331,7 @@ def main(folder, want_function=None, want_grammar=None):
     print(f"  words — pick 8 that fit the scene: ≥6 fresh. Fresh ({len(open_w)}):")
     for sec in sorted({cur[p]["parent"] for p in open_w}, key=lambda x: int(x[1:])):
         print(f"    {sec}: {show([p for p in open_w if cur[p]['parent'] == sec])}")
+    tier_note("word")
     print("  review items (any slot): any already-used ID, preferably from cards ≥3 numbers back")
 
     for w in warnings:
